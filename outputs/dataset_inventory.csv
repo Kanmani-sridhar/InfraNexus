@@ -1,0 +1,10 @@
+File Name,Relative Path,File Type,Number of Records,Number of Columns,Column Names,Missing Values
+csi-divisions.csv,classification\csi-divisions.csv,.csv,34,3,"division, title, group",0
+starter-cost-code-taxonomy.csv,cost-codes\starter-cost-code-taxonomy.csv,.csv,142,6,"cost_code, description, csi_division, cost_type, unit, notes",0
+glossary.csv,glossary\glossary.csv,.csv,87,4,"term, category, definition, used_in",0
+earthwork-volume-factors.csv,measures\earthwork-volume-factors.csv,.csv,7,6,"material, bank_to_loose_low_percent, bank_to_loose_high_percent, compacted_shrink_low_percent, compacted_shrink_high_percent, notes",0
+unit-conversions.csv,measures\unit-conversions.csv,.csv,47,6,"category, from_unit, to_unit, factor, applies_to, notes",0
+waste-factors.csv,measures\waste-factors.csv,.csv,24,6,"material, planning_low_percent, planning_high_percent, basis, drivers, notes",0
+metric-formulas.csv,metrics\metric-formulas.csv,.csv,24,6,"metric, formula, inputs, unit, interpretation, caveats",0
+typical-trade-sequence.csv,schedule\typical-trade-sequence.csv,.csv,30,6,"step, trade, activity, typical_predecessor, duration_driver, common_constraint",0
+pay-units.csv,scope\pay-units.csv,.csv,46,6,"scope_item, csi_division, trade, pay_unit, measure_basis, notes",0

@@ -1,0 +1,16 @@
+{
+  "Total Nodes": 501,
+  "Total Relationships": 284,
+  "Node Types": {
+    "CSI Division": 34,
+    "Cost Code": 142,
+    "Construction Term": 87,
+    "Material": 24,
+    "Earthwork Material": 7,
+    "Measurement Unit": 60,
+    "Unit Conversion": 47,
+    "Construction Metric": 24,
+    "Construction Activity": 30,
+    "Pay Unit": 46
+  }
+}

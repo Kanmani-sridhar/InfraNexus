@@ -1,0 +1,5958 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "General Requirements",
+      "node_type": "CSI Division",
+      "division": "1",
+      "group": "General",
+      "id": "division:1"
+    },
+    {
+      "label": "Existing Conditions",
+      "node_type": "CSI Division",
+      "division": "2",
+      "group": "General",
+      "id": "division:2"
+    },
+    {
+      "label": "Concrete",
+      "node_type": "CSI Division",
+      "division": "3",
+      "group": "Structural",
+      "id": "division:3"
+    },
+    {
+      "label": "Masonry",
+      "node_type": "CSI Division",
+      "division": "4",
+      "group": "Structural",
+      "id": "division:4"
+    },
+    {
+      "label": "Metals",
+      "node_type": "CSI Division",
+      "division": "5",
+      "group": "Structural",
+      "id": "division:5"
+    },
+    {
+      "label": "Wood Plastics and Composites",
+      "node_type": "CSI Division",
+      "division": "6",
+      "group": "Structural",
+      "id": "division:6"
+    },
+    {
+      "label": "Thermal and Moisture Protection",
+      "node_type": "CSI Division",
+      "division": "7",
+      "group": "Envelope",
+      "id": "division:7"
+    },
+    {
+      "label": "Openings",
+      "node_type": "CSI Division",
+      "division": "8",
+      "group": "Envelope",
+      "id": "division:8"
+    },
+    {
+      "label": "Finishes",
+      "node_type": "CSI Division",
+      "division": "9",
+      "group": "Interior",
+      "id": "division:9"
+    },
+    {
+      "label": "Specialties",
+      "node_type": "CSI Division",
+      "division": "10",
+      "group": "Interior",
+      "id": "division:10"
+    },
+    {
+      "label": "Equipment",
+      "node_type": "CSI Division",
+      "division": "11",
+      "group": "Interior",
+      "id": "division:11"
+    },
+    {
+      "label": "Furnishings",
+      "node_type": "CSI Division",
+      "division": "12",
+      "group": "Interior",
+      "id": "division:12"
+    },
+    {
+      "label": "Special Construction",
+      "node_type": "CSI Division",
+      "division": "13",
+      "group": "Special",
+      "id": "division:13"
+    },
+    {
+      "label": "Conveying Equipment",
+      "node_type": "CSI Division",
+      "division": "14",
+      "group": "Special",
+      "id": "division:14"
+    },
+    {
+      "label": "Fire Suppression",
+      "node_type": "CSI Division",
+      "division": "21",
+      "group": "Mechanical Electrical Plumbing",
+      "id": "division:21"
+    },
+    {
+      "label": "Plumbing",
+      "node_type": "CSI Division",
+      "division": "22",
+      "group": "Mechanical Electrical Plumbing",
+      "id": "division:22"
+    },
+    {
+      "label": "Heating Ventilating and Air Conditioning",
+      "node_type": "CSI Division",
+      "division": "23",
+      "group": "Mechanical Electrical Plumbing",
+      "id": "division:23"
+    },
+    {
+      "label": "Integrated Automation",
+      "node_type": "CSI Division",
+      "division": "25",
+      "group": "Mechanical Electrical Plumbing",
+      "id": "division:25"
+    },
+    {
+      "label": "Electrical",
+      "node_type": "CSI Division",
+      "division": "26",
+      "group": "Mechanical Electrical Plumbing",
+      "id": "division:26"
+    },
+    {
+      "label": "Communications",
+      "node_type": "CSI Division",
+      "division": "27",
+      "group": "Mechanical Electrical Plumbing",
+      "id": "division:27"
+    },
+    {
+      "label": "Electronic Safety and Security",
+      "node_type": "CSI Division",
+      "division": "28",
+      "group": "Mechanical Electrical Plumbing",
+      "id": "division:28"
+    },
+    {
+      "label": "Earthwork",
+      "node_type": "CSI Division",
+      "division": "31",
+      "group": "Site",
+      "id": "division:31"
+    },
+    {
+      "label": "Exterior Improvements",
+      "node_type": "CSI Division",
+      "division": "32",
+      "group": "Site",
+      "id": "division:32"
+    },
+    {
+      "label": "Utilities",
+      "node_type": "CSI Division",
+      "division": "33",
+      "group": "Site",
+      "id": "division:33"
+    },
+    {
+      "label": "Transportation",
+      "node_type": "CSI Division",
+      "division": "34",
+      "group": "Site",
+      "id": "division:34"
+    },
+    {
+      "label": "Waterway and Marine Construction",
+      "node_type": "CSI Division",
+      "division": "35",
+      "group": "Site",
+      "id": "division:35"
+    },
+    {
+      "label": "Process Interconnections",
+      "node_type": "CSI Division",
+      "division": "40",
+      "group": "Process",
+      "id": "division:40"
+    },
+    {
+      "label": "Material Processing and Handling Equipment",
+      "node_type": "CSI Division",
+      "division": "41",
+      "group": "Process",
+      "id": "division:41"
+    },
+    {
+      "label": "Process Heating Cooling and Drying Equipment",
+      "node_type": "CSI Division",
+      "division": "42",
+      "group": "Process",
+      "id": "division:42"
+    },
+    {
+      "label": "Process Gas and Liquid Handling Purification and Storage Equipment",
+      "node_type": "CSI Division",
+      "division": "43",
+      "group": "Process",
+      "id": "division:43"
+    },
+    {
+      "label": "Pollution and Waste Control Equipment",
+      "node_type": "CSI Division",
+      "division": "44",
+      "group": "Process",
+      "id": "division:44"
+    },
+    {
+      "label": "Industry-Specific Manufacturing Equipment",
+      "node_type": "CSI Division",
+      "division": "45",
+      "group": "Process",
+      "id": "division:45"
+    },
+    {
+      "label": "Water and Wastewater Equipment",
+      "node_type": "CSI Division",
+      "division": "46",
+      "group": "Process",
+      "id": "division:46"
+    },
+    {
+      "label": "Electrical Power Generation",
+      "node_type": "CSI Division",
+      "division": "48",
+      "group": "Process",
+      "id": "division:48"
+    },
+    {
+      "label": "Mobilization",
+      "node_type": "Cost Code",
+      "cost_code": "01-010",
+      "cost_type": "Other",
+      "unit": "LS",
+      "notes": "One-time; scales with duration and site constraints",
+      "id": "cost_code:01-010"
+    },
+    {
+      "label": "Temporary facilities",
+      "node_type": "Cost Code",
+      "cost_code": "01-020",
+      "cost_type": "Other",
+      "unit": "LS",
+      "notes": "Offices, toilets, drying rooms; duration-based",
+      "id": "cost_code:01-020"
+    },
+    {
+      "label": "Temporary utilities",
+      "node_type": "Cost Code",
+      "cost_code": "01-030",
+      "cost_type": "Other",
+      "unit": "LS",
+      "notes": "Power, water, data; metered or allowance",
+      "id": "cost_code:01-030"
+    },
+    {
+      "label": "Temporary protection",
+      "node_type": "Cost Code",
+      "cost_code": "01-040",
+      "cost_type": "Other",
+      "unit": "SF",
+      "notes": "Protect finished surfaces and openings",
+      "id": "cost_code:01-040"
+    },
+    {
+      "label": "Site security",
+      "node_type": "Cost Code",
+      "cost_code": "01-050",
+      "cost_type": "Other",
+      "unit": "MO",
+      "notes": "Guards, fencing, cameras, access control",
+      "id": "cost_code:01-050"
+    },
+    {
+      "label": "Project supervision",
+      "node_type": "Cost Code",
+      "cost_code": "01-060",
+      "cost_type": "Labor",
+      "unit": "HR",
+      "notes": "Foreman and superintendent time",
+      "id": "cost_code:01-060"
+    },
+    {
+      "label": "Project management",
+      "node_type": "Cost Code",
+      "cost_code": "01-070",
+      "cost_type": "Other",
+      "unit": "HR",
+      "notes": "PM, engineer, coordinator time",
+      "id": "cost_code:01-070"
+    },
+    {
+      "label": "Safety management and training",
+      "node_type": "Cost Code",
+      "cost_code": "01-080",
+      "cost_type": "Other",
+      "unit": "HR",
+      "notes": "Separate from physical safety items",
+      "id": "cost_code:01-080"
+    },
+    {
+      "label": "Submittals and samples",
+      "node_type": "Cost Code",
+      "cost_code": "01-090",
+      "cost_type": "Other",
+      "unit": "EA",
+      "notes": "Tracking, review cycles, physical samples",
+      "id": "cost_code:01-090"
+    },
+    {
+      "label": "Testing and inspection",
+      "node_type": "Cost Code",
+      "cost_code": "01-100",
+      "cost_type": "Subcontract",
+      "unit": "LS",
+      "notes": "By discipline; frequency drives cost",
+      "id": "cost_code:01-100"
+    },
+    {
+      "label": "Survey and layout",
+      "node_type": "Cost Code",
+      "cost_code": "01-110",
+      "cost_type": "Subcontract",
+      "unit": "LS",
+      "notes": "Building control, benchmarks, as-builts",
+      "id": "cost_code:01-110"
+    },
+    {
+      "label": "Final cleaning",
+      "node_type": "Cost Code",
+      "cost_code": "01-120",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Floor area basis",
+      "id": "cost_code:01-120"
+    },
+    {
+      "label": "Closeout documentation",
+      "node_type": "Cost Code",
+      "cost_code": "01-130",
+      "cost_type": "Other",
+      "unit": "LS",
+      "notes": "O&M, warranties, attic stock, training",
+      "id": "cost_code:01-130"
+    },
+    {
+      "label": "Selective demolition",
+      "node_type": "Cost Code",
+      "cost_code": "02-010",
+      "cost_type": "Labor",
+      "unit": "SF",
+      "notes": "Floor area; excludes abatement",
+      "id": "cost_code:02-010"
+    },
+    {
+      "label": "Structural demolition",
+      "node_type": "Cost Code",
+      "cost_code": "02-020",
+      "cost_type": "Subcontract",
+      "unit": "CY",
+      "notes": "Volume of demolished structure",
+      "id": "cost_code:02-020"
+    },
+    {
+      "label": "Hazardous material abatement",
+      "node_type": "Cost Code",
+      "cost_code": "02-030",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Separately contracted and certified",
+      "id": "cost_code:02-030"
+    },
+    {
+      "label": "Concrete saw cutting",
+      "node_type": "Cost Code",
+      "cost_code": "02-040",
+      "cost_type": "Labor",
+      "unit": "LF",
+      "notes": "Thickness drives rate",
+      "id": "cost_code:02-040"
+    },
+    {
+      "label": "Shoring and underpinning",
+      "node_type": "Cost Code",
+      "cost_code": "02-050",
+      "cost_type": "Subcontract",
+      "unit": "LS",
+      "notes": "Engineered scope",
+      "id": "cost_code:02-050"
+    },
+    {
+      "label": "Debris removal",
+      "node_type": "Cost Code",
+      "cost_code": "02-060",
+      "cost_type": "Other",
+      "unit": "CY",
+      "notes": "Disposal is a variable input; track by weight where possible",
+      "id": "cost_code:02-060"
+    },
+    {
+      "label": "Excavation for footings",
+      "node_type": "Cost Code",
+      "cost_code": "03-010",
+      "cost_type": "Equipment",
+      "unit": "CY",
+      "notes": "Bank measure",
+      "id": "cost_code:03-010"
+    },
+    {
+      "label": "Backfill and compact",
+      "node_type": "Cost Code",
+      "cost_code": "03-020",
+      "cost_type": "Equipment",
+      "unit": "CY",
+      "notes": "Compacted volume",
+      "id": "cost_code:03-020"
+    },
+    {
+      "label": "Formwork footings",
+      "node_type": "Cost Code",
+      "cost_code": "03-030",
+      "cost_type": "Labor",
+      "unit": "SF",
+      "notes": "Contact area",
+      "id": "cost_code:03-030"
+    },
+    {
+      "label": "Formwork walls",
+      "node_type": "Cost Code",
+      "cost_code": "03-040",
+      "cost_type": "Labor",
+      "unit": "SF",
+      "notes": "Contact area; includes hardware",
+      "id": "cost_code:03-040"
+    },
+    {
+      "label": "Formwork suspended slabs",
+      "node_type": "Cost Code",
+      "cost_code": "03-050",
+      "cost_type": "Labor",
+      "unit": "SF",
+      "notes": "Contact area; shoring included",
+      "id": "cost_code:03-050"
+    },
+    {
+      "label": "Reinforcing steel supply",
+      "node_type": "Cost Code",
+      "cost_code": "03-060",
+      "cost_type": "Material",
+      "unit": "TON",
+      "notes": "Fabricated and delivered",
+      "id": "cost_code:03-060"
+    },
+    {
+      "label": "Reinforcing steel placing",
+      "node_type": "Cost Code",
+      "cost_code": "03-070",
+      "cost_type": "Labor",
+      "unit": "TON",
+      "notes": "Installed weight",
+      "id": "cost_code:03-070"
+    },
+    {
+      "label": "Concrete footings",
+      "node_type": "Cost Code",
+      "cost_code": "03-080",
+      "cost_type": "Subcontract",
+      "unit": "CY",
+      "notes": "Supply and place; pump separate",
+      "id": "cost_code:03-080"
+    },
+    {
+      "label": "Concrete walls",
+      "node_type": "Cost Code",
+      "cost_code": "03-090",
+      "cost_type": "Subcontract",
+      "unit": "CY",
+      "notes": "Supply and place",
+      "id": "cost_code:03-090"
+    },
+    {
+      "label": "Concrete slab on grade",
+      "node_type": "Cost Code",
+      "cost_code": "03-100",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Thickness stated in description",
+      "id": "cost_code:03-100"
+    },
+    {
+      "label": "Concrete elevated slabs",
+      "node_type": "Cost Code",
+      "cost_code": "03-110",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Includes pump and finishing",
+      "id": "cost_code:03-110"
+    },
+    {
+      "label": "Concrete pumping",
+      "node_type": "Cost Code",
+      "cost_code": "03-120",
+      "cost_type": "Equipment",
+      "unit": "HR",
+      "notes": "Cost scales with volume and reach",
+      "id": "cost_code:03-120"
+    },
+    {
+      "label": "Concrete finishing",
+      "node_type": "Cost Code",
+      "cost_code": "03-130",
+      "cost_type": "Labor",
+      "unit": "SF",
+      "notes": "Flatness and finish class drive cost",
+      "id": "cost_code:03-130"
+    },
+    {
+      "label": "Curing and protection",
+      "node_type": "Cost Code",
+      "cost_code": "03-140",
+      "cost_type": "Material",
+      "unit": "SF",
+      "notes": "Method depends on season",
+      "id": "cost_code:03-140"
+    },
+    {
+      "label": "Post-tensioning",
+      "node_type": "Cost Code",
+      "cost_code": "03-150",
+      "cost_type": "Subcontract",
+      "unit": "TON",
+      "notes": "Specialist trade",
+      "id": "cost_code:03-150"
+    },
+    {
+      "label": "Granite and stone curbs",
+      "node_type": "Cost Code",
+      "cost_code": "03-160",
+      "cost_type": "Material",
+      "unit": "LF",
+      "notes": "Site concrete work item",
+      "id": "cost_code:03-160"
+    },
+    {
+      "label": "Masonry block walls",
+      "node_type": "Cost Code",
+      "cost_code": "04-010",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Wall face area",
+      "id": "cost_code:04-010"
+    },
+    {
+      "label": "Brick veneer",
+      "node_type": "Cost Code",
+      "cost_code": "04-020",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Elevation area",
+      "id": "cost_code:04-020"
+    },
+    {
+      "label": "Stone veneer",
+      "node_type": "Cost Code",
+      "cost_code": "04-030",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Elevation area",
+      "id": "cost_code:04-030"
+    },
+    {
+      "label": "Masonry reinforcement and anchors",
+      "node_type": "Cost Code",
+      "cost_code": "04-040",
+      "cost_type": "Material",
+      "unit": "LF",
+      "notes": "Joint reinforcement and ties",
+      "id": "cost_code:04-040"
+    },
+    {
+      "label": "Masonry grouting",
+      "node_type": "Cost Code",
+      "cost_code": "04-050",
+      "cost_type": "Material",
+      "unit": "CY",
+      "notes": "Cells and bond beams",
+      "id": "cost_code:04-050"
+    },
+    {
+      "label": "Masonry cleaning and sealing",
+      "node_type": "Cost Code",
+      "cost_code": "04-060",
+      "cost_type": "Labor",
+      "unit": "SF",
+      "notes": "Elevation area",
+      "id": "cost_code:04-060"
+    },
+    {
+      "label": "Structural steel supply",
+      "node_type": "Cost Code",
+      "cost_code": "05-010",
+      "cost_type": "Material",
+      "unit": "TON",
+      "notes": "Fabricated; mill orders are long-lead",
+      "id": "cost_code:05-010"
+    },
+    {
+      "label": "Structural steel erection",
+      "node_type": "Cost Code",
+      "cost_code": "05-020",
+      "cost_type": "Subcontract",
+      "unit": "TON",
+      "notes": "Erected weight",
+      "id": "cost_code:05-020"
+    },
+    {
+      "label": "Metal decking",
+      "node_type": "Cost Code",
+      "cost_code": "05-030",
+      "cost_type": "Material",
+      "unit": "SF",
+      "notes": "Deck area",
+      "id": "cost_code:05-030"
+    },
+    {
+      "label": "Miscellaneous metals",
+      "node_type": "Cost Code",
+      "cost_code": "05-040",
+      "cost_type": "Subcontract",
+      "unit": "TON",
+      "notes": "Ladders, bollards, embeds, frames",
+      "id": "cost_code:05-040"
+    },
+    {
+      "label": "Metal stairs and railings",
+      "node_type": "Cost Code",
+      "cost_code": "05-050",
+      "cost_type": "Subcontract",
+      "unit": "LF",
+      "notes": "Horizontal and vertical runs separated",
+      "id": "cost_code:05-050"
+    },
+    {
+      "label": "Steel painting and fireproofing",
+      "node_type": "Cost Code",
+      "cost_code": "05-060",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Surface area; intumescent is specialist",
+      "id": "cost_code:05-060"
+    },
+    {
+      "label": "Rough carpentry",
+      "node_type": "Cost Code",
+      "cost_code": "06-010",
+      "cost_type": "Labor",
+      "unit": "SF",
+      "notes": "Floor or wall area basis per assembly",
+      "id": "cost_code:06-010"
+    },
+    {
+      "label": "Wood framing",
+      "node_type": "Cost Code",
+      "cost_code": "06-020",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Framed area",
+      "id": "cost_code:06-020"
+    },
+    {
+      "label": "Sheathing",
+      "node_type": "Cost Code",
+      "cost_code": "06-030",
+      "cost_type": "Material",
+      "unit": "SF",
+      "notes": "Sheet area",
+      "id": "cost_code:06-030"
+    },
+    {
+      "label": "Finish carpentry",
+      "node_type": "Cost Code",
+      "cost_code": "06-040",
+      "cost_type": "Subcontract",
+      "unit": "LF",
+      "notes": "Trim, panelling, millwork installation",
+      "id": "cost_code:06-040"
+    },
+    {
+      "label": "Architectural millwork",
+      "node_type": "Cost Code",
+      "cost_code": "06-050",
+      "cost_type": "Subcontract",
+      "unit": "LS",
+      "notes": "Shop-fabricated casework",
+      "id": "cost_code:06-050"
+    },
+    {
+      "label": "Wood decking and cladding",
+      "node_type": "Cost Code",
+      "cost_code": "06-060",
+      "cost_type": "Material",
+      "unit": "SF",
+      "notes": "Exterior; finish included or separate",
+      "id": "cost_code:06-060"
+    },
+    {
+      "label": "Below-grade waterproofing",
+      "node_type": "Cost Code",
+      "cost_code": "07-010",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Treatment area",
+      "id": "cost_code:07-010"
+    },
+    {
+      "label": "Above-grade air barrier",
+      "node_type": "Cost Code",
+      "cost_code": "07-020",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Wall area; detailing overlooked in budgets",
+      "id": "cost_code:07-020"
+    },
+    {
+      "label": "Roof insulation",
+      "node_type": "Cost Code",
+      "cost_code": "07-030",
+      "cost_type": "Material",
+      "unit": "SF",
+      "notes": "R-value drives thickness and cost",
+      "id": "cost_code:07-030"
+    },
+    {
+      "label": "Roof membrane",
+      "node_type": "Cost Code",
+      "cost_code": "07-040",
+      "cost_type": "Subcontract",
+      "unit": "SQ",
+      "notes": "One square equals 100 square feet",
+      "id": "cost_code:07-040"
+    },
+    {
+      "label": "Flashing and sheet metal",
+      "node_type": "Cost Code",
+      "cost_code": "07-050",
+      "cost_type": "Material",
+      "unit": "LF",
+      "notes": "Coping, edging, penetrations",
+      "id": "cost_code:07-050"
+    },
+    {
+      "label": "Joint sealants",
+      "node_type": "Cost Code",
+      "cost_code": "07-060",
+      "cost_type": "Material",
+      "unit": "LF",
+      "notes": "Joint length; movement class stated",
+      "id": "cost_code:07-060"
+    },
+    {
+      "label": "Firestopping",
+      "node_type": "Cost Code",
+      "cost_code": "07-070",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Counted by penetration type",
+      "id": "cost_code:07-070"
+    },
+    {
+      "label": "Spray foam insulation",
+      "node_type": "Cost Code",
+      "cost_code": "07-080",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Thickness and density stated",
+      "id": "cost_code:07-080"
+    },
+    {
+      "label": "Batt insulation",
+      "node_type": "Cost Code",
+      "cost_code": "07-090",
+      "cost_type": "Material",
+      "unit": "SF",
+      "notes": "R-value stated",
+      "id": "cost_code:07-090"
+    },
+    {
+      "label": "Steel door frames",
+      "node_type": "Cost Code",
+      "cost_code": "08-010",
+      "cost_type": "Material",
+      "unit": "EA",
+      "notes": "Count by type",
+      "id": "cost_code:08-010"
+    },
+    {
+      "label": "Hollow metal doors",
+      "node_type": "Cost Code",
+      "cost_code": "08-020",
+      "cost_type": "Material",
+      "unit": "EA",
+      "notes": "Gauge and hardware prep",
+      "id": "cost_code:08-020"
+    },
+    {
+      "label": "Wood doors",
+      "node_type": "Cost Code",
+      "cost_code": "08-030",
+      "cost_type": "Material",
+      "unit": "EA",
+      "notes": "Interior; fire rating stated",
+      "id": "cost_code:08-030"
+    },
+    {
+      "label": "Door hardware sets",
+      "node_type": "Cost Code",
+      "cost_code": "08-040",
+      "cost_type": "Material",
+      "unit": "EA",
+      "notes": "Per set; keying and cylinders noted",
+      "id": "cost_code:08-040"
+    },
+    {
+      "label": "Glazed aluminium storefront",
+      "node_type": "Cost Code",
+      "cost_code": "08-050",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Elevation area",
+      "id": "cost_code:08-050"
+    },
+    {
+      "label": "Curtain wall",
+      "node_type": "Cost Code",
+      "cost_code": "08-060",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Elevation area; engineering included",
+      "id": "cost_code:08-060"
+    },
+    {
+      "label": "Glazing replacement and repair",
+      "node_type": "Cost Code",
+      "cost_code": "08-070",
+      "cost_type": "Labor",
+      "unit": "EA",
+      "notes": "Per unit",
+      "id": "cost_code:08-070"
+    },
+    {
+      "label": "Automatic door operators",
+      "node_type": "Cost Code",
+      "cost_code": "08-080",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Includes controls and safety sensors",
+      "id": "cost_code:08-080"
+    },
+    {
+      "label": "Metal stud framing",
+      "node_type": "Cost Code",
+      "cost_code": "09-010",
+      "cost_type": "Labor",
+      "unit": "SF",
+      "notes": "Wall face area",
+      "id": "cost_code:09-010"
+    },
+    {
+      "label": "Gypsum board hanging",
+      "node_type": "Cost Code",
+      "cost_code": "09-020",
+      "cost_type": "Labor",
+      "unit": "SF",
+      "notes": "Board area",
+      "id": "cost_code:09-020"
+    },
+    {
+      "label": "Gypsum board finishing",
+      "node_type": "Cost Code",
+      "cost_code": "09-030",
+      "cost_type": "Labor",
+      "unit": "SF",
+      "notes": "Level of finish drives cost materially",
+      "id": "cost_code:09-030"
+    },
+    {
+      "label": "Acoustic ceiling grid",
+      "node_type": "Cost Code",
+      "cost_code": "09-040",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Ceiling area",
+      "id": "cost_code:09-040"
+    },
+    {
+      "label": "Acoustic ceiling tile",
+      "node_type": "Cost Code",
+      "cost_code": "09-050",
+      "cost_type": "Material",
+      "unit": "SF",
+      "notes": "Ceiling area",
+      "id": "cost_code:09-050"
+    },
+    {
+      "label": "Resilient flooring",
+      "node_type": "Cost Code",
+      "cost_code": "09-060",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Installed area",
+      "id": "cost_code:09-060"
+    },
+    {
+      "label": "Tile and stone flooring",
+      "node_type": "Cost Code",
+      "cost_code": "09-070",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Pattern and format drive waste",
+      "id": "cost_code:09-070"
+    },
+    {
+      "label": "Carpet",
+      "node_type": "Cost Code",
+      "cost_code": "09-080",
+      "cost_type": "Subcontract",
+      "unit": "SY",
+      "notes": "Sold by the square yard in many markets",
+      "id": "cost_code:09-080"
+    },
+    {
+      "label": "Painting interior",
+      "node_type": "Cost Code",
+      "cost_code": "09-090",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Substrate area; coats stated",
+      "id": "cost_code:09-090"
+    },
+    {
+      "label": "Wall protection and corner guards",
+      "node_type": "Cost Code",
+      "cost_code": "09-100",
+      "cost_type": "Material",
+      "unit": "LF",
+      "notes": "Length or count depending on product",
+      "id": "cost_code:09-100"
+    },
+    {
+      "label": "Terrazzo and specialty floors",
+      "node_type": "Cost Code",
+      "cost_code": "09-110",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Specialist trade; long lead",
+      "id": "cost_code:09-110"
+    },
+    {
+      "label": "Toilet accessories",
+      "node_type": "Cost Code",
+      "cost_code": "10-010",
+      "cost_type": "Material",
+      "unit": "EA",
+      "notes": "Count by type",
+      "id": "cost_code:10-010"
+    },
+    {
+      "label": "Signage and wayfinding",
+      "node_type": "Cost Code",
+      "cost_code": "10-020",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Count by sign type",
+      "id": "cost_code:10-020"
+    },
+    {
+      "label": "Fire extinguishers and cabinets",
+      "node_type": "Cost Code",
+      "cost_code": "10-030",
+      "cost_type": "Material",
+      "unit": "EA",
+      "notes": "Count with type",
+      "id": "cost_code:10-030"
+    },
+    {
+      "label": "Wall and corner protection",
+      "node_type": "Cost Code",
+      "cost_code": "10-040",
+      "cost_type": "Material",
+      "unit": "LF",
+      "notes": "Same as protective wall items, keep one code",
+      "id": "cost_code:10-040"
+    },
+    {
+      "label": "Operable partitions",
+      "node_type": "Cost Code",
+      "cost_code": "10-050",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Panel area; track and hardware included",
+      "id": "cost_code:10-050"
+    },
+    {
+      "label": "Lockers and shelving",
+      "node_type": "Cost Code",
+      "cost_code": "10-060",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Count by unit",
+      "id": "cost_code:10-060"
+    },
+    {
+      "label": "Window treatments",
+      "node_type": "Cost Code",
+      "cost_code": "12-010",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Covering area",
+      "id": "cost_code:12-010"
+    },
+    {
+      "label": "Furniture and casegoods",
+      "node_type": "Cost Code",
+      "cost_code": "12-020",
+      "cost_type": "Subcontract",
+      "unit": "LS",
+      "notes": "Often owner-supplied, confirm responsibility",
+      "id": "cost_code:12-020"
+    },
+    {
+      "label": "Elevator equipment and installation",
+      "node_type": "Cost Code",
+      "cost_code": "14-010",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Per car; hoistway and power excluded",
+      "id": "cost_code:14-010"
+    },
+    {
+      "label": "Elevator cab finishes",
+      "node_type": "Cost Code",
+      "cost_code": "14-020",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Per car; schedule-driven",
+      "id": "cost_code:14-020"
+    },
+    {
+      "label": "Escalators",
+      "node_type": "Cost Code",
+      "cost_code": "14-030",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Per unit",
+      "id": "cost_code:14-030"
+    },
+    {
+      "label": "Fire sprinkler piping",
+      "node_type": "Cost Code",
+      "cost_code": "21-010",
+      "cost_type": "Subcontract",
+      "unit": "LF",
+      "notes": "Pipe length by diameter",
+      "id": "cost_code:21-010"
+    },
+    {
+      "label": "Sprinkler heads",
+      "node_type": "Cost Code",
+      "cost_code": "21-020",
+      "cost_type": "Material",
+      "unit": "EA",
+      "notes": "Count by type and temperature rating",
+      "id": "cost_code:21-020"
+    },
+    {
+      "label": "Fire pump and standpipe",
+      "node_type": "Cost Code",
+      "cost_code": "21-030",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Pump, controller, and piping",
+      "id": "cost_code:21-030"
+    },
+    {
+      "label": "Fire suppression special systems",
+      "node_type": "Cost Code",
+      "cost_code": "21-040",
+      "cost_type": "Subcontract",
+      "unit": "LS",
+      "notes": "Kitchen, data room, or other clean agent",
+      "id": "cost_code:21-040"
+    },
+    {
+      "label": "Sanitary drainage",
+      "node_type": "Cost Code",
+      "cost_code": "22-010",
+      "cost_type": "Subcontract",
+      "unit": "LF",
+      "notes": "Pipe length; excavation excluded",
+      "id": "cost_code:22-010"
+    },
+    {
+      "label": "Water distribution",
+      "node_type": "Cost Code",
+      "cost_code": "22-020",
+      "cost_type": "Subcontract",
+      "unit": "LF",
+      "notes": "Pipe length; insulation separate",
+      "id": "cost_code:22-020"
+    },
+    {
+      "label": "Plumbing fixtures",
+      "node_type": "Cost Code",
+      "cost_code": "22-030",
+      "cost_type": "Material",
+      "unit": "EA",
+      "notes": "Count by fixture type",
+      "id": "cost_code:22-030"
+    },
+    {
+      "label": "Plumbing fixture rough-in",
+      "node_type": "Cost Code",
+      "cost_code": "22-040",
+      "cost_type": "Labor",
+      "unit": "EA",
+      "notes": "Per fixture; carrier and venting included",
+      "id": "cost_code:22-040"
+    },
+    {
+      "label": "Domestic water heating",
+      "node_type": "Cost Code",
+      "cost_code": "22-050",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Type, capacity, and venting",
+      "id": "cost_code:22-050"
+    },
+    {
+      "label": "Gas piping",
+      "node_type": "Cost Code",
+      "cost_code": "22-060",
+      "cost_type": "Subcontract",
+      "unit": "LF",
+      "notes": "Pipe length; pressure testing included",
+      "id": "cost_code:22-060"
+    },
+    {
+      "label": "Ductwork",
+      "node_type": "Cost Code",
+      "cost_code": "23-010",
+      "cost_type": "Subcontract",
+      "unit": "LB",
+      "notes": "Sheet metal weight; insulation separate",
+      "id": "cost_code:23-010"
+    },
+    {
+      "label": "Duct insulation",
+      "node_type": "Cost Code",
+      "cost_code": "23-020",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Surface area",
+      "id": "cost_code:23-020"
+    },
+    {
+      "label": "Air handling units",
+      "node_type": "Cost Code",
+      "cost_code": "23-030",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Includes curbs and connections if stated",
+      "id": "cost_code:23-030"
+    },
+    {
+      "label": "Terminal units and diffusers",
+      "node_type": "Cost Code",
+      "cost_code": "23-040",
+      "cost_type": "Material",
+      "unit": "EA",
+      "notes": "Count by type",
+      "id": "cost_code:23-040"
+    },
+    {
+      "label": "Refrigerant piping",
+      "node_type": "Cost Code",
+      "cost_code": "23-050",
+      "cost_type": "Subcontract",
+      "unit": "LF",
+      "notes": "Pipe length by diameter",
+      "id": "cost_code:23-050"
+    },
+    {
+      "label": "HVAC controls and building automation",
+      "node_type": "Cost Code",
+      "cost_code": "23-060",
+      "cost_type": "Subcontract",
+      "unit": "LS",
+      "notes": "Point count drives cost",
+      "id": "cost_code:23-060"
+    },
+    {
+      "label": "Testing adjusting and balancing",
+      "node_type": "Cost Code",
+      "cost_code": "23-070",
+      "cost_type": "Subcontract",
+      "unit": "LS",
+      "notes": "Commissioning level drives scope",
+      "id": "cost_code:23-070"
+    },
+    {
+      "label": "Electrical service and switchgear",
+      "node_type": "Cost Code",
+      "cost_code": "26-010",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Count by equipment item",
+      "id": "cost_code:26-010"
+    },
+    {
+      "label": "Panelboards",
+      "node_type": "Cost Code",
+      "cost_code": "26-020",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Count by panel type",
+      "id": "cost_code:26-020"
+    },
+    {
+      "label": "Feeders and conduit",
+      "node_type": "Cost Code",
+      "cost_code": "26-030",
+      "cost_type": "Labor",
+      "unit": "LF",
+      "notes": "Length by size and method",
+      "id": "cost_code:26-030"
+    },
+    {
+      "label": "Branch wiring",
+      "node_type": "Cost Code",
+      "cost_code": "26-040",
+      "cost_type": "Labor",
+      "unit": "EA",
+      "notes": "Per device or per circuit",
+      "id": "cost_code:26-040"
+    },
+    {
+      "label": "Wiring devices",
+      "node_type": "Cost Code",
+      "cost_code": "26-050",
+      "cost_type": "Material",
+      "unit": "EA",
+      "notes": "Count by device type",
+      "id": "cost_code:26-050"
+    },
+    {
+      "label": "Lighting fixtures",
+      "node_type": "Cost Code",
+      "cost_code": "26-060",
+      "cost_type": "Material",
+      "unit": "EA",
+      "notes": "Count by fixture type",
+      "id": "cost_code:26-060"
+    },
+    {
+      "label": "Lighting control systems",
+      "node_type": "Cost Code",
+      "cost_code": "26-070",
+      "cost_type": "Subcontract",
+      "unit": "LS",
+      "notes": "Sensor and panel count drives cost",
+      "id": "cost_code:26-070"
+    },
+    {
+      "label": "Grounding and bonding",
+      "node_type": "Cost Code",
+      "cost_code": "26-080",
+      "cost_type": "Subcontract",
+      "unit": "LS",
+      "notes": "Lump sum where measurement impractical",
+      "id": "cost_code:26-080"
+    },
+    {
+      "label": "Photovoltaic rough-in",
+      "node_type": "Cost Code",
+      "cost_code": "26-090",
+      "cost_type": "Labor",
+      "unit": "LS",
+      "notes": "Conduit and raceways for future panels",
+      "id": "cost_code:26-090"
+    },
+    {
+      "label": "Structured cabling",
+      "node_type": "Cost Code",
+      "cost_code": "27-010",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Count by outlet",
+      "id": "cost_code:27-010"
+    },
+    {
+      "label": "Communications racks and equipment",
+      "node_type": "Cost Code",
+      "cost_code": "27-020",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Count by rack",
+      "id": "cost_code:27-020"
+    },
+    {
+      "label": "Fire alarm system",
+      "node_type": "Cost Code",
+      "cost_code": "28-010",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Count by device; panel separate",
+      "id": "cost_code:28-010"
+    },
+    {
+      "label": "Security and access control",
+      "node_type": "Cost Code",
+      "cost_code": "28-020",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Count by device",
+      "id": "cost_code:28-020"
+    },
+    {
+      "label": "CCTV and video systems",
+      "node_type": "Cost Code",
+      "cost_code": "28-030",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Count by camera",
+      "id": "cost_code:28-030"
+    },
+    {
+      "label": "Clearing and grubbing",
+      "node_type": "Cost Code",
+      "cost_code": "31-010",
+      "cost_type": "Equipment",
+      "unit": "ACRE",
+      "notes": "Plan area",
+      "id": "cost_code:31-010"
+    },
+    {
+      "label": "Bulk excavation",
+      "node_type": "Cost Code",
+      "cost_code": "31-020",
+      "cost_type": "Equipment",
+      "unit": "CY",
+      "notes": "Bank measure",
+      "id": "cost_code:31-020"
+    },
+    {
+      "label": "Rock excavation",
+      "node_type": "Cost Code",
+      "cost_code": "31-030",
+      "cost_type": "Equipment",
+      "unit": "CY",
+      "notes": "Bank measure; method stated",
+      "id": "cost_code:31-030"
+    },
+    {
+      "label": "Structural fill and compaction",
+      "node_type": "Cost Code",
+      "cost_code": "31-040",
+      "cost_type": "Subcontract",
+      "unit": "CY",
+      "notes": "Compacted in place",
+      "id": "cost_code:31-040"
+    },
+    {
+      "label": "Erosion and sediment control",
+      "node_type": "Cost Code",
+      "cost_code": "31-050",
+      "cost_type": "Other",
+      "unit": "LS",
+      "notes": "Duration and inspection frequency drive cost",
+      "id": "cost_code:31-050"
+    },
+    {
+      "label": "Dewatering",
+      "node_type": "Cost Code",
+      "cost_code": "31-060",
+      "cost_type": "Other",
+      "unit": "MO",
+      "notes": "Duration-based; permit conditions apply",
+      "id": "cost_code:31-060"
+    },
+    {
+      "label": "Soil treatment and termite control",
+      "node_type": "Cost Code",
+      "cost_code": "31-070",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Treated area",
+      "id": "cost_code:31-070"
+    },
+    {
+      "label": "Base course and subbase",
+      "node_type": "Cost Code",
+      "cost_code": "32-010",
+      "cost_type": "Subcontract",
+      "unit": "TON",
+      "notes": "Placed tons",
+      "id": "cost_code:32-010"
+    },
+    {
+      "label": "Asphalt paving",
+      "node_type": "Cost Code",
+      "cost_code": "32-020",
+      "cost_type": "Subcontract",
+      "unit": "TON",
+      "notes": "Placed tons; thickness stated",
+      "id": "cost_code:32-020"
+    },
+    {
+      "label": "Concrete paving",
+      "node_type": "Cost Code",
+      "cost_code": "32-030",
+      "cost_type": "Subcontract",
+      "unit": "SY",
+      "notes": "Paved area",
+      "id": "cost_code:32-030"
+    },
+    {
+      "label": "Curbs and gutters",
+      "node_type": "Cost Code",
+      "cost_code": "32-040",
+      "cost_type": "Subcontract",
+      "unit": "LF",
+      "notes": "Length",
+      "id": "cost_code:32-040"
+    },
+    {
+      "label": "Site concrete walks",
+      "node_type": "Cost Code",
+      "cost_code": "32-050",
+      "cost_type": "Subcontract",
+      "unit": "SF",
+      "notes": "Area",
+      "id": "cost_code:32-050"
+    },
+    {
+      "label": "Landscaping and planting",
+      "node_type": "Cost Code",
+      "cost_code": "32-060",
+      "cost_type": "Subcontract",
+      "unit": "LS",
+      "notes": "Allowance or by plant count",
+      "id": "cost_code:32-060"
+    },
+    {
+      "label": "Fencing and gates",
+      "node_type": "Cost Code",
+      "cost_code": "32-070",
+      "cost_type": "Subcontract",
+      "unit": "LF",
+      "notes": "Length by fence type",
+      "id": "cost_code:32-070"
+    },
+    {
+      "label": "Storm drainage",
+      "node_type": "Cost Code",
+      "cost_code": "33-010",
+      "cost_type": "Subcontract",
+      "unit": "LF",
+      "notes": "Pipe length by diameter",
+      "id": "cost_code:33-010"
+    },
+    {
+      "label": "Water mains",
+      "node_type": "Cost Code",
+      "cost_code": "33-020",
+      "cost_type": "Subcontract",
+      "unit": "LF",
+      "notes": "Pipe length; fittings and valves separate",
+      "id": "cost_code:33-020"
+    },
+    {
+      "label": "Sanitary sewer",
+      "node_type": "Cost Code",
+      "cost_code": "33-030",
+      "cost_type": "Subcontract",
+      "unit": "LF",
+      "notes": "Pipe length; manholes counted separately",
+      "id": "cost_code:33-030"
+    },
+    {
+      "label": "Manholes and structures",
+      "node_type": "Cost Code",
+      "cost_code": "33-040",
+      "cost_type": "Subcontract",
+      "unit": "EA",
+      "notes": "Count by depth and type",
+      "id": "cost_code:33-040"
+    },
+    {
+      "label": "Utility trenching",
+      "node_type": "Cost Code",
+      "cost_code": "33-050",
+      "cost_type": "Equipment",
+      "unit": "CY",
+      "notes": "Volume; bedding and backfill included or separate",
+      "id": "cost_code:33-050"
+    },
+    {
+      "label": "360 capture",
+      "node_type": "Construction Term",
+      "category": "Field",
+      "definition": "A dated panoramic photographic record of site conditions, useful for progress evidence and for resolving disputes about existing conditions.",
+      "used_in": "Field and progress",
+      "id": "term:360 capture"
+    },
+    {
+      "label": "4D",
+      "node_type": "Construction Term",
+      "category": "Technology",
+      "definition": "A construction model or schedule linked to time, so the sequence can be viewed and checked before it is built.",
+      "used_in": "Planning",
+      "id": "term:4D"
+    },
+    {
+      "label": "AHJ (Authority Having Jurisdiction)",
+      "node_type": "Construction Term",
+      "category": "Permits",
+      "definition": "The body that reviews plans, issues permits and performs inspections, whether municipal, county or state.",
+      "used_in": "Permits and inspections",
+      "id": "term:AHJ (Authority Having Jurisdiction)"
+    },
+    {
+      "label": "Allowance",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "A stated sum in the contract for work that cannot be priced precisely yet. Unspent allowance is usually returned to the owner, unlike a contingency.",
+      "used_in": "Estimating and contracts",
+      "id": "term:Allowance"
+    },
+    {
+      "label": "ASI (Architect's Supplemental Instruction)",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "A written instruction clarifying or interpreting the documents. If it changes cost or time, it should be issued as a change order rather than an ASI.",
+      "used_in": "Contract administration",
+      "id": "term:ASI (Architect's Supplemental Instruction)"
+    },
+    {
+      "label": "Backcharge",
+      "node_type": "Construction Term",
+      "category": "Commercial",
+      "definition": "Cost a contractor deducts from a subcontractor for work the contractor had to complete or repair. It needs notice requirements met to be defensible.",
+      "used_in": "Subcontract management",
+      "id": "term:Backcharge"
+    },
+    {
+      "label": "Beneficial occupancy",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "The owner's use or occupancy of part of the work before substantial completion, which often shifts insurance, security and damage responsibility.",
+      "used_in": "Contract administration",
+      "id": "term:Beneficial occupancy"
+    },
+    {
+      "label": "Bid bond",
+      "node_type": "Construction Term",
+      "category": "Commercial",
+      "definition": "A surety guarantee that a bidder will enter the contract if awarded, usually a percentage of the bid amount.",
+      "used_in": "Bidding",
+      "id": "term:Bid bond"
+    },
+    {
+      "label": "Bid leveling",
+      "node_type": "Construction Term",
+      "category": "Estimating",
+      "definition": "Normalising competing bids into a like-for-like comparison by adding missing scope, adjusting for exclusions and correcting qualifications.",
+      "used_in": "Bidding",
+      "id": "term:Bid leveling"
+    },
+    {
+      "label": "BIM (Building Information Model)",
+      "node_type": "Construction Term",
+      "category": "Technology",
+      "definition": "A coordinated digital model of the building. Its value on site depends on whether somebody maintains it as the design changes.",
+      "used_in": "Design and coordination",
+      "id": "term:BIM (Building Information Model)"
+    },
+    {
+      "label": "Burden (labour burden)",
+      "node_type": "Construction Term",
+      "category": "Cost control",
+      "definition": "The cost of employing labour beyond the base wage, including payroll taxes, insurance, benefits and paid time off. Loaded rates are used for forecasting, not base wages.",
+      "used_in": "Estimating and job cost",
+      "id": "term:Burden (labour burden)"
+    },
+    {
+      "label": "Certified payroll",
+      "node_type": "Construction Term",
+      "category": "Compliance",
+      "definition": "Weekly payroll reporting required on prevailing-wage projects, submitted under penalty of perjury.",
+      "used_in": "Compliance",
+      "id": "term:Certified payroll"
+    },
+    {
+      "label": "Change directive",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "A written instruction to proceed with a change before price and time are agreed. The work is certain, the commercial outcome is not.",
+      "used_in": "Contract administration",
+      "id": "term:Change directive"
+    },
+    {
+      "label": "Change order",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "An executed amendment to the contract adjusting scope, price, time or both. Until it is executed, the work is unprotected.",
+      "used_in": "Contract administration and cost control",
+      "id": "term:Change order"
+    },
+    {
+      "label": "Clash detection",
+      "node_type": "Construction Term",
+      "category": "Technology",
+      "definition": "Automated checking of the model for elements occupying the same space, such as a duct routing through a beam.",
+      "used_in": "Design and coordination",
+      "id": "term:Clash detection"
+    },
+    {
+      "label": "Competent person",
+      "node_type": "Construction Term",
+      "category": "Safety",
+      "definition": "A person capable of identifying hazards in the workplace and authorised to take prompt corrective action. The term carries specific meaning in safety regulation.",
+      "used_in": "Safety",
+      "id": "term:Competent person"
+    },
+    {
+      "label": "Composite rate",
+      "node_type": "Construction Term",
+      "category": "Estimating",
+      "definition": "A blended hourly rate for a crew of different trades or classifications, used where individual rates would be impractical.",
+      "used_in": "Estimating",
+      "id": "term:Composite rate"
+    },
+    {
+      "label": "Concurrent delay",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "Two or more delaying events overlapping in time, at least one of which is the owner's responsibility. It complicates entitlement to time and money.",
+      "used_in": "Claims and contract administration",
+      "id": "term:Concurrent delay"
+    },
+    {
+      "label": "Constructability review",
+      "node_type": "Construction Term",
+      "category": "Preconstruction",
+      "definition": "A review of the documents for buildability before construction starts, ideally with the people who will build the work.",
+      "used_in": "Preconstruction",
+      "id": "term:Constructability review"
+    },
+    {
+      "label": "Contingency",
+      "node_type": "Construction Term",
+      "category": "Estimating",
+      "definition": "An amount reserved for known unknowns. It is not an allowance, and it is not a substitute for fixing a bad estimate.",
+      "used_in": "Estimating and cost control",
+      "id": "term:Contingency"
+    },
+    {
+      "label": "Cost code",
+      "node_type": "Construction Term",
+      "category": "Cost control",
+      "definition": "The accounting label that ties a cost to a specific item of work, so actuals can be compared with the estimate. Forecasts inherit the quality of this coding.",
+      "used_in": "Job cost",
+      "id": "term:Cost code"
+    },
+    {
+      "label": "Cost-loaded schedule",
+      "node_type": "Construction Term",
+      "category": "Schedule",
+      "definition": "A schedule with the value or cost of each activity attached, used to generate billing and cash-flow curves.",
+      "used_in": "Schedule and finance",
+      "id": "term:Cost-loaded schedule"
+    },
+    {
+      "label": "CPI (Cost Performance Index)",
+      "node_type": "Construction Term",
+      "category": "Cost control",
+      "definition": "Earned value divided by actual cost. Above one means the work cost less than planned.",
+      "used_in": "Cost control and forecasting",
+      "id": "term:CPI (Cost Performance Index)"
+    },
+    {
+      "label": "Crew day rate",
+      "node_type": "Construction Term",
+      "category": "Estimating",
+      "definition": "The cost of a crew for one day, including labour, equipment and burden. Common in pipeline, earthwork and highway estimating.",
+      "used_in": "Estimating",
+      "id": "term:Crew day rate"
+    },
+    {
+      "label": "Critical path",
+      "node_type": "Construction Term",
+      "category": "Schedule",
+      "definition": "The sequence of activities whose delay delays the project finish, normally the longest path through the network with no total float.",
+      "used_in": "Schedule",
+      "id": "term:Critical path"
+    },
+    {
+      "label": "CSI MasterFormat",
+      "node_type": "Construction Term",
+      "category": "Classification",
+      "definition": "The North American numbering system for organising construction work into divisions and sections, licensed from CSI. This repository maps to division titles only.",
+      "used_in": "Estimating and specifications",
+      "id": "term:CSI MasterFormat"
+    },
+    {
+      "label": "Davis-Bacon Act",
+      "node_type": "Construction Term",
+      "category": "Compliance",
+      "definition": "US federal law requiring prevailing wages on federally funded construction contracts above a threshold.",
+      "used_in": "Compliance",
+      "id": "term:Davis-Bacon Act"
+    },
+    {
+      "label": "DBE / MBE / WBE",
+      "node_type": "Construction Term",
+      "category": "Compliance",
+      "definition": "Disadvantaged, minority and women business enterprise classifications, used for participation goals on many publicly funded projects.",
+      "used_in": "Compliance and bidding",
+      "id": "term:DBE / MBE / WBE"
+    },
+    {
+      "label": "Deferred submittal",
+      "node_type": "Construction Term",
+      "category": "Schedule",
+      "definition": "A portion of the work designed or detailed by a subcontractor and submitted after the main submittal cycle, such as a curtain wall or an elevator.",
+      "used_in": "Procurement",
+      "id": "term:Deferred submittal"
+    },
+    {
+      "label": "Design-build",
+      "node_type": "Construction Term",
+      "category": "Delivery",
+      "definition": "A delivery method where one entity is responsible for both design and construction under a single contract.",
+      "used_in": "Contracts and delivery",
+      "id": "term:Design-build"
+    },
+    {
+      "label": "DSO (Days Sales Outstanding)",
+      "node_type": "Construction Term",
+      "category": "Finance",
+      "definition": "Average days between billing and collection, calculated as receivables divided by daily revenue. A measure of how long your cash is out.",
+      "used_in": "Finance",
+      "id": "term:DSO (Days Sales Outstanding)"
+    },
+    {
+      "label": "EAC (Estimate At Completion)",
+      "node_type": "Construction Term",
+      "category": "Cost control",
+      "definition": "The forecast total cost of the work at completion, built from actuals, commitments and the remaining cost to complete.",
+      "used_in": "Cost control and forecasting",
+      "id": "term:EAC (Estimate At Completion)"
+    },
+    {
+      "label": "Earned value (EV)",
+      "node_type": "Construction Term",
+      "category": "Cost control",
+      "definition": "The budgeted value of work actually performed to date, as distinct from the cost of performing it.",
+      "used_in": "Cost control",
+      "id": "term:Earned value (EV)"
+    },
+    {
+      "label": "EMR (Experience Modification Rate)",
+      "node_type": "Construction Term",
+      "category": "Safety",
+      "definition": "An insurance rating factor comparing a company's loss history with its industry. Frequently used in prequalification and sometimes in bid scoring.",
+      "used_in": "Safety and prequalification",
+      "id": "term:EMR (Experience Modification Rate)"
+    },
+    {
+      "label": "ETC (Estimate To Complete)",
+      "node_type": "Construction Term",
+      "category": "Cost control",
+      "definition": "The remaining cost to finish the work, equal to the estimate at completion less actual cost to date.",
+      "used_in": "Cost control",
+      "id": "term:ETC (Estimate To Complete)"
+    },
+    {
+      "label": "Float",
+      "node_type": "Construction Term",
+      "category": "Schedule",
+      "definition": "Total float is how long an activity can slip without delaying completion; free float is how long it can slip without delaying the next activity.",
+      "used_in": "Schedule and claims",
+      "id": "term:Float"
+    },
+    {
+      "label": "Force majeure",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "A contractual clause excusing performance for events beyond either party's control, such as natural disasters, with notice obligations attached.",
+      "used_in": "Contracts",
+      "id": "term:Force majeure"
+    },
+    {
+      "label": "Front-loading",
+      "node_type": "Construction Term",
+      "category": "Commercial",
+      "definition": "Weighting a schedule of values so early payments exceed the work actually in place. It helps cash flow and damages credibility if challenged.",
+      "used_in": "Commercial management",
+      "id": "term:Front-loading"
+    },
+    {
+      "label": "G702",
+      "node_type": "Construction Term",
+      "category": "Documents",
+      "definition": "The AIA Application and Certificate for Payment, which summarises the contract sum, retainage and the amount due.",
+      "used_in": "Billing",
+      "id": "term:G702"
+    },
+    {
+      "label": "G703",
+      "node_type": "Construction Term",
+      "category": "Documents",
+      "definition": "The AIA Continuation Sheet that lists the schedule of values with work completed and stored materials per line.",
+      "used_in": "Billing",
+      "id": "term:G703"
+    },
+    {
+      "label": "General conditions",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "The contract terms covering rights, obligations, payment and dispute resolution, as distinct from the scope of work.",
+      "used_in": "Contracts",
+      "id": "term:General conditions"
+    },
+    {
+      "label": "GMP (Guaranteed Maximum Price)",
+      "node_type": "Construction Term",
+      "category": "Delivery",
+      "definition": "A contract form capping the price, often with a shared savings arrangement and a contingency controlled jointly.",
+      "used_in": "Contracts and delivery",
+      "id": "term:GMP (Guaranteed Maximum Price)"
+    },
+    {
+      "label": "Hard costs",
+      "node_type": "Construction Term",
+      "category": "Estimating",
+      "definition": "Costs of physical construction: labour, material, equipment and subcontracts.",
+      "used_in": "Estimating and finance",
+      "id": "term:Hard costs"
+    },
+    {
+      "label": "JHA (Job Hazard Analysis)",
+      "node_type": "Construction Term",
+      "category": "Safety",
+      "definition": "A written breakdown of a task into steps with the hazards and controls for each. Task-specific, not a generic template.",
+      "used_in": "Safety",
+      "id": "term:JHA (Job Hazard Analysis)"
+    },
+    {
+      "label": "Leading indicator",
+      "node_type": "Construction Term",
+      "category": "Safety",
+      "definition": "A measure of prevention activity, such as inspections completed or near misses reported, as opposed to an outcome such as a recordable injury.",
+      "used_in": "Safety",
+      "id": "term:Leading indicator"
+    },
+    {
+      "label": "Letter of intent",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "A document expressing intent to contract. Whether it creates obligations depends on its wording, so it should be reviewed before work begins on its basis.",
+      "used_in": "Contracts",
+      "id": "term:Letter of intent"
+    },
+    {
+      "label": "Lien waiver",
+      "node_type": "Construction Term",
+      "category": "Commercial",
+      "definition": "A document releasing mechanics lien rights, in conditional or unconditional and progress or final form. Unconditional waivers should not be signed before payment clears.",
+      "used_in": "Commercial management",
+      "id": "term:Lien waiver"
+    },
+    {
+      "label": "Liquidated damages",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "A pre-agreed sum per day for late completion, enforceable where it is a genuine pre-estimate of loss.",
+      "used_in": "Contracts and schedule",
+      "id": "term:Liquidated damages"
+    },
+    {
+      "label": "LOD (Level of Development)",
+      "node_type": "Construction Term",
+      "category": "Technology",
+      "definition": "A scale describing how much detail and reliability a model element carries at a given stage, such as LOD 350 for fabrication-level coordination.",
+      "used_in": "Design and coordination",
+      "id": "term:LOD (Level of Development)"
+    },
+    {
+      "label": "Long-lead item",
+      "node_type": "Construction Term",
+      "category": "Procurement",
+      "definition": "Equipment or material with a procurement duration that can drive the schedule, such as switchgear, elevators or curtain wall.",
+      "used_in": "Procurement and schedule",
+      "id": "term:Long-lead item"
+    },
+    {
+      "label": "Look-ahead schedule",
+      "node_type": "Construction Term",
+      "category": "Schedule",
+      "definition": "A short-interval plan, commonly three to six weeks, of what will actually be built next, used to remove constraints before they bite.",
+      "used_in": "Field planning",
+      "id": "term:Look-ahead schedule"
+    },
+    {
+      "label": "Mobilization",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "The preparatory phase of bringing labour, equipment and facilities to site, often billed as a separate schedule-of-values line.",
+      "used_in": "Contracts and billing",
+      "id": "term:Mobilization"
+    },
+    {
+      "label": "No-damage-for-delay clause",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "A contract clause barring delay damages. Enforcement varies by jurisdiction and there are recognised exceptions.",
+      "used_in": "Contracts and claims",
+      "id": "term:No-damage-for-delay clause"
+    },
+    {
+      "label": "Notice to proceed",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "Written instruction from the owner to begin the work, which usually starts the contract time.",
+      "used_in": "Contracts and schedule",
+      "id": "term:Notice to proceed"
+    },
+    {
+      "label": "O&P (Overhead and Profit)",
+      "node_type": "Construction Term",
+      "category": "Estimating",
+      "definition": "The contractor's indirect cost and fee added to a change or a cost-plus arrangement.",
+      "used_in": "Estimating and change orders",
+      "id": "term:O&P (Overhead and Profit)"
+    },
+    {
+      "label": "Overbilling",
+      "node_type": "Construction Term",
+      "category": "Finance",
+      "definition": "Billing more than the value of work performed. Cash-positive now, and a liability in the work in progress report.",
+      "used_in": "Finance",
+      "id": "term:Overbilling"
+    },
+    {
+      "label": "Pay application",
+      "node_type": "Construction Term",
+      "category": "Finance",
+      "definition": "The periodic submission requesting payment, usually on a G702 and G703 or an equivalent owner form.",
+      "used_in": "Billing",
+      "id": "term:Pay application"
+    },
+    {
+      "label": "Pay-if-paid",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "A clause making payment by the owner a condition precedent to payment down the chain. Enforceability varies by jurisdiction.",
+      "used_in": "Subcontracts",
+      "id": "term:Pay-if-paid"
+    },
+    {
+      "label": "Pay-when-paid",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "A clause setting the timing of payment down the chain once the owner pays, as distinct from making payment conditional.",
+      "used_in": "Subcontracts",
+      "id": "term:Pay-when-paid"
+    },
+    {
+      "label": "PCO (Potential Change Order)",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "A priced change that has not yet been executed. Tracked separately so unapproved change exposure is visible rather than absorbed.",
+      "used_in": "Cost control",
+      "id": "term:PCO (Potential Change Order)"
+    },
+    {
+      "label": "Percentage-of-completion",
+      "node_type": "Construction Term",
+      "category": "Finance",
+      "definition": "A revenue recognition method recognising income in proportion to costs or progress, with a WIP schedule reconciling billed and earned amounts.",
+      "used_in": "Finance",
+      "id": "term:Percentage-of-completion"
+    },
+    {
+      "label": "Performance bond",
+      "node_type": "Construction Term",
+      "category": "Commercial",
+      "definition": "A surety guarantee of performance, usually for the full contract value, called in when the contractor fails to perform.",
+      "used_in": "Contracts",
+      "id": "term:Performance bond"
+    },
+    {
+      "label": "Point cloud",
+      "node_type": "Construction Term",
+      "category": "Technology",
+      "definition": "A dense set of measured points captured by laser scanning, used for as-built verification and dimensioning existing conditions.",
+      "used_in": "Survey and verification",
+      "id": "term:Point cloud"
+    },
+    {
+      "label": "Production rate",
+      "node_type": "Construction Term",
+      "category": "Estimating",
+      "definition": "Units of work installed per unit of time by a defined crew, the basis for durations and labour cost. Your own history beats published tables.",
+      "used_in": "Estimating",
+      "id": "term:Production rate"
+    },
+    {
+      "label": "Punch list",
+      "node_type": "Construction Term",
+      "category": "Quality",
+      "definition": "The list of incomplete, defective or missing work identified at substantial completion and closed out before final payment.",
+      "used_in": "Closeout",
+      "id": "term:Punch list"
+    },
+    {
+      "label": "Quantity takeoff",
+      "node_type": "Construction Term",
+      "category": "Estimating",
+      "definition": "Measuring quantities of work from the drawings and specifications, item by item, before pricing.",
+      "used_in": "Estimating",
+      "id": "term:Quantity takeoff"
+    },
+    {
+      "label": "Retainage",
+      "node_type": "Construction Term",
+      "category": "Finance",
+      "definition": "A percentage withheld from each progress payment, released at milestones such as substantial completion and final completion.",
+      "used_in": "Finance and contracts",
+      "id": "term:Retainage"
+    },
+    {
+      "label": "RFI (Request for Information)",
+      "node_type": "Construction Term",
+      "category": "Documents",
+      "definition": "A formal question about the documents. Late answers are a common cause of delay, so RFI ageing is worth tracking.",
+      "used_in": "Contract administration",
+      "id": "term:RFI (Request for Information)"
+    },
+    {
+      "label": "Schedule of values",
+      "node_type": "Construction Term",
+      "category": "Finance",
+      "definition": "The itemised breakdown of the contract sum used as the basis for progress billing, ideally aligned with the cost estimate.",
+      "used_in": "Billing",
+      "id": "term:Schedule of values"
+    },
+    {
+      "label": "Shop drawing",
+      "node_type": "Construction Term",
+      "category": "Documents",
+      "definition": "A contractor or subcontractor drawing showing fabrication or installation detail, reviewed by the design team for conformance.",
+      "used_in": "Procurement",
+      "id": "term:Shop drawing"
+    },
+    {
+      "label": "Soft costs",
+      "node_type": "Construction Term",
+      "category": "Finance",
+      "definition": "Non-construction costs such as design fees, permits, legal and financing.",
+      "used_in": "Finance",
+      "id": "term:Soft costs"
+    },
+    {
+      "label": "Special inspection",
+      "node_type": "Construction Term",
+      "category": "Quality",
+      "definition": "Independent inspection of specified work such as welds, structural masonry or firestopping, required by code on many projects.",
+      "used_in": "Quality and compliance",
+      "id": "term:Special inspection"
+    },
+    {
+      "label": "Subcontractor default insurance",
+      "node_type": "Construction Term",
+      "category": "Commercial",
+      "definition": "Insurance that covers the cost of a subcontractor default, used as an alternative to requiring performance bonds from every trade.",
+      "used_in": "Commercial management",
+      "id": "term:Subcontractor default insurance"
+    },
+    {
+      "label": "Submittal",
+      "node_type": "Construction Term",
+      "category": "Documents",
+      "definition": "Product data, samples or drawings submitted for review before installation, with a review cycle that belongs in the schedule.",
+      "used_in": "Procurement",
+      "id": "term:Submittal"
+    },
+    {
+      "label": "Substantial completion",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "The stage at which the work is sufficiently complete for the owner to use it for its intended purpose. It normally triggers warranties, retainage release and handover.",
+      "used_in": "Contracts and closeout",
+      "id": "term:Substantial completion"
+    },
+    {
+      "label": "T&M (Time and Materials)",
+      "node_type": "Construction Term",
+      "category": "Contracts",
+      "definition": "Payment based on actual labour hours and material cost plus an agreed markup, used where scope cannot be defined in advance.",
+      "used_in": "Contracts and change orders",
+      "id": "term:T&M (Time and Materials)"
+    },
+    {
+      "label": "TCO (Temporary Certificate of Occupancy)",
+      "node_type": "Construction Term",
+      "category": "Permits",
+      "definition": "Permission to occupy all or part of a building before all conditions of the final certificate are satisfied.",
+      "used_in": "Closeout",
+      "id": "term:TCO (Temporary Certificate of Occupancy)"
+    },
+    {
+      "label": "Three week lookahead",
+      "node_type": "Construction Term",
+      "category": "Schedule",
+      "definition": "A rolling short-interval plan that the field team owns. The single most useful schedule artefact on most jobs.",
+      "used_in": "Field planning",
+      "id": "term:Three week lookahead"
+    },
+    {
+      "label": "Toolbox talk",
+      "node_type": "Construction Term",
+      "category": "Safety",
+      "definition": "A short, task-relevant safety briefing delivered before work. Task-specific talks land better than generic ones.",
+      "used_in": "Safety",
+      "id": "term:Toolbox talk"
+    },
+    {
+      "label": "Total float",
+      "node_type": "Construction Term",
+      "category": "Schedule",
+      "definition": "The amount of time an activity can be delayed without delaying project completion. Consumed float is a leading indicator of trouble.",
+      "used_in": "Schedule",
+      "id": "term:Total float"
+    },
+    {
+      "label": "TRIR / DART",
+      "node_type": "Construction Term",
+      "category": "Safety",
+      "definition": "Total recordable incident rate and days away, restricted or transferred rate, both normalised per 200,000 hours worked.",
+      "used_in": "Safety",
+      "id": "term:TRIR / DART"
+    },
+    {
+      "label": "Turnover package",
+      "node_type": "Construction Term",
+      "category": "Closeout",
+      "definition": "The assembled closeout documentation: as-builts, warranties, O&M manuals, test results and spare parts.",
+      "used_in": "Closeout",
+      "id": "term:Turnover package"
+    },
+    {
+      "label": "Unapproved change order",
+      "node_type": "Construction Term",
+      "category": "Cost control",
+      "definition": "Work performed on direction without an executed change order. One of the most common ways a job looks healthy until its final month.",
+      "used_in": "Cost control",
+      "id": "term:Unapproved change order"
+    },
+    {
+      "label": "Unbalanced bid",
+      "node_type": "Construction Term",
+      "category": "Commercial",
+      "definition": "A bid pricing some items above and others below cost to improve cash flow, or to exploit an anticipated quantity change.",
+      "used_in": "Bidding",
+      "id": "term:Unbalanced bid"
+    },
+    {
+      "label": "Underbilling",
+      "node_type": "Construction Term",
+      "category": "Finance",
+      "definition": "Billing less than the value of work performed: a receivable in the work in progress report, and a cash-flow problem.",
+      "used_in": "Finance",
+      "id": "term:Underbilling"
+    },
+    {
+      "label": "WBS (Work Breakdown Structure)",
+      "node_type": "Construction Term",
+      "category": "Planning",
+      "definition": "The hierarchical decomposition of scope into manageable pieces, commonly aligned with cost codes and the schedule.",
+      "used_in": "Planning and cost control",
+      "id": "term:WBS (Work Breakdown Structure)"
+    },
+    {
+      "label": "WIP (Work In Progress)",
+      "node_type": "Construction Term",
+      "category": "Finance",
+      "definition": "The report comparing cost and earned revenue with billings, showing over- or under-billed positions across jobs.",
+      "used_in": "Finance",
+      "id": "term:WIP (Work In Progress)"
+    },
+    {
+      "label": "Gypsum board",
+      "node_type": "Material",
+      "planning_low_percent": "10",
+      "planning_high_percent": "15",
+      "basis": "boarded area",
+      "drivers": "Cut pattern, layout, damage, level of finish",
+      "notes": "Higher for small rooms and heavy penetrations",
+      "id": "material:Gypsum board"
+    },
+    {
+      "label": "Metal studs and track",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "10",
+      "basis": "framed area",
+      "drivers": "Opening count, layout, cutting losses",
+      "notes": "Track waste is usually lower than stud waste",
+      "id": "material:Metal studs and track"
+    },
+    {
+      "label": "Wood framing lumber",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "10",
+      "basis": "framed area",
+      "drivers": "Cut patterns, species lengths available, reuse",
+      "notes": "Reusing offcuts lowers the top of the range",
+      "id": "material:Wood framing lumber"
+    },
+    {
+      "label": "Concrete",
+      "node_type": "Material",
+      "planning_low_percent": "3",
+      "planning_high_percent": "8",
+      "basis": "ordered volume",
+      "drivers": "Over-pour, pump losses, washout, returned loads",
+      "notes": "An over-order is not the same as waste; track both",
+      "id": "material:Concrete"
+    },
+    {
+      "label": "Reinforcing steel",
+      "node_type": "Material",
+      "planning_low_percent": "3",
+      "planning_high_percent": "5",
+      "basis": "installed weight",
+      "drivers": "Cut lengths, laps, chairs, rolling margin",
+      "notes": "Laps belong in the takeoff, not in the waste factor",
+      "id": "material:Reinforcing steel"
+    },
+    {
+      "label": "Masonry block",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "10",
+      "basis": "wall face area",
+      "drivers": "Openings, coursing adjustments, breakage",
+      "notes": "Breakage rises with handling and site storage",
+      "id": "material:Masonry block"
+    },
+    {
+      "label": "Brick",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "8",
+      "basis": "elevation area",
+      "drivers": "Bond pattern, cuts at openings, breakage",
+      "notes": "Sold by the thousand in many markets",
+      "id": "material:Brick"
+    },
+    {
+      "label": "Roof membrane",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "10",
+      "basis": "roof area",
+      "drivers": "Perimeter details, penetrations, sheet width",
+      "notes": "Fleece-backed and single-ply differ in offcut reuse",
+      "id": "material:Roof membrane"
+    },
+    {
+      "label": "Rigid insulation",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "10",
+      "basis": "treated area",
+      "drivers": "Board size, penetrations, taping",
+      "notes": "Cut boards are rarely reusable",
+      "id": "material:Rigid insulation"
+    },
+    {
+      "label": "Spray polyurethane foam",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "10",
+      "basis": "treated area",
+      "drivers": "Substrate profile, thickness tolerance, overspray",
+      "notes": "Yield is expressed in board feet; check the manufacturer data",
+      "id": "material:Spray polyurethane foam"
+    },
+    {
+      "label": "Batt insulation",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "10",
+      "basis": "treated area",
+      "drivers": "Cavity irregularity, compression, offcuts",
+      "notes": "Compression reduces R-value rather than saving material",
+      "id": "material:Batt insulation"
+    },
+    {
+      "label": "Ceramic and porcelain tile",
+      "node_type": "Material",
+      "planning_low_percent": "10",
+      "planning_high_percent": "15",
+      "basis": "installed area",
+      "drivers": "Format size, pattern, cuts, level of finish",
+      "notes": "Diagonal or herringbone layouts sit at the top of the range",
+      "id": "material:Ceramic and porcelain tile"
+    },
+    {
+      "label": "Resilient flooring",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "10",
+      "basis": "installed area",
+      "drivers": "Room geometry, seams, adhesive coverage",
+      "notes": "Sheet goods reuse offcuts better than tile formats",
+      "id": "material:Resilient flooring"
+    },
+    {
+      "label": "Carpet",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "10",
+      "basis": "installed area",
+      "drivers": "Pattern matching, roll width, seam layout",
+      "notes": "Patterned carpet can exceed the range materially",
+      "id": "material:Carpet"
+    },
+    {
+      "label": "Paint and coatings",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "10",
+      "basis": "substrate area",
+      "drivers": "Texture, application method, touch-up",
+      "notes": "Touch-up often consumes more than the application",
+      "id": "material:Paint and coatings"
+    },
+    {
+      "label": "Sheet metal ductwork",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "15",
+      "basis": "sheet metal weight",
+      "drivers": "Nesting efficiency, gauge changes, fittings",
+      "notes": "Fabrication nesting dominates; site waste is small",
+      "id": "material:Sheet metal ductwork"
+    },
+    {
+      "label": "Pipe and fittings",
+      "node_type": "Material",
+      "planning_low_percent": "3",
+      "planning_high_percent": "8",
+      "basis": "pipe length",
+      "drivers": "Cut lengths, spooling, threading losses",
+      "notes": "Small-diameter work wastes more proportionally",
+      "id": "material:Pipe and fittings"
+    },
+    {
+      "label": "Electrical conduit",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "10",
+      "basis": "conduit length",
+      "drivers": "Bends, offsets, terminations",
+      "notes": "Bend losses are avoidable with planning",
+      "id": "material:Electrical conduit"
+    },
+    {
+      "label": "Wire and cable",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "10",
+      "basis": "cable length",
+      "drivers": "Pull lengths, terminations, slack at devices",
+      "notes": "Slack required by specification is not waste",
+      "id": "material:Wire and cable"
+    },
+    {
+      "label": "Structural steel",
+      "node_type": "Material",
+      "planning_low_percent": "2",
+      "planning_high_percent": "5",
+      "basis": "fabricated weight",
+      "drivers": "Mill lengths, connections, rolling margin",
+      "notes": "Connection material is often already in the weight",
+      "id": "material:Structural steel"
+    },
+    {
+      "label": "Asphalt concrete",
+      "node_type": "Material",
+      "planning_low_percent": "3",
+      "planning_high_percent": "8",
+      "basis": "placed tonnage",
+      "drivers": "Yield, truck spillage, joints",
+      "notes": "Yield varies with the surface being paved",
+      "id": "material:Asphalt concrete"
+    },
+    {
+      "label": "Aggregate base course",
+      "node_type": "Material",
+      "planning_low_percent": "5",
+      "planning_high_percent": "10",
+      "basis": "placed tonnage",
+      "drivers": "Compaction, subgrade loss, haulage spillage",
+      "notes": "Compaction is a volume change, not a loss",
+      "id": "material:Aggregate base course"
+    },
+    {
+      "label": "Precast concrete",
+      "node_type": "Material",
+      "planning_low_percent": "1",
+      "planning_high_percent": "3",
+      "basis": "erected units",
+      "drivers": "Handling, cracks, dimensional tolerance",
+      "notes": "Shop-fabricated units have low site waste",
+      "id": "material:Precast concrete"
+    },
+    {
+      "label": "Glass and glazing",
+      "node_type": "Material",
+      "planning_low_percent": "2",
+      "planning_high_percent": "5",
+      "basis": "glazed area",
+      "drivers": "Breakage, size tolerance, remakes",
+      "notes": "Breakage rises with handling on site",
+      "id": "material:Glass and glazing"
+    },
+    {
+      "label": "Common earth",
+      "node_type": "Earthwork Material",
+      "bank_to_loose_low_percent": "15",
+      "bank_to_loose_high_percent": "25",
+      "compacted_shrink_low_percent": "5",
+      "compacted_shrink_high_percent": "15",
+      "notes": "Swell depends on moisture and handling method",
+      "id": "earthwork:Common earth"
+    },
+    {
+      "label": "Sand and gravel",
+      "node_type": "Earthwork Material",
+      "bank_to_loose_low_percent": "10",
+      "bank_to_loose_high_percent": "15",
+      "compacted_shrink_low_percent": "5",
+      "compacted_shrink_high_percent": "10",
+      "notes": "Granular soils swell less than cohesive soils",
+      "id": "earthwork:Sand and gravel"
+    },
+    {
+      "label": "Clay",
+      "node_type": "Earthwork Material",
+      "bank_to_loose_low_percent": "20",
+      "bank_to_loose_high_percent": "30",
+      "compacted_shrink_low_percent": "10",
+      "compacted_shrink_high_percent": "20",
+      "notes": "Swell rises as moisture content increases",
+      "id": "earthwork:Clay"
+    },
+    {
+      "label": "Silty clay",
+      "node_type": "Earthwork Material",
+      "bank_to_loose_low_percent": "15",
+      "bank_to_loose_high_percent": "25",
+      "compacted_shrink_low_percent": "8",
+      "compacted_shrink_high_percent": "18",
+      "notes": "Intermediate between clay and common earth",
+      "id": "earthwork:Silty clay"
+    },
+    {
+      "label": "Rock blasted",
+      "node_type": "Earthwork Material",
+      "bank_to_loose_low_percent": "40",
+      "bank_to_loose_high_percent": "60",
+      "compacted_shrink_low_percent": "0",
+      "compacted_shrink_high_percent": "0",
+      "notes": "Rock does not shrink; it bulks permanently when broken",
+      "id": "earthwork:Rock blasted"
+    },
+    {
+      "label": "Topsoil stripped",
+      "node_type": "Earthwork Material",
+      "bank_to_loose_low_percent": "10",
+      "bank_to_loose_high_percent": "25",
+      "compacted_shrink_low_percent": "0",
+      "compacted_shrink_high_percent": "0",
+      "notes": "Stockpile volume includes a moisture and handling allowance",
+      "id": "earthwork:Topsoil stripped"
+    },
+    {
+      "label": "Crushed stone base",
+      "node_type": "Earthwork Material",
+      "bank_to_loose_low_percent": "0",
+      "bank_to_loose_high_percent": "0",
+      "compacted_shrink_low_percent": "15",
+      "compacted_shrink_high_percent": "25",
+      "notes": "Placed under compaction; use placed tons for payment",
+      "id": "earthwork:Crushed stone base"
+    },
+    {
+      "label": "LF",
+      "node_type": "Measurement Unit",
+      "id": "unit:LF"
+    },
+    {
+      "label": "SF",
+      "node_type": "Measurement Unit",
+      "id": "unit:SF"
+    },
+    {
+      "label": "LF to SF",
+      "node_type": "Unit Conversion",
+      "category": "Length",
+      "factor": "0.0",
+      "applies_to": "linear to area",
+      "notes": "Not convertible without width; listed to prevent misuse",
+      "id": "conversion:0"
+    },
+    {
+      "label": "FT",
+      "node_type": "Measurement Unit",
+      "id": "unit:FT"
+    },
+    {
+      "label": "M",
+      "node_type": "Measurement Unit",
+      "id": "unit:M"
+    },
+    {
+      "label": "FT to M",
+      "node_type": "Unit Conversion",
+      "category": "Length",
+      "factor": "0.3048",
+      "applies_to": "general",
+      "notes": "Exact",
+      "id": "conversion:1"
+    },
+    {
+      "label": "M to FT",
+      "node_type": "Unit Conversion",
+      "category": "Length",
+      "factor": "3.28084",
+      "applies_to": "general",
+      "notes": "Reciprocal of above",
+      "id": "conversion:2"
+    },
+    {
+      "label": "MI",
+      "node_type": "Measurement Unit",
+      "id": "unit:MI"
+    },
+    {
+      "label": "MI to FT",
+      "node_type": "Unit Conversion",
+      "category": "Length",
+      "factor": "5280.0",
+      "applies_to": "general",
+      "notes": "Exact",
+      "id": "conversion:3"
+    },
+    {
+      "label": "SY",
+      "node_type": "Measurement Unit",
+      "id": "unit:SY"
+    },
+    {
+      "label": "SF to SY",
+      "node_type": "Unit Conversion",
+      "category": "Area",
+      "factor": "0.111111",
+      "applies_to": "general",
+      "notes": "Nine square feet per square yard",
+      "id": "conversion:4"
+    },
+    {
+      "label": "SY to SF",
+      "node_type": "Unit Conversion",
+      "category": "Area",
+      "factor": "9.0",
+      "applies_to": "general",
+      "notes": "Exact",
+      "id": "conversion:5"
+    },
+    {
+      "label": "M2",
+      "node_type": "Measurement Unit",
+      "id": "unit:M2"
+    },
+    {
+      "label": "SF to M2",
+      "node_type": "Unit Conversion",
+      "category": "Area",
+      "factor": "0.092903",
+      "applies_to": "general",
+      "notes": "Exact to six decimals",
+      "id": "conversion:6"
+    },
+    {
+      "label": "SQ",
+      "node_type": "Measurement Unit",
+      "id": "unit:SQ"
+    },
+    {
+      "label": "SQ to SF",
+      "node_type": "Unit Conversion",
+      "category": "Area",
+      "factor": "100.0",
+      "applies_to": "roofing",
+      "notes": "One roofing square equals 100 square feet",
+      "id": "conversion:7"
+    },
+    {
+      "label": "ACRE",
+      "node_type": "Measurement Unit",
+      "id": "unit:ACRE"
+    },
+    {
+      "label": "ACRE to SF",
+      "node_type": "Unit Conversion",
+      "category": "Area",
+      "factor": "43560.0",
+      "applies_to": "sitwork",
+      "notes": "Exact",
+      "id": "conversion:8"
+    },
+    {
+      "label": "CF",
+      "node_type": "Measurement Unit",
+      "id": "unit:CF"
+    },
+    {
+      "label": "CY",
+      "node_type": "Measurement Unit",
+      "id": "unit:CY"
+    },
+    {
+      "label": "CF to CY",
+      "node_type": "Unit Conversion",
+      "category": "Volume",
+      "factor": "0.037037",
+      "applies_to": "general",
+      "notes": "Twenty-seven cubic feet per cubic yard",
+      "id": "conversion:9"
+    },
+    {
+      "label": "CY to CF",
+      "node_type": "Unit Conversion",
+      "category": "Volume",
+      "factor": "27.0",
+      "applies_to": "general",
+      "notes": "Exact",
+      "id": "conversion:10"
+    },
+    {
+      "label": "M3",
+      "node_type": "Measurement Unit",
+      "id": "unit:M3"
+    },
+    {
+      "label": "CY to M3",
+      "node_type": "Unit Conversion",
+      "category": "Volume",
+      "factor": "0.764555",
+      "applies_to": "general",
+      "notes": "Exact to six decimals",
+      "id": "conversion:11"
+    },
+    {
+      "label": "GAL",
+      "node_type": "Measurement Unit",
+      "id": "unit:GAL"
+    },
+    {
+      "label": "CF to GAL",
+      "node_type": "Unit Conversion",
+      "category": "Volume",
+      "factor": "7.48052",
+      "applies_to": "water and liquids",
+      "notes": "US gallons",
+      "id": "conversion:12"
+    },
+    {
+      "label": "GAL to CF",
+      "node_type": "Unit Conversion",
+      "category": "Volume",
+      "factor": "0.133681",
+      "applies_to": "liquids",
+      "notes": "Reciprocal of above",
+      "id": "conversion:13"
+    },
+    {
+      "label": "LB",
+      "node_type": "Measurement Unit",
+      "id": "unit:LB"
+    },
+    {
+      "label": "TON",
+      "node_type": "Measurement Unit",
+      "id": "unit:TON"
+    },
+    {
+      "label": "LB to TON",
+      "node_type": "Unit Conversion",
+      "category": "Weight",
+      "factor": "0.0005",
+      "applies_to": "general",
+      "notes": "Short ton of 2000 pounds",
+      "id": "conversion:14"
+    },
+    {
+      "label": "TON to LB",
+      "node_type": "Unit Conversion",
+      "category": "Weight",
+      "factor": "2000.0",
+      "applies_to": "general",
+      "notes": "Exact",
+      "id": "conversion:15"
+    },
+    {
+      "label": "TONNE",
+      "node_type": "Measurement Unit",
+      "id": "unit:TONNE"
+    },
+    {
+      "label": "TON to TONNE",
+      "node_type": "Unit Conversion",
+      "category": "Weight",
+      "factor": "0.907185",
+      "applies_to": "general",
+      "notes": "Short ton to metric tonne",
+      "id": "conversion:16"
+    },
+    {
+      "label": "TONNE to TON",
+      "node_type": "Unit Conversion",
+      "category": "Weight",
+      "factor": "1.10231",
+      "applies_to": "general",
+      "notes": "Metric tonne to short ton",
+      "id": "conversion:17"
+    },
+    {
+      "label": "PSF",
+      "node_type": "Measurement Unit",
+      "id": "unit:PSF"
+    },
+    {
+      "label": "KSF",
+      "node_type": "Measurement Unit",
+      "id": "unit:KSF"
+    },
+    {
+      "label": "PSF to KSF",
+      "node_type": "Unit Conversion",
+      "category": "Mass per area",
+      "factor": "0.001",
+      "applies_to": "structural loading",
+      "notes": "Kips per square foot",
+      "id": "conversion:18"
+    },
+    {
+      "label": "PSI",
+      "node_type": "Measurement Unit",
+      "id": "unit:PSI"
+    },
+    {
+      "label": "FT_HEAD",
+      "node_type": "Measurement Unit",
+      "id": "unit:FT_HEAD"
+    },
+    {
+      "label": "PSI to FT_HEAD",
+      "node_type": "Unit Conversion",
+      "category": "Pressure",
+      "factor": "2.30666",
+      "applies_to": "water and fluids",
+      "notes": "Feet of water column",
+      "id": "conversion:19"
+    },
+    {
+      "label": "FT_HEAD to PSI",
+      "node_type": "Unit Conversion",
+      "category": "Pressure",
+      "factor": "0.433528",
+      "applies_to": "water and fluids",
+      "notes": "Reciprocal of above",
+      "id": "conversion:20"
+    },
+    {
+      "label": "CF_SF",
+      "node_type": "Measurement Unit",
+      "id": "unit:CF_SF"
+    },
+    {
+      "label": "IN",
+      "node_type": "Measurement Unit",
+      "id": "unit:IN"
+    },
+    {
+      "label": "CF_SF to IN",
+      "node_type": "Unit Conversion",
+      "category": "Volume per area",
+      "factor": "12.0",
+      "applies_to": "civil and sitework",
+      "notes": "Cubic feet per square foot expressed in inches",
+      "id": "conversion:21"
+    },
+    {
+      "label": "PCF",
+      "node_type": "Measurement Unit",
+      "id": "unit:PCF"
+    },
+    {
+      "label": "KG_M3",
+      "node_type": "Measurement Unit",
+      "id": "unit:KG_M3"
+    },
+    {
+      "label": "PCF to KG_M3",
+      "node_type": "Unit Conversion",
+      "category": "Density",
+      "factor": "16.0185",
+      "applies_to": "materials",
+      "notes": "Pounds per cubic foot to kilograms per cubic metre",
+      "id": "conversion:22"
+    },
+    {
+      "label": "KWH",
+      "node_type": "Measurement Unit",
+      "id": "unit:KWH"
+    },
+    {
+      "label": "BTU",
+      "node_type": "Measurement Unit",
+      "id": "unit:BTU"
+    },
+    {
+      "label": "KWH to BTU",
+      "node_type": "Unit Conversion",
+      "category": "Energy",
+      "factor": "3412.14",
+      "applies_to": "mechanical and electrical",
+      "notes": "Approximate conversion in common use",
+      "id": "conversion:23"
+    },
+    {
+      "label": "TON_REFRIG",
+      "node_type": "Measurement Unit",
+      "id": "unit:TON_REFRIG"
+    },
+    {
+      "label": "BTU_HR",
+      "node_type": "Measurement Unit",
+      "id": "unit:BTU_HR"
+    },
+    {
+      "label": "TON_REFRIG to BTU_HR",
+      "node_type": "Unit Conversion",
+      "category": "Power",
+      "factor": "12000.0",
+      "applies_to": "mechanical",
+      "notes": "One ton of refrigeration",
+      "id": "conversion:24"
+    },
+    {
+      "label": "HP",
+      "node_type": "Measurement Unit",
+      "id": "unit:HP"
+    },
+    {
+      "label": "W",
+      "node_type": "Measurement Unit",
+      "id": "unit:W"
+    },
+    {
+      "label": "HP to W",
+      "node_type": "Unit Conversion",
+      "category": "Power",
+      "factor": "745.7",
+      "applies_to": "mechanical and electrical",
+      "notes": "Mechanical horsepower",
+      "id": "conversion:25"
+    },
+    {
+      "label": "DEGREE",
+      "node_type": "Measurement Unit",
+      "id": "unit:DEGREE"
+    },
+    {
+      "label": "PERCENT",
+      "node_type": "Measurement Unit",
+      "id": "unit:PERCENT"
+    },
+    {
+      "label": "DEGREE to PERCENT",
+      "node_type": "Unit Conversion",
+      "category": "Angle",
+      "factor": "1.74551",
+      "applies_to": "civil and sitework",
+      "notes": "Percent slope is not linear in degrees",
+      "id": "conversion:26"
+    },
+    {
+      "label": "EA",
+      "node_type": "Measurement Unit",
+      "id": "unit:EA"
+    },
+    {
+      "label": "LS",
+      "node_type": "Measurement Unit",
+      "id": "unit:LS"
+    },
+    {
+      "label": "EA to LS",
+      "node_type": "Unit Conversion",
+      "category": "Quantity",
+      "factor": "0.0",
+      "applies_to": "counting to lump sum",
+      "notes": "Not convertible; lump sum used where measurement is impractical",
+      "id": "conversion:27"
+    },
+    {
+      "label": "CONCRETE_CY",
+      "node_type": "Measurement Unit",
+      "id": "unit:CONCRETE_CY"
+    },
+    {
+      "label": "CONCRETE_TON",
+      "node_type": "Measurement Unit",
+      "id": "unit:CONCRETE_TON"
+    },
+    {
+      "label": "CONCRETE_CY to CONCRETE_TON",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "2.0",
+      "applies_to": "concrete",
+      "notes": "Normal-weight concrete at about 145 to 150 pounds per cubic foot; verify for lightweight mixes",
+      "id": "conversion:28"
+    },
+    {
+      "label": "AGGREGATE_CY",
+      "node_type": "Measurement Unit",
+      "id": "unit:AGGREGATE_CY"
+    },
+    {
+      "label": "AGGREGATE_TON",
+      "node_type": "Measurement Unit",
+      "id": "unit:AGGREGATE_TON"
+    },
+    {
+      "label": "AGGREGATE_CY to AGGREGATE_TON",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "1.4",
+      "applies_to": "aggregate",
+      "notes": "Range roughly 1.35 to 1.5 short tons per cubic yard by gradation and moisture",
+      "id": "conversion:29"
+    },
+    {
+      "label": "ASPHALT_SY_IN",
+      "node_type": "Measurement Unit",
+      "id": "unit:ASPHALT_SY_IN"
+    },
+    {
+      "label": "ASPHALT_TON",
+      "node_type": "Measurement Unit",
+      "id": "unit:ASPHALT_TON"
+    },
+    {
+      "label": "ASPHALT_SY_IN to ASPHALT_TON",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "0.055",
+      "applies_to": "asphalt paving",
+      "notes": "About 110 pounds per square yard per inch of compacted thickness",
+      "id": "conversion:30"
+    },
+    {
+      "label": "REBAR_3",
+      "node_type": "Measurement Unit",
+      "id": "unit:REBAR_3"
+    },
+    {
+      "label": "REBAR_LB_FT",
+      "node_type": "Measurement Unit",
+      "id": "unit:REBAR_LB_FT"
+    },
+    {
+      "label": "REBAR_3 to REBAR_LB_FT",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "0.376",
+      "applies_to": "reinforcing",
+      "notes": "Number 3 bar; ASTM standard nominal weights",
+      "id": "conversion:31"
+    },
+    {
+      "label": "REBAR_4",
+      "node_type": "Measurement Unit",
+      "id": "unit:REBAR_4"
+    },
+    {
+      "label": "REBAR_4 to REBAR_LB_FT",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "0.668",
+      "applies_to": "reinforcing",
+      "notes": "Number 4 bar",
+      "id": "conversion:32"
+    },
+    {
+      "label": "REBAR_5",
+      "node_type": "Measurement Unit",
+      "id": "unit:REBAR_5"
+    },
+    {
+      "label": "REBAR_5 to REBAR_LB_FT",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "1.043",
+      "applies_to": "reinforcing",
+      "notes": "Number 5 bar",
+      "id": "conversion:33"
+    },
+    {
+      "label": "REBAR_6",
+      "node_type": "Measurement Unit",
+      "id": "unit:REBAR_6"
+    },
+    {
+      "label": "REBAR_6 to REBAR_LB_FT",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "1.502",
+      "applies_to": "reinforcing",
+      "notes": "Number 6 bar",
+      "id": "conversion:34"
+    },
+    {
+      "label": "REBAR_7",
+      "node_type": "Measurement Unit",
+      "id": "unit:REBAR_7"
+    },
+    {
+      "label": "REBAR_7 to REBAR_LB_FT",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "2.044",
+      "applies_to": "reinforcing",
+      "notes": "Number 7 bar",
+      "id": "conversion:35"
+    },
+    {
+      "label": "REBAR_8",
+      "node_type": "Measurement Unit",
+      "id": "unit:REBAR_8"
+    },
+    {
+      "label": "REBAR_8 to REBAR_LB_FT",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "2.67",
+      "applies_to": "reinforcing",
+      "notes": "Number 8 bar",
+      "id": "conversion:36"
+    },
+    {
+      "label": "REBAR_9",
+      "node_type": "Measurement Unit",
+      "id": "unit:REBAR_9"
+    },
+    {
+      "label": "REBAR_9 to REBAR_LB_FT",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "3.4",
+      "applies_to": "reinforcing",
+      "notes": "Number 9 bar",
+      "id": "conversion:37"
+    },
+    {
+      "label": "REBAR_10",
+      "node_type": "Measurement Unit",
+      "id": "unit:REBAR_10"
+    },
+    {
+      "label": "REBAR_10 to REBAR_LB_FT",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "4.303",
+      "applies_to": "reinforcing",
+      "notes": "Number 10 bar",
+      "id": "conversion:38"
+    },
+    {
+      "label": "REBAR_11",
+      "node_type": "Measurement Unit",
+      "id": "unit:REBAR_11"
+    },
+    {
+      "label": "REBAR_11 to REBAR_LB_FT",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "5.313",
+      "applies_to": "reinforcing",
+      "notes": "Number 11 bar",
+      "id": "conversion:39"
+    },
+    {
+      "label": "STEEL_PLATE_LB",
+      "node_type": "Measurement Unit",
+      "id": "unit:STEEL_PLATE_LB"
+    },
+    {
+      "label": "STEEL_PLATE_SF_IN",
+      "node_type": "Measurement Unit",
+      "id": "unit:STEEL_PLATE_SF_IN"
+    },
+    {
+      "label": "STEEL_PLATE_LB to STEEL_PLATE_SF_IN",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "40.8",
+      "applies_to": "steel",
+      "notes": "Pounds per square foot per inch of thickness at 490 pounds per cubic foot",
+      "id": "conversion:40"
+    },
+    {
+      "label": "LUMBER_BF",
+      "node_type": "Measurement Unit",
+      "id": "unit:LUMBER_BF"
+    },
+    {
+      "label": "LUMBER_BF to CF",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "0.083333",
+      "applies_to": "wood",
+      "notes": "Board foot equals 144 cubic inches",
+      "id": "conversion:41"
+    },
+    {
+      "label": "DRYWALL_HALF_LB",
+      "node_type": "Measurement Unit",
+      "id": "unit:DRYWALL_HALF_LB"
+    },
+    {
+      "label": "DRYWALL_SF",
+      "node_type": "Measurement Unit",
+      "id": "unit:DRYWALL_SF"
+    },
+    {
+      "label": "DRYWALL_HALF_LB to DRYWALL_SF",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "1.6",
+      "applies_to": "gypsum board",
+      "notes": "Nominal weight of half-inch board per square foot; verify by product data",
+      "id": "conversion:42"
+    },
+    {
+      "label": "DRYWALL_FIVE_EIGHTH_LB",
+      "node_type": "Measurement Unit",
+      "id": "unit:DRYWALL_FIVE_EIGHTH_LB"
+    },
+    {
+      "label": "DRYWALL_FIVE_EIGHTH_LB to DRYWALL_SF",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "2.2",
+      "applies_to": "gypsum board",
+      "notes": "Nominal weight of five-eighth inch board per square foot",
+      "id": "conversion:43"
+    },
+    {
+      "label": "CMU_8X8X16",
+      "node_type": "Measurement Unit",
+      "id": "unit:CMU_8X8X16"
+    },
+    {
+      "label": "SF_WALL",
+      "node_type": "Measurement Unit",
+      "id": "unit:SF_WALL"
+    },
+    {
+      "label": "CMU_8X8X16 to SF_WALL",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "1.125",
+      "applies_to": "masonry",
+      "notes": "Blocks per square foot of wall including mortar joints",
+      "id": "conversion:44"
+    },
+    {
+      "label": "BRICK_MODULAR",
+      "node_type": "Measurement Unit",
+      "id": "unit:BRICK_MODULAR"
+    },
+    {
+      "label": "BRICK_MODULAR to SF_WALL",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "6.75",
+      "applies_to": "masonry",
+      "notes": "Modular brick per square foot of wall with nominal mortar joint",
+      "id": "conversion:45"
+    },
+    {
+      "label": "CONCRETE_WASTE",
+      "node_type": "Measurement Unit",
+      "id": "unit:CONCRETE_WASTE"
+    },
+    {
+      "label": "CONCRETE_WASTE to CY",
+      "node_type": "Unit Conversion",
+      "category": "Material",
+      "factor": "1.05",
+      "applies_to": "concrete",
+      "notes": "Planning allowance only; see waste factors dataset",
+      "id": "conversion:46"
+    },
+    {
+      "label": "Cost Performance Index (CPI)",
+      "node_type": "Construction Metric",
+      "formula": "EV / AC",
+      "inputs": "Earned value, actual cost",
+      "unit": "ratio",
+      "interpretation": "Above 1.0 means work cost less than the budget for it",
+      "caveats": "Unreliable before about 15 to 20 percent complete",
+      "id": "metric:Cost Performance Index (CPI)"
+    },
+    {
+      "label": "Schedule Performance Index (SPI)",
+      "node_type": "Construction Metric",
+      "formula": "EV / PV",
+      "inputs": "Earned value, planned value",
+      "unit": "ratio",
+      "interpretation": "Above 1.0 means more work is in place than planned",
+      "caveats": "Cost-weighted, so it is not a measure of the critical path",
+      "id": "metric:Schedule Performance Index (SPI)"
+    },
+    {
+      "label": "Cost Variance (CV)",
+      "node_type": "Construction Metric",
+      "formula": "EV - AC",
+      "inputs": "Earned value, actual cost",
+      "unit": "currency",
+      "interpretation": "Positive is favourable",
+      "caveats": "Same early-project caveat as CPI",
+      "id": "metric:Cost Variance (CV)"
+    },
+    {
+      "label": "Schedule Variance (SV)",
+      "node_type": "Construction Metric",
+      "formula": "EV - PV",
+      "inputs": "Earned value, planned value",
+      "unit": "currency",
+      "interpretation": "Positive is ahead of plan",
+      "caveats": "A positive SV with a late critical path is common and misleading",
+      "id": "metric:Schedule Variance (SV)"
+    },
+    {
+      "label": "Estimate At Completion - performance basis",
+      "node_type": "Construction Metric",
+      "formula": "BAC / CPI",
+      "inputs": "Budget at completion, CPI",
+      "unit": "currency",
+      "interpretation": "Projects the overrun if the current cost efficiency persists",
+      "caveats": "Assumes the current efficiency continues, which is a judgement",
+      "id": "metric:Estimate At Completion - performance basis"
+    },
+    {
+      "label": "Estimate At Completion - bottom up",
+      "node_type": "Construction Metric",
+      "formula": "AC + ETC",
+      "inputs": "Actual cost, estimate to complete",
+      "unit": "currency",
+      "interpretation": "The most defensible forecast where the cost to complete is maintained",
+      "caveats": "Only as good as the cost to complete behind it",
+      "id": "metric:Estimate At Completion - bottom up"
+    },
+    {
+      "label": "Estimate At Completion - atypical variance",
+      "node_type": "Construction Metric",
+      "formula": "AC + (BAC - EV)",
+      "inputs": "Actual cost, budget at completion, earned value",
+      "unit": "currency",
+      "interpretation": "Projects no repeat of past variance",
+      "caveats": "Rarely true in practice; use for one-off disruption only",
+      "id": "metric:Estimate At Completion - atypical variance"
+    },
+    {
+      "label": "Estimate To Complete (ETC)",
+      "node_type": "Construction Metric",
+      "formula": "EAC - AC",
+      "inputs": "Estimate at completion, actual cost",
+      "unit": "currency",
+      "interpretation": "Remaining cost to finish",
+      "caveats": "Define whether commitments are included to avoid double counting",
+      "id": "metric:Estimate To Complete (ETC)"
+    },
+    {
+      "label": "Variance At Completion (VAC)",
+      "node_type": "Construction Metric",
+      "formula": "BAC - EAC",
+      "inputs": "Budget at completion, estimate at completion",
+      "unit": "currency",
+      "interpretation": "Negative means forecast overrun",
+      "caveats": "Restate BAC if the budget was revised without a change order",
+      "id": "metric:Variance At Completion (VAC)"
+    },
+    {
+      "label": "To Complete Performance Index (TCPI)",
+      "node_type": "Construction Metric",
+      "formula": "(BAC - EV) / (BAC - AC)",
+      "inputs": "BAC, EV, AC",
+      "unit": "ratio",
+      "interpretation": "The efficiency needed to finish on budget; above 1.0 means harder than achieved so far",
+      "caveats": "Above about 1.1 the recovery is usually not credible",
+      "id": "metric:To Complete Performance Index (TCPI)"
+    },
+    {
+      "label": "Percent complete - cost basis",
+      "node_type": "Construction Metric",
+      "formula": "AC / EAC",
+      "inputs": "Actual cost, estimate at completion",
+      "unit": "percent",
+      "interpretation": "Cost consumed against forecast final cost",
+      "caveats": "Can look flattering when recorded cost lags field progress",
+      "id": "metric:Percent complete - cost basis"
+    },
+    {
+      "label": "Percent complete - physical",
+      "node_type": "Construction Metric",
+      "formula": "installed quantity / total quantity",
+      "inputs": "quantity records",
+      "unit": "percent",
+      "interpretation": "Physical progress by measured quantities",
+      "caveats": "Needs a consistent unit and current quantities to mean anything",
+      "id": "metric:Percent complete - physical"
+    },
+    {
+      "label": "Work in place",
+      "node_type": "Construction Metric",
+      "formula": "EV",
+      "inputs": "Earned value",
+      "unit": "currency",
+      "interpretation": "Value of work performed to date under the contract",
+      "caveats": "Commonly disputed with subcontractors; agree the measurement method",
+      "id": "metric:Work in place"
+    },
+    {
+      "label": "Overbilling / underbilling",
+      "node_type": "Construction Metric",
+      "formula": "billings to date - EV",
+      "inputs": "Billings, earned value",
+      "unit": "currency",
+      "interpretation": "Positive is overbilled, negative is underbilled",
+      "caveats": "The core of the work in progress report and a cash-flow signal",
+      "id": "metric:Overbilling / underbilling"
+    },
+    {
+      "label": "Gross margin at completion",
+      "node_type": "Construction Metric",
+      "formula": "(contract value - EAC) / contract value",
+      "inputs": "Contract value, EAC",
+      "unit": "percent",
+      "interpretation": "Forecast margin on the job",
+      "caveats": "Excludes unapproved change orders unless you decide to include them",
+      "id": "metric:Gross margin at completion"
+    },
+    {
+      "label": "Labour productivity index",
+      "node_type": "Construction Metric",
+      "formula": "earned hours / actual hours",
+      "inputs": "Budgeted hours to date, actual hours",
+      "unit": "ratio",
+      "interpretation": "Above 1.0 means fewer hours than budgeted for the work installed",
+      "caveats": "Only valid if hours are coded to the same cost codes as the estimate",
+      "id": "metric:Labour productivity index"
+    },
+    {
+      "label": "Percent of budget consumed",
+      "node_type": "Construction Metric",
+      "formula": "AC / BAC",
+      "inputs": "Actual cost, budget at completion",
+      "unit": "percent",
+      "interpretation": "How much of the budget is spent regardless of progress",
+      "caveats": "Read with percent complete; the gap between the two is the warning",
+      "id": "metric:Percent of budget consumed"
+    },
+    {
+      "label": "Backlog",
+      "node_type": "Construction Metric",
+      "formula": "remaining revenue on awarded unperformed work",
+      "inputs": "contract values and progress",
+      "unit": "currency",
+      "interpretation": "Work under contract that has not yet been performed",
+      "caveats": "Depends on a disciplined definition of 'awarded'",
+      "id": "metric:Backlog"
+    },
+    {
+      "label": "Days Sales Outstanding (DSO)",
+      "node_type": "Construction Metric",
+      "formula": "AR / (revenue / 365)",
+      "inputs": "Accounts receivable, revenue",
+      "unit": "days",
+      "interpretation": "Average collection period",
+      "caveats": "Distorted by retentions and by a few large late payers",
+      "id": "metric:Days Sales Outstanding (DSO)"
+    },
+    {
+      "label": "Retention receivable",
+      "node_type": "Construction Metric",
+      "formula": "retention percent x billings to date",
+      "inputs": "Retention rate, billings",
+      "unit": "currency",
+      "interpretation": "Cash held back until release milestones",
+      "caveats": "Check the release conditions in the subcontract, not just the rate",
+      "id": "metric:Retention receivable"
+    },
+    {
+      "label": "Working capital gap",
+      "node_type": "Construction Metric",
+      "formula": "peak month outflows - peak month inflows",
+      "inputs": "Cash forecast by month",
+      "unit": "currency",
+      "interpretation": "The shallowest point in the cash forecast",
+      "caveats": "Driven by billing cycle and pay-when-paid chains, not only by job performance",
+      "id": "metric:Working capital gap"
+    },
+    {
+      "label": "Schedule slip against baseline",
+      "node_type": "Construction Metric",
+      "formula": "forecast finish - baseline finish",
+      "inputs": "Schedule data",
+      "unit": "days",
+      "interpretation": "Negative is ahead, positive is late",
+      "caveats": "Only meaningful against an unedited baseline",
+      "id": "metric:Schedule slip against baseline"
+    },
+    {
+      "label": "Float consumed",
+      "node_type": "Construction Metric",
+      "formula": "baseline total float - current total float",
+      "inputs": "Schedule data",
+      "unit": "days",
+      "interpretation": "How much contingency the plan has already used up",
+      "caveats": "A leading indicator, and easy to obscure with logic changes",
+      "id": "metric:Float consumed"
+    },
+    {
+      "label": "Cost to complete (remaining uncommitted)",
+      "node_type": "Construction Metric",
+      "formula": "EAC - AC - commitments outstanding",
+      "inputs": "EAC, AC, commitments",
+      "unit": "currency",
+      "interpretation": "The portion of the forecast not yet committed or spent",
+      "caveats": "Define consistently with accounting to avoid double counting commitments",
+      "id": "metric:Cost to complete (remaining uncommitted)"
+    },
+    {
+      "label": "Mobilisation and temporary facilities",
+      "node_type": "Construction Activity",
+      "step": "1",
+      "trade": "General",
+      "predecessor": "Contract award and notice to proceed",
+      "duration_driver": "Size and duration of the project",
+      "common_constraint": "Site access and utility connection dates",
+      "id": "activity:1"
+    },
+    {
+      "label": "Control and benchmark establishment",
+      "node_type": "Construction Activity",
+      "step": "2",
+      "trade": "Survey",
+      "predecessor": "Mobilisation",
+      "duration_driver": "Site size and complexity",
+      "common_constraint": "Approval of the control plan",
+      "id": "activity:2"
+    },
+    {
+      "label": "Selective demolition and disposal",
+      "node_type": "Construction Activity",
+      "step": "3",
+      "trade": "Demolition",
+      "predecessor": "Survey control",
+      "duration_driver": "Floor area and structure type",
+      "common_constraint": "Hazardous material survey and abatement clearance",
+      "id": "activity:3"
+    },
+    {
+      "label": "Clearing and grubbing",
+      "node_type": "Construction Activity",
+      "step": "4",
+      "trade": "Sitework",
+      "predecessor": "Survey control",
+      "duration_driver": "Plan area and vegetation",
+      "common_constraint": "Erosion control permit conditions",
+      "id": "activity:4"
+    },
+    {
+      "label": "Bulk excavation",
+      "node_type": "Construction Activity",
+      "step": "5",
+      "trade": "Sitework",
+      "predecessor": "Clearing and grubbing",
+      "duration_driver": "Bank volume and haul distance",
+      "common_constraint": "Spoil disposal location and haul permits",
+      "id": "activity:5"
+    },
+    {
+      "label": "Support of excavation",
+      "node_type": "Construction Activity",
+      "step": "6",
+      "trade": "Shoring",
+      "predecessor": "Partial bulk excavation",
+      "duration_driver": "Depth and soil conditions",
+      "common_constraint": "Engineered design and adjacent property monitoring",
+      "id": "activity:6"
+    },
+    {
+      "label": "Footings and pile caps",
+      "node_type": "Construction Activity",
+      "step": "7",
+      "trade": "Concrete",
+      "predecessor": "Bulk excavation and dewatering",
+      "duration_driver": "Volume and number of pours",
+      "common_constraint": "Inspection of subgrade and reinforcement",
+      "id": "activity:7"
+    },
+    {
+      "label": "Foundation walls",
+      "node_type": "Construction Activity",
+      "step": "8",
+      "trade": "Concrete",
+      "predecessor": "Footings",
+      "duration_driver": "Wall area and forming system",
+      "common_constraint": "Cure time before backfill",
+      "id": "activity:8"
+    },
+    {
+      "label": "Below-grade waterproofing",
+      "node_type": "Construction Activity",
+      "step": "9",
+      "trade": "Waterproofing",
+      "predecessor": "Foundation walls",
+      "duration_driver": "Treatment area",
+      "common_constraint": "Surface preparation and weather window",
+      "id": "activity:9"
+    },
+    {
+      "label": "Backfill and compaction",
+      "node_type": "Construction Activity",
+      "step": "10",
+      "trade": "Sitework",
+      "predecessor": "Waterproofing",
+      "duration_driver": "Volume and lift thickness",
+      "common_constraint": "Compaction testing frequency",
+      "id": "activity:10"
+    },
+    {
+      "label": "Slab on grade",
+      "node_type": "Construction Activity",
+      "step": "11",
+      "trade": "Concrete",
+      "predecessor": "Backfill and underslab services",
+      "duration_driver": "Area and thickness",
+      "common_constraint": "Cure time and moisture testing before finishes",
+      "id": "activity:11"
+    },
+    {
+      "label": "Structural steel erection",
+      "node_type": "Construction Activity",
+      "step": "12",
+      "trade": "Steel",
+      "predecessor": "Footings and embed plates",
+      "duration_driver": "Erected tonnage",
+      "common_constraint": "Mill release and fabrication lead time",
+      "id": "activity:12"
+    },
+    {
+      "label": "Metal decking",
+      "node_type": "Construction Activity",
+      "step": "13",
+      "trade": "Steel",
+      "predecessor": "Structural steel framing",
+      "duration_driver": "Deck area",
+      "common_constraint": "Sequencing with concrete pours",
+      "id": "activity:13"
+    },
+    {
+      "label": "Elevated slab pours",
+      "node_type": "Construction Activity",
+      "step": "14",
+      "trade": "Concrete",
+      "predecessor": "Metal decking and reinforcement",
+      "duration_driver": "Pour size and cure cycle",
+      "common_constraint": "Formwork and reshoring cycles",
+      "id": "activity:14"
+    },
+    {
+      "label": "Exterior framing and sheathing",
+      "node_type": "Construction Activity",
+      "step": "15",
+      "trade": "Envelope",
+      "predecessor": "Structural frame complete",
+      "duration_driver": "Framed area",
+      "common_constraint": "Weather tightness before interior works",
+      "id": "activity:15"
+    },
+    {
+      "label": "Roof membrane and flashing",
+      "node_type": "Construction Activity",
+      "step": "16",
+      "trade": "Roofing",
+      "predecessor": "Framing and curbs",
+      "duration_driver": "Roof area and penetrations",
+      "common_constraint": "Crane access and roofing weather window",
+      "id": "activity:16"
+    },
+    {
+      "label": "Windows storefront and curtain wall",
+      "node_type": "Construction Activity",
+      "step": "17",
+      "trade": "Envelope",
+      "predecessor": "Structural openings complete",
+      "duration_driver": "Elevation area",
+      "common_constraint": "Fabrication lead time and glazing delivery",
+      "id": "activity:17"
+    },
+    {
+      "label": "Underground and in-slab rough-in",
+      "node_type": "Construction Activity",
+      "step": "18",
+      "trade": "Mechanical",
+      "predecessor": "Structural frame or slab pour sequence",
+      "duration_driver": "Pipe length and fixture count",
+      "common_constraint": "Coordination with concrete pour schedule",
+      "id": "activity:18"
+    },
+    {
+      "label": "Underground and in-slab rough-in",
+      "node_type": "Construction Activity",
+      "step": "19",
+      "trade": "Electrical",
+      "predecessor": "Structural frame sequence",
+      "duration_driver": "Conduit length and panel count",
+      "common_constraint": "Coordination with concrete pour schedule",
+      "id": "activity:19"
+    },
+    {
+      "label": "Overhead rough-in",
+      "node_type": "Construction Activity",
+      "step": "20",
+      "trade": "Mechanical",
+      "predecessor": "Envelope weather tight",
+      "duration_driver": "Duct weight and pipe length",
+      "common_constraint": "Ceiling space coordination and clash resolution",
+      "id": "activity:20"
+    },
+    {
+      "label": "Overhead rough-in and cabling",
+      "node_type": "Construction Activity",
+      "step": "21",
+      "trade": "Electrical",
+      "predecessor": "Envelope weather tight",
+      "duration_driver": "Cable length and device count",
+      "common_constraint": "Coordination with mechanical above ceilings",
+      "id": "activity:21"
+    },
+    {
+      "label": "Sprinkler rough-in",
+      "node_type": "Construction Activity",
+      "step": "22",
+      "trade": "Fire Protection",
+      "predecessor": "Overhead coordination complete",
+      "duration_driver": "Head count and pipe length",
+      "common_constraint": "Inspection before ceiling closure",
+      "id": "activity:22"
+    },
+    {
+      "label": "Thermal and acoustic insulation",
+      "node_type": "Construction Activity",
+      "step": "23",
+      "trade": "Insulation",
+      "predecessor": "Rough-in inspections passed",
+      "duration_driver": "Treated area",
+      "common_constraint": "Coordination with drywall board schedule",
+      "id": "activity:23"
+    },
+    {
+      "label": "Gypsum board and finishing",
+      "node_type": "Construction Activity",
+      "step": "24",
+      "trade": "Drywall",
+      "predecessor": "Insulation and rough-in",
+      "duration_driver": "Board area and level of finish",
+      "common_constraint": "Drying time between coats",
+      "id": "activity:24"
+    },
+    {
+      "label": "Suspended ceilings",
+      "node_type": "Construction Activity",
+      "step": "25",
+      "trade": "Ceilings",
+      "predecessor": "Finishing complete in the zone",
+      "duration_driver": "Ceiling area",
+      "common_constraint": "Above-ceiling inspection before grid install",
+      "id": "activity:25"
+    },
+    {
+      "label": "Flooring and wall finishes",
+      "node_type": "Construction Activity",
+      "step": "26",
+      "trade": "Finishes",
+      "predecessor": "Ceilings and painting complete in the zone",
+      "duration_driver": "Installed area",
+      "common_constraint": "Moisture and temperature conditions on site",
+      "id": "activity:26"
+    },
+    {
+      "label": "Elevator installation and commissioning",
+      "node_type": "Construction Activity",
+      "step": "27",
+      "trade": "Conveying",
+      "predecessor": "Shaft complete and power available",
+      "duration_driver": "Number of cars",
+      "common_constraint": "Commissioning lead time and inspection",
+      "id": "activity:27"
+    },
+    {
+      "label": "Toilet accessories signage and lockers",
+      "node_type": "Construction Activity",
+      "step": "28",
+      "trade": "Specialties",
+      "predecessor": "Finishes complete",
+      "duration_driver": "Door count and sign type",
+      "common_constraint": "Delivery lead time and fire rating approvals",
+      "id": "activity:28"
+    },
+    {
+      "label": "Commissioning and integrated systems testing",
+      "node_type": "Construction Activity",
+      "step": "29",
+      "trade": "Testing",
+      "predecessor": "Mechanical and electrical complete",
+      "duration_driver": "System count and complexity",
+      "common_constraint": "Witnessing by the design team and AHJ",
+      "id": "activity:29"
+    },
+    {
+      "label": "Punch list and closeout documentation",
+      "node_type": "Construction Activity",
+      "step": "30",
+      "trade": "Closeout",
+      "predecessor": "Substantial completion",
+      "duration_driver": "Punch item count",
+      "common_constraint": "Owner acceptance and final inspection sign-off",
+      "id": "activity:30"
+    },
+    {
+      "label": "Clearing and grubbing",
+      "node_type": "Pay Unit",
+      "csi_division": "31",
+      "trade": "Sitework",
+      "pay_unit": "ACRE",
+      "measure_basis": "plan area",
+      "notes": "Measured in place; strip depth excluded",
+      "id": "pay_unit:0"
+    },
+    {
+      "label": "Bulk excavation",
+      "node_type": "Pay Unit",
+      "csi_division": "31",
+      "trade": "Sitework",
+      "pay_unit": "CY",
+      "measure_basis": "bank volume",
+      "notes": "Bank measure, not loose; swell allowance applied separately",
+      "id": "pay_unit:1"
+    },
+    {
+      "label": "Structural fill",
+      "node_type": "Pay Unit",
+      "csi_division": "31",
+      "trade": "Sitework",
+      "pay_unit": "CY",
+      "measure_basis": "compacted volume",
+      "notes": "Compacted in place, tested lifts",
+      "id": "pay_unit:2"
+    },
+    {
+      "label": "Topsoil strip and stockpile",
+      "node_type": "Pay Unit",
+      "csi_division": "31",
+      "trade": "Sitework",
+      "pay_unit": "CY",
+      "measure_basis": "loose volume",
+      "notes": "Stockpile volume with swell",
+      "id": "pay_unit:3"
+    },
+    {
+      "label": "Sewer and water mains",
+      "node_type": "Pay Unit",
+      "csi_division": "33",
+      "trade": "Utilities",
+      "pay_unit": "LF",
+      "measure_basis": "centerline length",
+      "notes": "Depth and bedding class priced separately",
+      "id": "pay_unit:4"
+    },
+    {
+      "label": "Reinforced concrete footings",
+      "node_type": "Pay Unit",
+      "csi_division": "3",
+      "trade": "Concrete",
+      "pay_unit": "CY",
+      "measure_basis": "net concrete volume",
+      "notes": "Formwork and rebar measured separately",
+      "id": "pay_unit:5"
+    },
+    {
+      "label": "Concrete slab on grade",
+      "node_type": "Pay Unit",
+      "csi_division": "3",
+      "trade": "Concrete",
+      "pay_unit": "SF",
+      "measure_basis": "plan area",
+      "notes": "Thickness and reinforcement stated in the scope description",
+      "id": "pay_unit:6"
+    },
+    {
+      "label": "Concrete slab on deck",
+      "node_type": "Pay Unit",
+      "csi_division": "3",
+      "trade": "Concrete",
+      "pay_unit": "SF",
+      "measure_basis": "plan area",
+      "notes": "Deck and shear studs excluded unless stated",
+      "id": "pay_unit:7"
+    },
+    {
+      "label": "Concrete formwork",
+      "node_type": "Pay Unit",
+      "csi_division": "3",
+      "trade": "Concrete",
+      "pay_unit": "SF",
+      "measure_basis": "contact area",
+      "notes": "Contact area of forms, not slab area",
+      "id": "pay_unit:8"
+    },
+    {
+      "label": "Reinforcing steel",
+      "node_type": "Pay Unit",
+      "csi_division": "3",
+      "trade": "Concrete",
+      "pay_unit": "TON",
+      "measure_basis": "installed weight",
+      "notes": "Includes laps and waste; exclude chairs unless stated",
+      "id": "pay_unit:9"
+    },
+    {
+      "label": "Masonry walls",
+      "node_type": "Pay Unit",
+      "csi_division": "4",
+      "trade": "Masonry",
+      "pay_unit": "SF",
+      "measure_basis": "wall face area",
+      "notes": "Openings deducted above a stated threshold",
+      "id": "pay_unit:10"
+    },
+    {
+      "label": "Masonry veneer",
+      "node_type": "Pay Unit",
+      "csi_division": "4",
+      "trade": "Masonry",
+      "pay_unit": "SF",
+      "measure_basis": "elevation area",
+      "notes": "Anchors and flashing listed separately",
+      "id": "pay_unit:11"
+    },
+    {
+      "label": "Structural steel",
+      "node_type": "Pay Unit",
+      "csi_division": "5",
+      "trade": "Steel",
+      "pay_unit": "TON",
+      "measure_basis": "erected weight",
+      "notes": "Connection design and painting excluded unless stated",
+      "id": "pay_unit:12"
+    },
+    {
+      "label": "Steel decking",
+      "node_type": "Pay Unit",
+      "csi_division": "5",
+      "trade": "Steel",
+      "pay_unit": "SF",
+      "measure_basis": "deck area",
+      "notes": "Measured after openings and penetrations",
+      "id": "pay_unit:13"
+    },
+    {
+      "label": "Metal stud framing",
+      "node_type": "Pay Unit",
+      "csi_division": "9",
+      "trade": "Drywall",
+      "pay_unit": "SF",
+      "measure_basis": "wall face area",
+      "notes": "One side for a single-sided measure, both faces for partitions",
+      "id": "pay_unit:14"
+    },
+    {
+      "label": "Gypsum board",
+      "node_type": "Pay Unit",
+      "csi_division": "9",
+      "trade": "Drywall",
+      "pay_unit": "SF",
+      "measure_basis": "boarded area",
+      "notes": "Board area including joints, excludes finish",
+      "id": "pay_unit:15"
+    },
+    {
+      "label": "Acoustic ceiling",
+      "node_type": "Pay Unit",
+      "csi_division": "9",
+      "trade": "Ceilings",
+      "pay_unit": "SF",
+      "measure_basis": "ceiling area",
+      "notes": "Grid and tile measured together unless listed separately",
+      "id": "pay_unit:16"
+    },
+    {
+      "label": "Suspended acoustic grid",
+      "node_type": "Pay Unit",
+      "csi_division": "9",
+      "trade": "Ceilings",
+      "pay_unit": "SF",
+      "measure_basis": "ceiling area",
+      "notes": "Perimeter trim and hangers included",
+      "id": "pay_unit:17"
+    },
+    {
+      "label": "Flooring",
+      "node_type": "Pay Unit",
+      "csi_division": "9",
+      "trade": "Flooring",
+      "pay_unit": "SF",
+      "measure_basis": "installed area",
+      "notes": "Allowance for waste stated in the scope",
+      "id": "pay_unit:18"
+    },
+    {
+      "label": "Paint and coatings",
+      "node_type": "Pay Unit",
+      "csi_division": "9",
+      "trade": "Paint",
+      "pay_unit": "SF",
+      "measure_basis": "substrate area",
+      "notes": "Number of coats stated; primer listed separately",
+      "id": "pay_unit:19"
+    },
+    {
+      "label": "Roofing membrane",
+      "node_type": "Pay Unit",
+      "csi_division": "7",
+      "trade": "Roofing",
+      "pay_unit": "SQ",
+      "measure_basis": "roof area",
+      "notes": "Square equals 100 square feet; upstands and flashings excluded",
+      "id": "pay_unit:20"
+    },
+    {
+      "label": "Waterproofing",
+      "node_type": "Pay Unit",
+      "csi_division": "7",
+      "trade": "Waterproofing",
+      "pay_unit": "SF",
+      "measure_basis": "treatment area",
+      "notes": "Surface preparation stated separately",
+      "id": "pay_unit:21"
+    },
+    {
+      "label": "Spray foam insulation",
+      "node_type": "Pay Unit",
+      "csi_division": "7",
+      "trade": "Insulation",
+      "pay_unit": "SF",
+      "measure_basis": "treated area",
+      "notes": "Thickness and board feet stated where priced by volume",
+      "id": "pay_unit:22"
+    },
+    {
+      "label": "Insulation",
+      "node_type": "Pay Unit",
+      "csi_division": "7",
+      "trade": "Insulation",
+      "pay_unit": "SF",
+      "measure_basis": "treated area",
+      "notes": "R-value stated in the scope description",
+      "id": "pay_unit:23"
+    },
+    {
+      "label": "Aluminium windows",
+      "node_type": "Pay Unit",
+      "csi_division": "8",
+      "trade": "Glazing",
+      "pay_unit": "EA",
+      "measure_basis": "count",
+      "notes": "Sizes and glazing type specified per type rather than per unit",
+      "id": "pay_unit:24"
+    },
+    {
+      "label": "Glazed curtain wall",
+      "node_type": "Pay Unit",
+      "csi_division": "8",
+      "trade": "Glazing",
+      "pay_unit": "SF",
+      "measure_basis": "elevation area",
+      "notes": "Frames, glass and sealants measured together",
+      "id": "pay_unit:25"
+    },
+    {
+      "label": "Doors frames and hardware",
+      "node_type": "Pay Unit",
+      "csi_division": "8",
+      "trade": "Doors",
+      "pay_unit": "EA",
+      "measure_basis": "count",
+      "notes": "Sets priced as a whole with hardware schedule reference",
+      "id": "pay_unit:26"
+    },
+    {
+      "label": "Fire sprinkler piping",
+      "node_type": "Pay Unit",
+      "csi_division": "21",
+      "trade": "Fire Protection",
+      "pay_unit": "LF",
+      "measure_basis": "pipe length",
+      "notes": "Heads and valves counted separately",
+      "id": "pay_unit:27"
+    },
+    {
+      "label": "Fire sprinkler heads",
+      "node_type": "Pay Unit",
+      "csi_division": "21",
+      "trade": "Fire Protection",
+      "pay_unit": "EA",
+      "measure_basis": "count",
+      "notes": "Coverage density stated in the scope",
+      "id": "pay_unit:28"
+    },
+    {
+      "label": "Plumbing fixture rough-in",
+      "node_type": "Pay Unit",
+      "csi_division": "22",
+      "trade": "Plumbing",
+      "pay_unit": "EA",
+      "measure_basis": "count",
+      "notes": "Fixture carrier and venting included per fixture type",
+      "id": "pay_unit:29"
+    },
+    {
+      "label": "Sanitary drainage",
+      "node_type": "Pay Unit",
+      "csi_division": "22",
+      "trade": "Plumbing",
+      "pay_unit": "LF",
+      "measure_basis": "pipe length",
+      "notes": "Fittings and hangers included; excavation excluded",
+      "id": "pay_unit:30"
+    },
+    {
+      "label": "Water distribution",
+      "node_type": "Pay Unit",
+      "csi_division": "22",
+      "trade": "Plumbing",
+      "pay_unit": "LF",
+      "measure_basis": "pipe length",
+      "notes": "Insulation and valving listed separately",
+      "id": "pay_unit:31"
+    },
+    {
+      "label": "Ductwork",
+      "node_type": "Pay Unit",
+      "csi_division": "23",
+      "trade": "HVAC",
+      "pay_unit": "LB",
+      "measure_basis": "sheet metal weight",
+      "notes": "Duct weight basis; insulation listed separately",
+      "id": "pay_unit:32"
+    },
+    {
+      "label": "HVAC equipment",
+      "node_type": "Pay Unit",
+      "csi_division": "23",
+      "trade": "HVAC",
+      "pay_unit": "EA",
+      "measure_basis": "count",
+      "notes": "Curb, rigging and commissioning connections excluded unless stated",
+      "id": "pay_unit:33"
+    },
+    {
+      "label": "Refrigerant piping",
+      "node_type": "Pay Unit",
+      "csi_division": "23",
+      "trade": "HVAC",
+      "pay_unit": "LF",
+      "measure_basis": "pipe length",
+      "notes": "Insulation and hangers included",
+      "id": "pay_unit:34"
+    },
+    {
+      "label": "Electrical feeders",
+      "node_type": "Pay Unit",
+      "csi_division": "26",
+      "trade": "Electrical",
+      "pay_unit": "LF",
+      "measure_basis": "conduit or cable length",
+      "notes": "Terminations priced separately",
+      "id": "pay_unit:35"
+    },
+    {
+      "label": "Branch wiring devices",
+      "node_type": "Pay Unit",
+      "csi_division": "26",
+      "trade": "Electrical",
+      "pay_unit": "EA",
+      "measure_basis": "count",
+      "notes": "Per device with plate; circuiting excluded",
+      "id": "pay_unit:36"
+    },
+    {
+      "label": "Lighting fixtures",
+      "node_type": "Pay Unit",
+      "csi_division": "26",
+      "trade": "Electrical",
+      "pay_unit": "EA",
+      "measure_basis": "count",
+      "notes": "Rough-in per fixture excluded unless stated",
+      "id": "pay_unit:37"
+    },
+    {
+      "label": "Switchgear and panels",
+      "node_type": "Pay Unit",
+      "csi_division": "26",
+      "trade": "Electrical",
+      "pay_unit": "EA",
+      "measure_basis": "count",
+      "notes": "Concrete housekeeping pads and grounding listed separately",
+      "id": "pay_unit:38"
+    },
+    {
+      "label": "Grounding and bonding",
+      "node_type": "Pay Unit",
+      "csi_division": "26",
+      "trade": "Electrical",
+      "pay_unit": "LS",
+      "measure_basis": "lump sum",
+      "notes": "Used where measurement is impractical",
+      "id": "pay_unit:39"
+    },
+    {
+      "label": "Site lighting",
+      "node_type": "Pay Unit",
+      "csi_division": "26",
+      "trade": "Electrical",
+      "pay_unit": "EA",
+      "measure_basis": "count",
+      "notes": "Foundations and pole assemblies listed separately",
+      "id": "pay_unit:40"
+    },
+    {
+      "label": "Elevator equipment",
+      "node_type": "Pay Unit",
+      "csi_division": "14",
+      "trade": "Conveying",
+      "pay_unit": "EA",
+      "measure_basis": "count",
+      "notes": "Hoistway construction and power supply excluded",
+      "id": "pay_unit:41"
+    },
+    {
+      "label": "Demolition selective",
+      "node_type": "Pay Unit",
+      "csi_division": "2",
+      "trade": "Demolition",
+      "pay_unit": "SF",
+      "measure_basis": "floor area",
+      "notes": "Hazardous material abatement excluded",
+      "id": "pay_unit:42"
+    },
+    {
+      "label": "Concrete saw cutting",
+      "node_type": "Pay Unit",
+      "csi_division": "2",
+      "trade": "Demolition",
+      "pay_unit": "LF",
+      "measure_basis": "cut length",
+      "notes": "Thickness stated; disposal listed separately",
+      "id": "pay_unit:43"
+    },
+    {
+      "label": "Testing and inspection",
+      "node_type": "Pay Unit",
+      "csi_division": "1",
+      "trade": "General Requirements",
+      "pay_unit": "LS",
+      "measure_basis": "lump sum",
+      "notes": "Scope by discipline and frequency stated",
+      "id": "pay_unit:44"
+    },
+    {
+      "label": "Temporary facilities",
+      "node_type": "Pay Unit",
+      "csi_division": "1",
+      "trade": "General Requirements",
+      "pay_unit": "LS",
+      "measure_basis": "lump sum",
+      "notes": "Duration stated in the scope description",
+      "id": "pay_unit:45"
+    }
+  ],
+  "edges": [
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:01-010",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:01-020",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:01-030",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:01-040",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:01-050",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:01-060",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:01-070",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:01-080",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:01-090",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:01-100",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:01-110",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:01-120",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:01-130",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:02-010",
+      "target": "division:2",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:02-020",
+      "target": "division:2",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:02-030",
+      "target": "division:2",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:02-040",
+      "target": "division:2",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:02-050",
+      "target": "division:2",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:02-060",
+      "target": "division:2",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-010",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-020",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-030",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-040",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-050",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-060",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-070",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-080",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-090",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-100",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-110",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-120",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-130",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-140",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-150",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:03-160",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:04-010",
+      "target": "division:4",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:04-020",
+      "target": "division:4",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:04-030",
+      "target": "division:4",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:04-040",
+      "target": "division:4",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:04-050",
+      "target": "division:4",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:04-060",
+      "target": "division:4",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:05-010",
+      "target": "division:5",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:05-020",
+      "target": "division:5",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:05-030",
+      "target": "division:5",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:05-040",
+      "target": "division:5",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:05-050",
+      "target": "division:5",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:05-060",
+      "target": "division:5",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:06-010",
+      "target": "division:6",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:06-020",
+      "target": "division:6",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:06-030",
+      "target": "division:6",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:06-040",
+      "target": "division:6",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:06-050",
+      "target": "division:6",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:06-060",
+      "target": "division:6",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:07-010",
+      "target": "division:7",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:07-020",
+      "target": "division:7",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:07-030",
+      "target": "division:7",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:07-040",
+      "target": "division:7",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:07-050",
+      "target": "division:7",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:07-060",
+      "target": "division:7",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:07-070",
+      "target": "division:7",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:07-080",
+      "target": "division:7",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:07-090",
+      "target": "division:7",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:08-010",
+      "target": "division:8",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:08-020",
+      "target": "division:8",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:08-030",
+      "target": "division:8",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:08-040",
+      "target": "division:8",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:08-050",
+      "target": "division:8",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:08-060",
+      "target": "division:8",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:08-070",
+      "target": "division:8",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:08-080",
+      "target": "division:8",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:09-010",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:09-020",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:09-030",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:09-040",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:09-050",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:09-060",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:09-070",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:09-080",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:09-090",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:09-100",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:09-110",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:10-010",
+      "target": "division:10",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:10-020",
+      "target": "division:10",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:10-030",
+      "target": "division:10",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:10-040",
+      "target": "division:10",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:10-050",
+      "target": "division:10",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:10-060",
+      "target": "division:10",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:12-010",
+      "target": "division:12",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:12-020",
+      "target": "division:12",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:14-010",
+      "target": "division:14",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:14-020",
+      "target": "division:14",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:14-030",
+      "target": "division:14",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:21-010",
+      "target": "division:21",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:21-020",
+      "target": "division:21",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:21-030",
+      "target": "division:21",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:21-040",
+      "target": "division:21",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:22-010",
+      "target": "division:22",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:22-020",
+      "target": "division:22",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:22-030",
+      "target": "division:22",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:22-040",
+      "target": "division:22",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:22-050",
+      "target": "division:22",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:22-060",
+      "target": "division:22",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:23-010",
+      "target": "division:23",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:23-020",
+      "target": "division:23",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:23-030",
+      "target": "division:23",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:23-040",
+      "target": "division:23",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:23-050",
+      "target": "division:23",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:23-060",
+      "target": "division:23",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:23-070",
+      "target": "division:23",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:26-010",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:26-020",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:26-030",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:26-040",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:26-050",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:26-060",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:26-070",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:26-080",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:26-090",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:27-010",
+      "target": "division:27",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:27-020",
+      "target": "division:27",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:28-010",
+      "target": "division:28",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:28-020",
+      "target": "division:28",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:28-030",
+      "target": "division:28",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:31-010",
+      "target": "division:31",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:31-020",
+      "target": "division:31",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:31-030",
+      "target": "division:31",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:31-040",
+      "target": "division:31",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:31-050",
+      "target": "division:31",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:31-060",
+      "target": "division:31",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:31-070",
+      "target": "division:31",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:32-010",
+      "target": "division:32",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:32-020",
+      "target": "division:32",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:32-030",
+      "target": "division:32",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:32-040",
+      "target": "division:32",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:32-050",
+      "target": "division:32",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:32-060",
+      "target": "division:32",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:32-070",
+      "target": "division:32",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:33-010",
+      "target": "division:33",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:33-020",
+      "target": "division:33",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:33-030",
+      "target": "division:33",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:33-040",
+      "target": "division:33",
+      "key": 0
+    },
+    {
+      "relationship": "BELONGS_TO",
+      "source": "cost_code:33-050",
+      "target": "division:33",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:0",
+      "target": "unit:LF",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:0",
+      "target": "unit:SF",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:1",
+      "target": "unit:FT",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:1",
+      "target": "unit:M",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:2",
+      "target": "unit:M",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:2",
+      "target": "unit:FT",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:3",
+      "target": "unit:MI",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:3",
+      "target": "unit:FT",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:4",
+      "target": "unit:SF",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:4",
+      "target": "unit:SY",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:5",
+      "target": "unit:SY",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:5",
+      "target": "unit:SF",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:6",
+      "target": "unit:SF",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:6",
+      "target": "unit:M2",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:7",
+      "target": "unit:SQ",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:7",
+      "target": "unit:SF",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:8",
+      "target": "unit:ACRE",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:8",
+      "target": "unit:SF",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:9",
+      "target": "unit:CF",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:9",
+      "target": "unit:CY",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:10",
+      "target": "unit:CY",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:10",
+      "target": "unit:CF",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:11",
+      "target": "unit:CY",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:11",
+      "target": "unit:M3",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:12",
+      "target": "unit:CF",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:12",
+      "target": "unit:GAL",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:13",
+      "target": "unit:GAL",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:13",
+      "target": "unit:CF",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:14",
+      "target": "unit:LB",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:14",
+      "target": "unit:TON",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:15",
+      "target": "unit:TON",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:15",
+      "target": "unit:LB",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:16",
+      "target": "unit:TON",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:16",
+      "target": "unit:TONNE",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:17",
+      "target": "unit:TONNE",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:17",
+      "target": "unit:TON",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:18",
+      "target": "unit:PSF",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:18",
+      "target": "unit:KSF",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:19",
+      "target": "unit:PSI",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:19",
+      "target": "unit:FT_HEAD",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:20",
+      "target": "unit:FT_HEAD",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:20",
+      "target": "unit:PSI",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:21",
+      "target": "unit:CF_SF",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:21",
+      "target": "unit:IN",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:22",
+      "target": "unit:PCF",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:22",
+      "target": "unit:KG_M3",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:23",
+      "target": "unit:KWH",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:23",
+      "target": "unit:BTU",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:24",
+      "target": "unit:TON_REFRIG",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:24",
+      "target": "unit:BTU_HR",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:25",
+      "target": "unit:HP",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:25",
+      "target": "unit:W",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:26",
+      "target": "unit:DEGREE",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:26",
+      "target": "unit:PERCENT",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:27",
+      "target": "unit:EA",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:27",
+      "target": "unit:LS",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:28",
+      "target": "unit:CONCRETE_CY",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:28",
+      "target": "unit:CONCRETE_TON",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:29",
+      "target": "unit:AGGREGATE_CY",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:29",
+      "target": "unit:AGGREGATE_TON",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:30",
+      "target": "unit:ASPHALT_SY_IN",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:30",
+      "target": "unit:ASPHALT_TON",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:31",
+      "target": "unit:REBAR_3",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:31",
+      "target": "unit:REBAR_LB_FT",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:32",
+      "target": "unit:REBAR_4",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:32",
+      "target": "unit:REBAR_LB_FT",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:33",
+      "target": "unit:REBAR_5",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:33",
+      "target": "unit:REBAR_LB_FT",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:34",
+      "target": "unit:REBAR_6",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:34",
+      "target": "unit:REBAR_LB_FT",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:35",
+      "target": "unit:REBAR_7",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:35",
+      "target": "unit:REBAR_LB_FT",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:36",
+      "target": "unit:REBAR_8",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:36",
+      "target": "unit:REBAR_LB_FT",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:37",
+      "target": "unit:REBAR_9",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:37",
+      "target": "unit:REBAR_LB_FT",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:38",
+      "target": "unit:REBAR_10",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:38",
+      "target": "unit:REBAR_LB_FT",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:39",
+      "target": "unit:REBAR_11",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:39",
+      "target": "unit:REBAR_LB_FT",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:40",
+      "target": "unit:STEEL_PLATE_LB",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:40",
+      "target": "unit:STEEL_PLATE_SF_IN",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:41",
+      "target": "unit:LUMBER_BF",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:41",
+      "target": "unit:CF",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:42",
+      "target": "unit:DRYWALL_HALF_LB",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:42",
+      "target": "unit:DRYWALL_SF",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:43",
+      "target": "unit:DRYWALL_FIVE_EIGHTH_LB",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:43",
+      "target": "unit:DRYWALL_SF",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:44",
+      "target": "unit:CMU_8X8X16",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:44",
+      "target": "unit:SF_WALL",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:45",
+      "target": "unit:BRICK_MODULAR",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:45",
+      "target": "unit:SF_WALL",
+      "key": 0
+    },
+    {
+      "relationship": "FROM_UNIT",
+      "source": "conversion:46",
+      "target": "unit:CONCRETE_WASTE",
+      "key": 0
+    },
+    {
+      "relationship": "TO_UNIT",
+      "source": "conversion:46",
+      "target": "unit:CY",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_PREDECESSOR",
+      "source": "activity:5",
+      "target": "activity:4",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_PREDECESSOR",
+      "source": "activity:9",
+      "target": "activity:8",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:0",
+      "target": "division:31",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:1",
+      "target": "division:31",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:2",
+      "target": "division:31",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:3",
+      "target": "division:31",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:4",
+      "target": "division:33",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:5",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:6",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:7",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:8",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:9",
+      "target": "division:3",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:10",
+      "target": "division:4",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:11",
+      "target": "division:4",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:12",
+      "target": "division:5",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:13",
+      "target": "division:5",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:14",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:15",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:16",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:17",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:18",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:19",
+      "target": "division:9",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:20",
+      "target": "division:7",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:21",
+      "target": "division:7",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:22",
+      "target": "division:7",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:23",
+      "target": "division:7",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:24",
+      "target": "division:8",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:25",
+      "target": "division:8",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:26",
+      "target": "division:8",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:27",
+      "target": "division:21",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:28",
+      "target": "division:21",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:29",
+      "target": "division:22",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:30",
+      "target": "division:22",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:31",
+      "target": "division:22",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:32",
+      "target": "division:23",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:33",
+      "target": "division:23",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:34",
+      "target": "division:23",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:35",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:36",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:37",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:38",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:39",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:40",
+      "target": "division:26",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:41",
+      "target": "division:14",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:42",
+      "target": "division:2",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:43",
+      "target": "division:2",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:44",
+      "target": "division:1",
+      "key": 0
+    },
+    {
+      "relationship": "CLASSIFIED_UNDER",
+      "source": "pay_unit:45",
+      "target": "division:1",
+      "key": 0
+    }
+  ]
+}

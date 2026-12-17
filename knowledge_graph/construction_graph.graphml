@@ -1,0 +1,4635 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d33" for="edge" attr.name="relationship" attr.type="string" />
+  <key id="d32" for="node" attr.name="measure_basis" attr.type="string" />
+  <key id="d31" for="node" attr.name="pay_unit" attr.type="string" />
+  <key id="d30" for="node" attr.name="csi_division" attr.type="string" />
+  <key id="d29" for="node" attr.name="common_constraint" attr.type="string" />
+  <key id="d28" for="node" attr.name="duration_driver" attr.type="string" />
+  <key id="d27" for="node" attr.name="predecessor" attr.type="string" />
+  <key id="d26" for="node" attr.name="trade" attr.type="string" />
+  <key id="d25" for="node" attr.name="step" attr.type="string" />
+  <key id="d24" for="node" attr.name="caveats" attr.type="string" />
+  <key id="d23" for="node" attr.name="interpretation" attr.type="string" />
+  <key id="d22" for="node" attr.name="inputs" attr.type="string" />
+  <key id="d21" for="node" attr.name="formula" attr.type="string" />
+  <key id="d20" for="node" attr.name="applies_to" attr.type="string" />
+  <key id="d19" for="node" attr.name="factor" attr.type="string" />
+  <key id="d18" for="node" attr.name="compacted_shrink_high_percent" attr.type="string" />
+  <key id="d17" for="node" attr.name="compacted_shrink_low_percent" attr.type="string" />
+  <key id="d16" for="node" attr.name="bank_to_loose_high_percent" attr.type="string" />
+  <key id="d15" for="node" attr.name="bank_to_loose_low_percent" attr.type="string" />
+  <key id="d14" for="node" attr.name="drivers" attr.type="string" />
+  <key id="d13" for="node" attr.name="basis" attr.type="string" />
+  <key id="d12" for="node" attr.name="planning_high_percent" attr.type="string" />
+  <key id="d11" for="node" attr.name="planning_low_percent" attr.type="string" />
+  <key id="d10" for="node" attr.name="used_in" attr.type="string" />
+  <key id="d9" for="node" attr.name="definition" attr.type="string" />
+  <key id="d8" for="node" attr.name="category" attr.type="string" />
+  <key id="d7" for="node" attr.name="notes" attr.type="string" />
+  <key id="d6" for="node" attr.name="unit" attr.type="string" />
+  <key id="d5" for="node" attr.name="cost_type" attr.type="string" />
+  <key id="d4" for="node" attr.name="cost_code" attr.type="string" />
+  <key id="d3" for="node" attr.name="group" attr.type="string" />
+  <key id="d2" for="node" attr.name="division" attr.type="string" />
+  <key id="d1" for="node" attr.name="node_type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="division:1">
+      <data key="d0">General Requirements</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">1</data>
+      <data key="d3">General</data>
+    </node>
+    <node id="division:2">
+      <data key="d0">Existing Conditions</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">2</data>
+      <data key="d3">General</data>
+    </node>
+    <node id="division:3">
+      <data key="d0">Concrete</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">3</data>
+      <data key="d3">Structural</data>
+    </node>
+    <node id="division:4">
+      <data key="d0">Masonry</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">4</data>
+      <data key="d3">Structural</data>
+    </node>
+    <node id="division:5">
+      <data key="d0">Metals</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">5</data>
+      <data key="d3">Structural</data>
+    </node>
+    <node id="division:6">
+      <data key="d0">Wood Plastics and Composites</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">6</data>
+      <data key="d3">Structural</data>
+    </node>
+    <node id="division:7">
+      <data key="d0">Thermal and Moisture Protection</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">7</data>
+      <data key="d3">Envelope</data>
+    </node>
+    <node id="division:8">
+      <data key="d0">Openings</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">8</data>
+      <data key="d3">Envelope</data>
+    </node>
+    <node id="division:9">
+      <data key="d0">Finishes</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">9</data>
+      <data key="d3">Interior</data>
+    </node>
+    <node id="division:10">
+      <data key="d0">Specialties</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">10</data>
+      <data key="d3">Interior</data>
+    </node>
+    <node id="division:11">
+      <data key="d0">Equipment</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">11</data>
+      <data key="d3">Interior</data>
+    </node>
+    <node id="division:12">
+      <data key="d0">Furnishings</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">12</data>
+      <data key="d3">Interior</data>
+    </node>
+    <node id="division:13">
+      <data key="d0">Special Construction</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">13</data>
+      <data key="d3">Special</data>
+    </node>
+    <node id="division:14">
+      <data key="d0">Conveying Equipment</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">14</data>
+      <data key="d3">Special</data>
+    </node>
+    <node id="division:21">
+      <data key="d0">Fire Suppression</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">21</data>
+      <data key="d3">Mechanical Electrical Plumbing</data>
+    </node>
+    <node id="division:22">
+      <data key="d0">Plumbing</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">22</data>
+      <data key="d3">Mechanical Electrical Plumbing</data>
+    </node>
+    <node id="division:23">
+      <data key="d0">Heating Ventilating and Air Conditioning</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">23</data>
+      <data key="d3">Mechanical Electrical Plumbing</data>
+    </node>
+    <node id="division:25">
+      <data key="d0">Integrated Automation</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">25</data>
+      <data key="d3">Mechanical Electrical Plumbing</data>
+    </node>
+    <node id="division:26">
+      <data key="d0">Electrical</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">26</data>
+      <data key="d3">Mechanical Electrical Plumbing</data>
+    </node>
+    <node id="division:27">
+      <data key="d0">Communications</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">27</data>
+      <data key="d3">Mechanical Electrical Plumbing</data>
+    </node>
+    <node id="division:28">
+      <data key="d0">Electronic Safety and Security</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">28</data>
+      <data key="d3">Mechanical Electrical Plumbing</data>
+    </node>
+    <node id="division:31">
+      <data key="d0">Earthwork</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">31</data>
+      <data key="d3">Site</data>
+    </node>
+    <node id="division:32">
+      <data key="d0">Exterior Improvements</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">32</data>
+      <data key="d3">Site</data>
+    </node>
+    <node id="division:33">
+      <data key="d0">Utilities</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">33</data>
+      <data key="d3">Site</data>
+    </node>
+    <node id="division:34">
+      <data key="d0">Transportation</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">34</data>
+      <data key="d3">Site</data>
+    </node>
+    <node id="division:35">
+      <data key="d0">Waterway and Marine Construction</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">35</data>
+      <data key="d3">Site</data>
+    </node>
+    <node id="division:40">
+      <data key="d0">Process Interconnections</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">40</data>
+      <data key="d3">Process</data>
+    </node>
+    <node id="division:41">
+      <data key="d0">Material Processing and Handling Equipment</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">41</data>
+      <data key="d3">Process</data>
+    </node>
+    <node id="division:42">
+      <data key="d0">Process Heating Cooling and Drying Equipment</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">42</data>
+      <data key="d3">Process</data>
+    </node>
+    <node id="division:43">
+      <data key="d0">Process Gas and Liquid Handling Purification and Storage Equipment</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">43</data>
+      <data key="d3">Process</data>
+    </node>
+    <node id="division:44">
+      <data key="d0">Pollution and Waste Control Equipment</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">44</data>
+      <data key="d3">Process</data>
+    </node>
+    <node id="division:45">
+      <data key="d0">Industry-Specific Manufacturing Equipment</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">45</data>
+      <data key="d3">Process</data>
+    </node>
+    <node id="division:46">
+      <data key="d0">Water and Wastewater Equipment</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">46</data>
+      <data key="d3">Process</data>
+    </node>
+    <node id="division:48">
+      <data key="d0">Electrical Power Generation</data>
+      <data key="d1">CSI Division</data>
+      <data key="d2">48</data>
+      <data key="d3">Process</data>
+    </node>
+    <node id="cost_code:01-010">
+      <data key="d0">Mobilization</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">01-010</data>
+      <data key="d5">Other</data>
+      <data key="d6">LS</data>
+      <data key="d7">One-time; scales with duration and site constraints</data>
+    </node>
+    <node id="cost_code:01-020">
+      <data key="d0">Temporary facilities</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">01-020</data>
+      <data key="d5">Other</data>
+      <data key="d6">LS</data>
+      <data key="d7">Offices, toilets, drying rooms; duration-based</data>
+    </node>
+    <node id="cost_code:01-030">
+      <data key="d0">Temporary utilities</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">01-030</data>
+      <data key="d5">Other</data>
+      <data key="d6">LS</data>
+      <data key="d7">Power, water, data; metered or allowance</data>
+    </node>
+    <node id="cost_code:01-040">
+      <data key="d0">Temporary protection</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">01-040</data>
+      <data key="d5">Other</data>
+      <data key="d6">SF</data>
+      <data key="d7">Protect finished surfaces and openings</data>
+    </node>
+    <node id="cost_code:01-050">
+      <data key="d0">Site security</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">01-050</data>
+      <data key="d5">Other</data>
+      <data key="d6">MO</data>
+      <data key="d7">Guards, fencing, cameras, access control</data>
+    </node>
+    <node id="cost_code:01-060">
+      <data key="d0">Project supervision</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">01-060</data>
+      <data key="d5">Labor</data>
+      <data key="d6">HR</data>
+      <data key="d7">Foreman and superintendent time</data>
+    </node>
+    <node id="cost_code:01-070">
+      <data key="d0">Project management</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">01-070</data>
+      <data key="d5">Other</data>
+      <data key="d6">HR</data>
+      <data key="d7">PM, engineer, coordinator time</data>
+    </node>
+    <node id="cost_code:01-080">
+      <data key="d0">Safety management and training</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">01-080</data>
+      <data key="d5">Other</data>
+      <data key="d6">HR</data>
+      <data key="d7">Separate from physical safety items</data>
+    </node>
+    <node id="cost_code:01-090">
+      <data key="d0">Submittals and samples</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">01-090</data>
+      <data key="d5">Other</data>
+      <data key="d6">EA</data>
+      <data key="d7">Tracking, review cycles, physical samples</data>
+    </node>
+    <node id="cost_code:01-100">
+      <data key="d0">Testing and inspection</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">01-100</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LS</data>
+      <data key="d7">By discipline; frequency drives cost</data>
+    </node>
+    <node id="cost_code:01-110">
+      <data key="d0">Survey and layout</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">01-110</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LS</data>
+      <data key="d7">Building control, benchmarks, as-builts</data>
+    </node>
+    <node id="cost_code:01-120">
+      <data key="d0">Final cleaning</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">01-120</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Floor area basis</data>
+    </node>
+    <node id="cost_code:01-130">
+      <data key="d0">Closeout documentation</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">01-130</data>
+      <data key="d5">Other</data>
+      <data key="d6">LS</data>
+      <data key="d7">O&amp;M, warranties, attic stock, training</data>
+    </node>
+    <node id="cost_code:02-010">
+      <data key="d0">Selective demolition</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">02-010</data>
+      <data key="d5">Labor</data>
+      <data key="d6">SF</data>
+      <data key="d7">Floor area; excludes abatement</data>
+    </node>
+    <node id="cost_code:02-020">
+      <data key="d0">Structural demolition</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">02-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">CY</data>
+      <data key="d7">Volume of demolished structure</data>
+    </node>
+    <node id="cost_code:02-030">
+      <data key="d0">Hazardous material abatement</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">02-030</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Separately contracted and certified</data>
+    </node>
+    <node id="cost_code:02-040">
+      <data key="d0">Concrete saw cutting</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">02-040</data>
+      <data key="d5">Labor</data>
+      <data key="d6">LF</data>
+      <data key="d7">Thickness drives rate</data>
+    </node>
+    <node id="cost_code:02-050">
+      <data key="d0">Shoring and underpinning</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">02-050</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LS</data>
+      <data key="d7">Engineered scope</data>
+    </node>
+    <node id="cost_code:02-060">
+      <data key="d0">Debris removal</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">02-060</data>
+      <data key="d5">Other</data>
+      <data key="d6">CY</data>
+      <data key="d7">Disposal is a variable input; track by weight where possible</data>
+    </node>
+    <node id="cost_code:03-010">
+      <data key="d0">Excavation for footings</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-010</data>
+      <data key="d5">Equipment</data>
+      <data key="d6">CY</data>
+      <data key="d7">Bank measure</data>
+    </node>
+    <node id="cost_code:03-020">
+      <data key="d0">Backfill and compact</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-020</data>
+      <data key="d5">Equipment</data>
+      <data key="d6">CY</data>
+      <data key="d7">Compacted volume</data>
+    </node>
+    <node id="cost_code:03-030">
+      <data key="d0">Formwork footings</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-030</data>
+      <data key="d5">Labor</data>
+      <data key="d6">SF</data>
+      <data key="d7">Contact area</data>
+    </node>
+    <node id="cost_code:03-040">
+      <data key="d0">Formwork walls</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-040</data>
+      <data key="d5">Labor</data>
+      <data key="d6">SF</data>
+      <data key="d7">Contact area; includes hardware</data>
+    </node>
+    <node id="cost_code:03-050">
+      <data key="d0">Formwork suspended slabs</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-050</data>
+      <data key="d5">Labor</data>
+      <data key="d6">SF</data>
+      <data key="d7">Contact area; shoring included</data>
+    </node>
+    <node id="cost_code:03-060">
+      <data key="d0">Reinforcing steel supply</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-060</data>
+      <data key="d5">Material</data>
+      <data key="d6">TON</data>
+      <data key="d7">Fabricated and delivered</data>
+    </node>
+    <node id="cost_code:03-070">
+      <data key="d0">Reinforcing steel placing</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-070</data>
+      <data key="d5">Labor</data>
+      <data key="d6">TON</data>
+      <data key="d7">Installed weight</data>
+    </node>
+    <node id="cost_code:03-080">
+      <data key="d0">Concrete footings</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-080</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">CY</data>
+      <data key="d7">Supply and place; pump separate</data>
+    </node>
+    <node id="cost_code:03-090">
+      <data key="d0">Concrete walls</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-090</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">CY</data>
+      <data key="d7">Supply and place</data>
+    </node>
+    <node id="cost_code:03-100">
+      <data key="d0">Concrete slab on grade</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-100</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Thickness stated in description</data>
+    </node>
+    <node id="cost_code:03-110">
+      <data key="d0">Concrete elevated slabs</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-110</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Includes pump and finishing</data>
+    </node>
+    <node id="cost_code:03-120">
+      <data key="d0">Concrete pumping</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-120</data>
+      <data key="d5">Equipment</data>
+      <data key="d6">HR</data>
+      <data key="d7">Cost scales with volume and reach</data>
+    </node>
+    <node id="cost_code:03-130">
+      <data key="d0">Concrete finishing</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-130</data>
+      <data key="d5">Labor</data>
+      <data key="d6">SF</data>
+      <data key="d7">Flatness and finish class drive cost</data>
+    </node>
+    <node id="cost_code:03-140">
+      <data key="d0">Curing and protection</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-140</data>
+      <data key="d5">Material</data>
+      <data key="d6">SF</data>
+      <data key="d7">Method depends on season</data>
+    </node>
+    <node id="cost_code:03-150">
+      <data key="d0">Post-tensioning</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-150</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">TON</data>
+      <data key="d7">Specialist trade</data>
+    </node>
+    <node id="cost_code:03-160">
+      <data key="d0">Granite and stone curbs</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">03-160</data>
+      <data key="d5">Material</data>
+      <data key="d6">LF</data>
+      <data key="d7">Site concrete work item</data>
+    </node>
+    <node id="cost_code:04-010">
+      <data key="d0">Masonry block walls</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">04-010</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Wall face area</data>
+    </node>
+    <node id="cost_code:04-020">
+      <data key="d0">Brick veneer</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">04-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Elevation area</data>
+    </node>
+    <node id="cost_code:04-030">
+      <data key="d0">Stone veneer</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">04-030</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Elevation area</data>
+    </node>
+    <node id="cost_code:04-040">
+      <data key="d0">Masonry reinforcement and anchors</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">04-040</data>
+      <data key="d5">Material</data>
+      <data key="d6">LF</data>
+      <data key="d7">Joint reinforcement and ties</data>
+    </node>
+    <node id="cost_code:04-050">
+      <data key="d0">Masonry grouting</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">04-050</data>
+      <data key="d5">Material</data>
+      <data key="d6">CY</data>
+      <data key="d7">Cells and bond beams</data>
+    </node>
+    <node id="cost_code:04-060">
+      <data key="d0">Masonry cleaning and sealing</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">04-060</data>
+      <data key="d5">Labor</data>
+      <data key="d6">SF</data>
+      <data key="d7">Elevation area</data>
+    </node>
+    <node id="cost_code:05-010">
+      <data key="d0">Structural steel supply</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">05-010</data>
+      <data key="d5">Material</data>
+      <data key="d6">TON</data>
+      <data key="d7">Fabricated; mill orders are long-lead</data>
+    </node>
+    <node id="cost_code:05-020">
+      <data key="d0">Structural steel erection</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">05-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">TON</data>
+      <data key="d7">Erected weight</data>
+    </node>
+    <node id="cost_code:05-030">
+      <data key="d0">Metal decking</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">05-030</data>
+      <data key="d5">Material</data>
+      <data key="d6">SF</data>
+      <data key="d7">Deck area</data>
+    </node>
+    <node id="cost_code:05-040">
+      <data key="d0">Miscellaneous metals</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">05-040</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">TON</data>
+      <data key="d7">Ladders, bollards, embeds, frames</data>
+    </node>
+    <node id="cost_code:05-050">
+      <data key="d0">Metal stairs and railings</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">05-050</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LF</data>
+      <data key="d7">Horizontal and vertical runs separated</data>
+    </node>
+    <node id="cost_code:05-060">
+      <data key="d0">Steel painting and fireproofing</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">05-060</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Surface area; intumescent is specialist</data>
+    </node>
+    <node id="cost_code:06-010">
+      <data key="d0">Rough carpentry</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">06-010</data>
+      <data key="d5">Labor</data>
+      <data key="d6">SF</data>
+      <data key="d7">Floor or wall area basis per assembly</data>
+    </node>
+    <node id="cost_code:06-020">
+      <data key="d0">Wood framing</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">06-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Framed area</data>
+    </node>
+    <node id="cost_code:06-030">
+      <data key="d0">Sheathing</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">06-030</data>
+      <data key="d5">Material</data>
+      <data key="d6">SF</data>
+      <data key="d7">Sheet area</data>
+    </node>
+    <node id="cost_code:06-040">
+      <data key="d0">Finish carpentry</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">06-040</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LF</data>
+      <data key="d7">Trim, panelling, millwork installation</data>
+    </node>
+    <node id="cost_code:06-050">
+      <data key="d0">Architectural millwork</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">06-050</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LS</data>
+      <data key="d7">Shop-fabricated casework</data>
+    </node>
+    <node id="cost_code:06-060">
+      <data key="d0">Wood decking and cladding</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">06-060</data>
+      <data key="d5">Material</data>
+      <data key="d6">SF</data>
+      <data key="d7">Exterior; finish included or separate</data>
+    </node>
+    <node id="cost_code:07-010">
+      <data key="d0">Below-grade waterproofing</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">07-010</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Treatment area</data>
+    </node>
+    <node id="cost_code:07-020">
+      <data key="d0">Above-grade air barrier</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">07-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Wall area; detailing overlooked in budgets</data>
+    </node>
+    <node id="cost_code:07-030">
+      <data key="d0">Roof insulation</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">07-030</data>
+      <data key="d5">Material</data>
+      <data key="d6">SF</data>
+      <data key="d7">R-value drives thickness and cost</data>
+    </node>
+    <node id="cost_code:07-040">
+      <data key="d0">Roof membrane</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">07-040</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SQ</data>
+      <data key="d7">One square equals 100 square feet</data>
+    </node>
+    <node id="cost_code:07-050">
+      <data key="d0">Flashing and sheet metal</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">07-050</data>
+      <data key="d5">Material</data>
+      <data key="d6">LF</data>
+      <data key="d7">Coping, edging, penetrations</data>
+    </node>
+    <node id="cost_code:07-060">
+      <data key="d0">Joint sealants</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">07-060</data>
+      <data key="d5">Material</data>
+      <data key="d6">LF</data>
+      <data key="d7">Joint length; movement class stated</data>
+    </node>
+    <node id="cost_code:07-070">
+      <data key="d0">Firestopping</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">07-070</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Counted by penetration type</data>
+    </node>
+    <node id="cost_code:07-080">
+      <data key="d0">Spray foam insulation</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">07-080</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Thickness and density stated</data>
+    </node>
+    <node id="cost_code:07-090">
+      <data key="d0">Batt insulation</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">07-090</data>
+      <data key="d5">Material</data>
+      <data key="d6">SF</data>
+      <data key="d7">R-value stated</data>
+    </node>
+    <node id="cost_code:08-010">
+      <data key="d0">Steel door frames</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">08-010</data>
+      <data key="d5">Material</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by type</data>
+    </node>
+    <node id="cost_code:08-020">
+      <data key="d0">Hollow metal doors</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">08-020</data>
+      <data key="d5">Material</data>
+      <data key="d6">EA</data>
+      <data key="d7">Gauge and hardware prep</data>
+    </node>
+    <node id="cost_code:08-030">
+      <data key="d0">Wood doors</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">08-030</data>
+      <data key="d5">Material</data>
+      <data key="d6">EA</data>
+      <data key="d7">Interior; fire rating stated</data>
+    </node>
+    <node id="cost_code:08-040">
+      <data key="d0">Door hardware sets</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">08-040</data>
+      <data key="d5">Material</data>
+      <data key="d6">EA</data>
+      <data key="d7">Per set; keying and cylinders noted</data>
+    </node>
+    <node id="cost_code:08-050">
+      <data key="d0">Glazed aluminium storefront</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">08-050</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Elevation area</data>
+    </node>
+    <node id="cost_code:08-060">
+      <data key="d0">Curtain wall</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">08-060</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Elevation area; engineering included</data>
+    </node>
+    <node id="cost_code:08-070">
+      <data key="d0">Glazing replacement and repair</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">08-070</data>
+      <data key="d5">Labor</data>
+      <data key="d6">EA</data>
+      <data key="d7">Per unit</data>
+    </node>
+    <node id="cost_code:08-080">
+      <data key="d0">Automatic door operators</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">08-080</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Includes controls and safety sensors</data>
+    </node>
+    <node id="cost_code:09-010">
+      <data key="d0">Metal stud framing</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">09-010</data>
+      <data key="d5">Labor</data>
+      <data key="d6">SF</data>
+      <data key="d7">Wall face area</data>
+    </node>
+    <node id="cost_code:09-020">
+      <data key="d0">Gypsum board hanging</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">09-020</data>
+      <data key="d5">Labor</data>
+      <data key="d6">SF</data>
+      <data key="d7">Board area</data>
+    </node>
+    <node id="cost_code:09-030">
+      <data key="d0">Gypsum board finishing</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">09-030</data>
+      <data key="d5">Labor</data>
+      <data key="d6">SF</data>
+      <data key="d7">Level of finish drives cost materially</data>
+    </node>
+    <node id="cost_code:09-040">
+      <data key="d0">Acoustic ceiling grid</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">09-040</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Ceiling area</data>
+    </node>
+    <node id="cost_code:09-050">
+      <data key="d0">Acoustic ceiling tile</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">09-050</data>
+      <data key="d5">Material</data>
+      <data key="d6">SF</data>
+      <data key="d7">Ceiling area</data>
+    </node>
+    <node id="cost_code:09-060">
+      <data key="d0">Resilient flooring</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">09-060</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Installed area</data>
+    </node>
+    <node id="cost_code:09-070">
+      <data key="d0">Tile and stone flooring</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">09-070</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Pattern and format drive waste</data>
+    </node>
+    <node id="cost_code:09-080">
+      <data key="d0">Carpet</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">09-080</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SY</data>
+      <data key="d7">Sold by the square yard in many markets</data>
+    </node>
+    <node id="cost_code:09-090">
+      <data key="d0">Painting interior</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">09-090</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Substrate area; coats stated</data>
+    </node>
+    <node id="cost_code:09-100">
+      <data key="d0">Wall protection and corner guards</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">09-100</data>
+      <data key="d5">Material</data>
+      <data key="d6">LF</data>
+      <data key="d7">Length or count depending on product</data>
+    </node>
+    <node id="cost_code:09-110">
+      <data key="d0">Terrazzo and specialty floors</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">09-110</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Specialist trade; long lead</data>
+    </node>
+    <node id="cost_code:10-010">
+      <data key="d0">Toilet accessories</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">10-010</data>
+      <data key="d5">Material</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by type</data>
+    </node>
+    <node id="cost_code:10-020">
+      <data key="d0">Signage and wayfinding</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">10-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by sign type</data>
+    </node>
+    <node id="cost_code:10-030">
+      <data key="d0">Fire extinguishers and cabinets</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">10-030</data>
+      <data key="d5">Material</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count with type</data>
+    </node>
+    <node id="cost_code:10-040">
+      <data key="d0">Wall and corner protection</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">10-040</data>
+      <data key="d5">Material</data>
+      <data key="d6">LF</data>
+      <data key="d7">Same as protective wall items, keep one code</data>
+    </node>
+    <node id="cost_code:10-050">
+      <data key="d0">Operable partitions</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">10-050</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Panel area; track and hardware included</data>
+    </node>
+    <node id="cost_code:10-060">
+      <data key="d0">Lockers and shelving</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">10-060</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by unit</data>
+    </node>
+    <node id="cost_code:12-010">
+      <data key="d0">Window treatments</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">12-010</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Covering area</data>
+    </node>
+    <node id="cost_code:12-020">
+      <data key="d0">Furniture and casegoods</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">12-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LS</data>
+      <data key="d7">Often owner-supplied, confirm responsibility</data>
+    </node>
+    <node id="cost_code:14-010">
+      <data key="d0">Elevator equipment and installation</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">14-010</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Per car; hoistway and power excluded</data>
+    </node>
+    <node id="cost_code:14-020">
+      <data key="d0">Elevator cab finishes</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">14-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Per car; schedule-driven</data>
+    </node>
+    <node id="cost_code:14-030">
+      <data key="d0">Escalators</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">14-030</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Per unit</data>
+    </node>
+    <node id="cost_code:21-010">
+      <data key="d0">Fire sprinkler piping</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">21-010</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LF</data>
+      <data key="d7">Pipe length by diameter</data>
+    </node>
+    <node id="cost_code:21-020">
+      <data key="d0">Sprinkler heads</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">21-020</data>
+      <data key="d5">Material</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by type and temperature rating</data>
+    </node>
+    <node id="cost_code:21-030">
+      <data key="d0">Fire pump and standpipe</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">21-030</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Pump, controller, and piping</data>
+    </node>
+    <node id="cost_code:21-040">
+      <data key="d0">Fire suppression special systems</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">21-040</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LS</data>
+      <data key="d7">Kitchen, data room, or other clean agent</data>
+    </node>
+    <node id="cost_code:22-010">
+      <data key="d0">Sanitary drainage</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">22-010</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LF</data>
+      <data key="d7">Pipe length; excavation excluded</data>
+    </node>
+    <node id="cost_code:22-020">
+      <data key="d0">Water distribution</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">22-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LF</data>
+      <data key="d7">Pipe length; insulation separate</data>
+    </node>
+    <node id="cost_code:22-030">
+      <data key="d0">Plumbing fixtures</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">22-030</data>
+      <data key="d5">Material</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by fixture type</data>
+    </node>
+    <node id="cost_code:22-040">
+      <data key="d0">Plumbing fixture rough-in</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">22-040</data>
+      <data key="d5">Labor</data>
+      <data key="d6">EA</data>
+      <data key="d7">Per fixture; carrier and venting included</data>
+    </node>
+    <node id="cost_code:22-050">
+      <data key="d0">Domestic water heating</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">22-050</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Type, capacity, and venting</data>
+    </node>
+    <node id="cost_code:22-060">
+      <data key="d0">Gas piping</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">22-060</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LF</data>
+      <data key="d7">Pipe length; pressure testing included</data>
+    </node>
+    <node id="cost_code:23-010">
+      <data key="d0">Ductwork</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">23-010</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LB</data>
+      <data key="d7">Sheet metal weight; insulation separate</data>
+    </node>
+    <node id="cost_code:23-020">
+      <data key="d0">Duct insulation</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">23-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Surface area</data>
+    </node>
+    <node id="cost_code:23-030">
+      <data key="d0">Air handling units</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">23-030</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Includes curbs and connections if stated</data>
+    </node>
+    <node id="cost_code:23-040">
+      <data key="d0">Terminal units and diffusers</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">23-040</data>
+      <data key="d5">Material</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by type</data>
+    </node>
+    <node id="cost_code:23-050">
+      <data key="d0">Refrigerant piping</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">23-050</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LF</data>
+      <data key="d7">Pipe length by diameter</data>
+    </node>
+    <node id="cost_code:23-060">
+      <data key="d0">HVAC controls and building automation</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">23-060</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LS</data>
+      <data key="d7">Point count drives cost</data>
+    </node>
+    <node id="cost_code:23-070">
+      <data key="d0">Testing adjusting and balancing</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">23-070</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LS</data>
+      <data key="d7">Commissioning level drives scope</data>
+    </node>
+    <node id="cost_code:26-010">
+      <data key="d0">Electrical service and switchgear</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">26-010</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by equipment item</data>
+    </node>
+    <node id="cost_code:26-020">
+      <data key="d0">Panelboards</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">26-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by panel type</data>
+    </node>
+    <node id="cost_code:26-030">
+      <data key="d0">Feeders and conduit</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">26-030</data>
+      <data key="d5">Labor</data>
+      <data key="d6">LF</data>
+      <data key="d7">Length by size and method</data>
+    </node>
+    <node id="cost_code:26-040">
+      <data key="d0">Branch wiring</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">26-040</data>
+      <data key="d5">Labor</data>
+      <data key="d6">EA</data>
+      <data key="d7">Per device or per circuit</data>
+    </node>
+    <node id="cost_code:26-050">
+      <data key="d0">Wiring devices</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">26-050</data>
+      <data key="d5">Material</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by device type</data>
+    </node>
+    <node id="cost_code:26-060">
+      <data key="d0">Lighting fixtures</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">26-060</data>
+      <data key="d5">Material</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by fixture type</data>
+    </node>
+    <node id="cost_code:26-070">
+      <data key="d0">Lighting control systems</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">26-070</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LS</data>
+      <data key="d7">Sensor and panel count drives cost</data>
+    </node>
+    <node id="cost_code:26-080">
+      <data key="d0">Grounding and bonding</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">26-080</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LS</data>
+      <data key="d7">Lump sum where measurement impractical</data>
+    </node>
+    <node id="cost_code:26-090">
+      <data key="d0">Photovoltaic rough-in</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">26-090</data>
+      <data key="d5">Labor</data>
+      <data key="d6">LS</data>
+      <data key="d7">Conduit and raceways for future panels</data>
+    </node>
+    <node id="cost_code:27-010">
+      <data key="d0">Structured cabling</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">27-010</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by outlet</data>
+    </node>
+    <node id="cost_code:27-020">
+      <data key="d0">Communications racks and equipment</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">27-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by rack</data>
+    </node>
+    <node id="cost_code:28-010">
+      <data key="d0">Fire alarm system</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">28-010</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by device; panel separate</data>
+    </node>
+    <node id="cost_code:28-020">
+      <data key="d0">Security and access control</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">28-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by device</data>
+    </node>
+    <node id="cost_code:28-030">
+      <data key="d0">CCTV and video systems</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">28-030</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by camera</data>
+    </node>
+    <node id="cost_code:31-010">
+      <data key="d0">Clearing and grubbing</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">31-010</data>
+      <data key="d5">Equipment</data>
+      <data key="d6">ACRE</data>
+      <data key="d7">Plan area</data>
+    </node>
+    <node id="cost_code:31-020">
+      <data key="d0">Bulk excavation</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">31-020</data>
+      <data key="d5">Equipment</data>
+      <data key="d6">CY</data>
+      <data key="d7">Bank measure</data>
+    </node>
+    <node id="cost_code:31-030">
+      <data key="d0">Rock excavation</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">31-030</data>
+      <data key="d5">Equipment</data>
+      <data key="d6">CY</data>
+      <data key="d7">Bank measure; method stated</data>
+    </node>
+    <node id="cost_code:31-040">
+      <data key="d0">Structural fill and compaction</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">31-040</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">CY</data>
+      <data key="d7">Compacted in place</data>
+    </node>
+    <node id="cost_code:31-050">
+      <data key="d0">Erosion and sediment control</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">31-050</data>
+      <data key="d5">Other</data>
+      <data key="d6">LS</data>
+      <data key="d7">Duration and inspection frequency drive cost</data>
+    </node>
+    <node id="cost_code:31-060">
+      <data key="d0">Dewatering</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">31-060</data>
+      <data key="d5">Other</data>
+      <data key="d6">MO</data>
+      <data key="d7">Duration-based; permit conditions apply</data>
+    </node>
+    <node id="cost_code:31-070">
+      <data key="d0">Soil treatment and termite control</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">31-070</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Treated area</data>
+    </node>
+    <node id="cost_code:32-010">
+      <data key="d0">Base course and subbase</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">32-010</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">TON</data>
+      <data key="d7">Placed tons</data>
+    </node>
+    <node id="cost_code:32-020">
+      <data key="d0">Asphalt paving</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">32-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">TON</data>
+      <data key="d7">Placed tons; thickness stated</data>
+    </node>
+    <node id="cost_code:32-030">
+      <data key="d0">Concrete paving</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">32-030</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SY</data>
+      <data key="d7">Paved area</data>
+    </node>
+    <node id="cost_code:32-040">
+      <data key="d0">Curbs and gutters</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">32-040</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LF</data>
+      <data key="d7">Length</data>
+    </node>
+    <node id="cost_code:32-050">
+      <data key="d0">Site concrete walks</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">32-050</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">SF</data>
+      <data key="d7">Area</data>
+    </node>
+    <node id="cost_code:32-060">
+      <data key="d0">Landscaping and planting</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">32-060</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LS</data>
+      <data key="d7">Allowance or by plant count</data>
+    </node>
+    <node id="cost_code:32-070">
+      <data key="d0">Fencing and gates</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">32-070</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LF</data>
+      <data key="d7">Length by fence type</data>
+    </node>
+    <node id="cost_code:33-010">
+      <data key="d0">Storm drainage</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">33-010</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LF</data>
+      <data key="d7">Pipe length by diameter</data>
+    </node>
+    <node id="cost_code:33-020">
+      <data key="d0">Water mains</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">33-020</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LF</data>
+      <data key="d7">Pipe length; fittings and valves separate</data>
+    </node>
+    <node id="cost_code:33-030">
+      <data key="d0">Sanitary sewer</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">33-030</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">LF</data>
+      <data key="d7">Pipe length; manholes counted separately</data>
+    </node>
+    <node id="cost_code:33-040">
+      <data key="d0">Manholes and structures</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">33-040</data>
+      <data key="d5">Subcontract</data>
+      <data key="d6">EA</data>
+      <data key="d7">Count by depth and type</data>
+    </node>
+    <node id="cost_code:33-050">
+      <data key="d0">Utility trenching</data>
+      <data key="d1">Cost Code</data>
+      <data key="d4">33-050</data>
+      <data key="d5">Equipment</data>
+      <data key="d6">CY</data>
+      <data key="d7">Volume; bedding and backfill included or separate</data>
+    </node>
+    <node id="term:360 capture">
+      <data key="d0">360 capture</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Field</data>
+      <data key="d9">A dated panoramic photographic record of site conditions, useful for progress evidence and for resolving disputes about existing conditions.</data>
+      <data key="d10">Field and progress</data>
+    </node>
+    <node id="term:4D">
+      <data key="d0">4D</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Technology</data>
+      <data key="d9">A construction model or schedule linked to time, so the sequence can be viewed and checked before it is built.</data>
+      <data key="d10">Planning</data>
+    </node>
+    <node id="term:AHJ (Authority Having Jurisdiction)">
+      <data key="d0">AHJ (Authority Having Jurisdiction)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Permits</data>
+      <data key="d9">The body that reviews plans, issues permits and performs inspections, whether municipal, county or state.</data>
+      <data key="d10">Permits and inspections</data>
+    </node>
+    <node id="term:Allowance">
+      <data key="d0">Allowance</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">A stated sum in the contract for work that cannot be priced precisely yet. Unspent allowance is usually returned to the owner, unlike a contingency.</data>
+      <data key="d10">Estimating and contracts</data>
+    </node>
+    <node id="term:ASI (Architect's Supplemental Instruction)">
+      <data key="d0">ASI (Architect's Supplemental Instruction)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">A written instruction clarifying or interpreting the documents. If it changes cost or time, it should be issued as a change order rather than an ASI.</data>
+      <data key="d10">Contract administration</data>
+    </node>
+    <node id="term:Backcharge">
+      <data key="d0">Backcharge</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Commercial</data>
+      <data key="d9">Cost a contractor deducts from a subcontractor for work the contractor had to complete or repair. It needs notice requirements met to be defensible.</data>
+      <data key="d10">Subcontract management</data>
+    </node>
+    <node id="term:Beneficial occupancy">
+      <data key="d0">Beneficial occupancy</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">The owner's use or occupancy of part of the work before substantial completion, which often shifts insurance, security and damage responsibility.</data>
+      <data key="d10">Contract administration</data>
+    </node>
+    <node id="term:Bid bond">
+      <data key="d0">Bid bond</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Commercial</data>
+      <data key="d9">A surety guarantee that a bidder will enter the contract if awarded, usually a percentage of the bid amount.</data>
+      <data key="d10">Bidding</data>
+    </node>
+    <node id="term:Bid leveling">
+      <data key="d0">Bid leveling</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Estimating</data>
+      <data key="d9">Normalising competing bids into a like-for-like comparison by adding missing scope, adjusting for exclusions and correcting qualifications.</data>
+      <data key="d10">Bidding</data>
+    </node>
+    <node id="term:BIM (Building Information Model)">
+      <data key="d0">BIM (Building Information Model)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Technology</data>
+      <data key="d9">A coordinated digital model of the building. Its value on site depends on whether somebody maintains it as the design changes.</data>
+      <data key="d10">Design and coordination</data>
+    </node>
+    <node id="term:Burden (labour burden)">
+      <data key="d0">Burden (labour burden)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Cost control</data>
+      <data key="d9">The cost of employing labour beyond the base wage, including payroll taxes, insurance, benefits and paid time off. Loaded rates are used for forecasting, not base wages.</data>
+      <data key="d10">Estimating and job cost</data>
+    </node>
+    <node id="term:Certified payroll">
+      <data key="d0">Certified payroll</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Compliance</data>
+      <data key="d9">Weekly payroll reporting required on prevailing-wage projects, submitted under penalty of perjury.</data>
+      <data key="d10">Compliance</data>
+    </node>
+    <node id="term:Change directive">
+      <data key="d0">Change directive</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">A written instruction to proceed with a change before price and time are agreed. The work is certain, the commercial outcome is not.</data>
+      <data key="d10">Contract administration</data>
+    </node>
+    <node id="term:Change order">
+      <data key="d0">Change order</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">An executed amendment to the contract adjusting scope, price, time or both. Until it is executed, the work is unprotected.</data>
+      <data key="d10">Contract administration and cost control</data>
+    </node>
+    <node id="term:Clash detection">
+      <data key="d0">Clash detection</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Technology</data>
+      <data key="d9">Automated checking of the model for elements occupying the same space, such as a duct routing through a beam.</data>
+      <data key="d10">Design and coordination</data>
+    </node>
+    <node id="term:Competent person">
+      <data key="d0">Competent person</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Safety</data>
+      <data key="d9">A person capable of identifying hazards in the workplace and authorised to take prompt corrective action. The term carries specific meaning in safety regulation.</data>
+      <data key="d10">Safety</data>
+    </node>
+    <node id="term:Composite rate">
+      <data key="d0">Composite rate</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Estimating</data>
+      <data key="d9">A blended hourly rate for a crew of different trades or classifications, used where individual rates would be impractical.</data>
+      <data key="d10">Estimating</data>
+    </node>
+    <node id="term:Concurrent delay">
+      <data key="d0">Concurrent delay</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">Two or more delaying events overlapping in time, at least one of which is the owner's responsibility. It complicates entitlement to time and money.</data>
+      <data key="d10">Claims and contract administration</data>
+    </node>
+    <node id="term:Constructability review">
+      <data key="d0">Constructability review</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Preconstruction</data>
+      <data key="d9">A review of the documents for buildability before construction starts, ideally with the people who will build the work.</data>
+      <data key="d10">Preconstruction</data>
+    </node>
+    <node id="term:Contingency">
+      <data key="d0">Contingency</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Estimating</data>
+      <data key="d9">An amount reserved for known unknowns. It is not an allowance, and it is not a substitute for fixing a bad estimate.</data>
+      <data key="d10">Estimating and cost control</data>
+    </node>
+    <node id="term:Cost code">
+      <data key="d0">Cost code</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Cost control</data>
+      <data key="d9">The accounting label that ties a cost to a specific item of work, so actuals can be compared with the estimate. Forecasts inherit the quality of this coding.</data>
+      <data key="d10">Job cost</data>
+    </node>
+    <node id="term:Cost-loaded schedule">
+      <data key="d0">Cost-loaded schedule</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Schedule</data>
+      <data key="d9">A schedule with the value or cost of each activity attached, used to generate billing and cash-flow curves.</data>
+      <data key="d10">Schedule and finance</data>
+    </node>
+    <node id="term:CPI (Cost Performance Index)">
+      <data key="d0">CPI (Cost Performance Index)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Cost control</data>
+      <data key="d9">Earned value divided by actual cost. Above one means the work cost less than planned.</data>
+      <data key="d10">Cost control and forecasting</data>
+    </node>
+    <node id="term:Crew day rate">
+      <data key="d0">Crew day rate</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Estimating</data>
+      <data key="d9">The cost of a crew for one day, including labour, equipment and burden. Common in pipeline, earthwork and highway estimating.</data>
+      <data key="d10">Estimating</data>
+    </node>
+    <node id="term:Critical path">
+      <data key="d0">Critical path</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Schedule</data>
+      <data key="d9">The sequence of activities whose delay delays the project finish, normally the longest path through the network with no total float.</data>
+      <data key="d10">Schedule</data>
+    </node>
+    <node id="term:CSI MasterFormat">
+      <data key="d0">CSI MasterFormat</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Classification</data>
+      <data key="d9">The North American numbering system for organising construction work into divisions and sections, licensed from CSI. This repository maps to division titles only.</data>
+      <data key="d10">Estimating and specifications</data>
+    </node>
+    <node id="term:Davis-Bacon Act">
+      <data key="d0">Davis-Bacon Act</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Compliance</data>
+      <data key="d9">US federal law requiring prevailing wages on federally funded construction contracts above a threshold.</data>
+      <data key="d10">Compliance</data>
+    </node>
+    <node id="term:DBE / MBE / WBE">
+      <data key="d0">DBE / MBE / WBE</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Compliance</data>
+      <data key="d9">Disadvantaged, minority and women business enterprise classifications, used for participation goals on many publicly funded projects.</data>
+      <data key="d10">Compliance and bidding</data>
+    </node>
+    <node id="term:Deferred submittal">
+      <data key="d0">Deferred submittal</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Schedule</data>
+      <data key="d9">A portion of the work designed or detailed by a subcontractor and submitted after the main submittal cycle, such as a curtain wall or an elevator.</data>
+      <data key="d10">Procurement</data>
+    </node>
+    <node id="term:Design-build">
+      <data key="d0">Design-build</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Delivery</data>
+      <data key="d9">A delivery method where one entity is responsible for both design and construction under a single contract.</data>
+      <data key="d10">Contracts and delivery</data>
+    </node>
+    <node id="term:DSO (Days Sales Outstanding)">
+      <data key="d0">DSO (Days Sales Outstanding)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Finance</data>
+      <data key="d9">Average days between billing and collection, calculated as receivables divided by daily revenue. A measure of how long your cash is out.</data>
+      <data key="d10">Finance</data>
+    </node>
+    <node id="term:EAC (Estimate At Completion)">
+      <data key="d0">EAC (Estimate At Completion)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Cost control</data>
+      <data key="d9">The forecast total cost of the work at completion, built from actuals, commitments and the remaining cost to complete.</data>
+      <data key="d10">Cost control and forecasting</data>
+    </node>
+    <node id="term:Earned value (EV)">
+      <data key="d0">Earned value (EV)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Cost control</data>
+      <data key="d9">The budgeted value of work actually performed to date, as distinct from the cost of performing it.</data>
+      <data key="d10">Cost control</data>
+    </node>
+    <node id="term:EMR (Experience Modification Rate)">
+      <data key="d0">EMR (Experience Modification Rate)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Safety</data>
+      <data key="d9">An insurance rating factor comparing a company's loss history with its industry. Frequently used in prequalification and sometimes in bid scoring.</data>
+      <data key="d10">Safety and prequalification</data>
+    </node>
+    <node id="term:ETC (Estimate To Complete)">
+      <data key="d0">ETC (Estimate To Complete)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Cost control</data>
+      <data key="d9">The remaining cost to finish the work, equal to the estimate at completion less actual cost to date.</data>
+      <data key="d10">Cost control</data>
+    </node>
+    <node id="term:Float">
+      <data key="d0">Float</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Schedule</data>
+      <data key="d9">Total float is how long an activity can slip without delaying completion; free float is how long it can slip without delaying the next activity.</data>
+      <data key="d10">Schedule and claims</data>
+    </node>
+    <node id="term:Force majeure">
+      <data key="d0">Force majeure</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">A contractual clause excusing performance for events beyond either party's control, such as natural disasters, with notice obligations attached.</data>
+      <data key="d10">Contracts</data>
+    </node>
+    <node id="term:Front-loading">
+      <data key="d0">Front-loading</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Commercial</data>
+      <data key="d9">Weighting a schedule of values so early payments exceed the work actually in place. It helps cash flow and damages credibility if challenged.</data>
+      <data key="d10">Commercial management</data>
+    </node>
+    <node id="term:G702">
+      <data key="d0">G702</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Documents</data>
+      <data key="d9">The AIA Application and Certificate for Payment, which summarises the contract sum, retainage and the amount due.</data>
+      <data key="d10">Billing</data>
+    </node>
+    <node id="term:G703">
+      <data key="d0">G703</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Documents</data>
+      <data key="d9">The AIA Continuation Sheet that lists the schedule of values with work completed and stored materials per line.</data>
+      <data key="d10">Billing</data>
+    </node>
+    <node id="term:General conditions">
+      <data key="d0">General conditions</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">The contract terms covering rights, obligations, payment and dispute resolution, as distinct from the scope of work.</data>
+      <data key="d10">Contracts</data>
+    </node>
+    <node id="term:GMP (Guaranteed Maximum Price)">
+      <data key="d0">GMP (Guaranteed Maximum Price)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Delivery</data>
+      <data key="d9">A contract form capping the price, often with a shared savings arrangement and a contingency controlled jointly.</data>
+      <data key="d10">Contracts and delivery</data>
+    </node>
+    <node id="term:Hard costs">
+      <data key="d0">Hard costs</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Estimating</data>
+      <data key="d9">Costs of physical construction: labour, material, equipment and subcontracts.</data>
+      <data key="d10">Estimating and finance</data>
+    </node>
+    <node id="term:JHA (Job Hazard Analysis)">
+      <data key="d0">JHA (Job Hazard Analysis)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Safety</data>
+      <data key="d9">A written breakdown of a task into steps with the hazards and controls for each. Task-specific, not a generic template.</data>
+      <data key="d10">Safety</data>
+    </node>
+    <node id="term:Leading indicator">
+      <data key="d0">Leading indicator</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Safety</data>
+      <data key="d9">A measure of prevention activity, such as inspections completed or near misses reported, as opposed to an outcome such as a recordable injury.</data>
+      <data key="d10">Safety</data>
+    </node>
+    <node id="term:Letter of intent">
+      <data key="d0">Letter of intent</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">A document expressing intent to contract. Whether it creates obligations depends on its wording, so it should be reviewed before work begins on its basis.</data>
+      <data key="d10">Contracts</data>
+    </node>
+    <node id="term:Lien waiver">
+      <data key="d0">Lien waiver</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Commercial</data>
+      <data key="d9">A document releasing mechanics lien rights, in conditional or unconditional and progress or final form. Unconditional waivers should not be signed before payment clears.</data>
+      <data key="d10">Commercial management</data>
+    </node>
+    <node id="term:Liquidated damages">
+      <data key="d0">Liquidated damages</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">A pre-agreed sum per day for late completion, enforceable where it is a genuine pre-estimate of loss.</data>
+      <data key="d10">Contracts and schedule</data>
+    </node>
+    <node id="term:LOD (Level of Development)">
+      <data key="d0">LOD (Level of Development)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Technology</data>
+      <data key="d9">A scale describing how much detail and reliability a model element carries at a given stage, such as LOD 350 for fabrication-level coordination.</data>
+      <data key="d10">Design and coordination</data>
+    </node>
+    <node id="term:Long-lead item">
+      <data key="d0">Long-lead item</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Procurement</data>
+      <data key="d9">Equipment or material with a procurement duration that can drive the schedule, such as switchgear, elevators or curtain wall.</data>
+      <data key="d10">Procurement and schedule</data>
+    </node>
+    <node id="term:Look-ahead schedule">
+      <data key="d0">Look-ahead schedule</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Schedule</data>
+      <data key="d9">A short-interval plan, commonly three to six weeks, of what will actually be built next, used to remove constraints before they bite.</data>
+      <data key="d10">Field planning</data>
+    </node>
+    <node id="term:Mobilization">
+      <data key="d0">Mobilization</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">The preparatory phase of bringing labour, equipment and facilities to site, often billed as a separate schedule-of-values line.</data>
+      <data key="d10">Contracts and billing</data>
+    </node>
+    <node id="term:No-damage-for-delay clause">
+      <data key="d0">No-damage-for-delay clause</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">A contract clause barring delay damages. Enforcement varies by jurisdiction and there are recognised exceptions.</data>
+      <data key="d10">Contracts and claims</data>
+    </node>
+    <node id="term:Notice to proceed">
+      <data key="d0">Notice to proceed</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">Written instruction from the owner to begin the work, which usually starts the contract time.</data>
+      <data key="d10">Contracts and schedule</data>
+    </node>
+    <node id="term:O&amp;P (Overhead and Profit)">
+      <data key="d0">O&amp;P (Overhead and Profit)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Estimating</data>
+      <data key="d9">The contractor's indirect cost and fee added to a change or a cost-plus arrangement.</data>
+      <data key="d10">Estimating and change orders</data>
+    </node>
+    <node id="term:Overbilling">
+      <data key="d0">Overbilling</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Finance</data>
+      <data key="d9">Billing more than the value of work performed. Cash-positive now, and a liability in the work in progress report.</data>
+      <data key="d10">Finance</data>
+    </node>
+    <node id="term:Pay application">
+      <data key="d0">Pay application</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Finance</data>
+      <data key="d9">The periodic submission requesting payment, usually on a G702 and G703 or an equivalent owner form.</data>
+      <data key="d10">Billing</data>
+    </node>
+    <node id="term:Pay-if-paid">
+      <data key="d0">Pay-if-paid</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">A clause making payment by the owner a condition precedent to payment down the chain. Enforceability varies by jurisdiction.</data>
+      <data key="d10">Subcontracts</data>
+    </node>
+    <node id="term:Pay-when-paid">
+      <data key="d0">Pay-when-paid</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">A clause setting the timing of payment down the chain once the owner pays, as distinct from making payment conditional.</data>
+      <data key="d10">Subcontracts</data>
+    </node>
+    <node id="term:PCO (Potential Change Order)">
+      <data key="d0">PCO (Potential Change Order)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">A priced change that has not yet been executed. Tracked separately so unapproved change exposure is visible rather than absorbed.</data>
+      <data key="d10">Cost control</data>
+    </node>
+    <node id="term:Percentage-of-completion">
+      <data key="d0">Percentage-of-completion</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Finance</data>
+      <data key="d9">A revenue recognition method recognising income in proportion to costs or progress, with a WIP schedule reconciling billed and earned amounts.</data>
+      <data key="d10">Finance</data>
+    </node>
+    <node id="term:Performance bond">
+      <data key="d0">Performance bond</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Commercial</data>
+      <data key="d9">A surety guarantee of performance, usually for the full contract value, called in when the contractor fails to perform.</data>
+      <data key="d10">Contracts</data>
+    </node>
+    <node id="term:Point cloud">
+      <data key="d0">Point cloud</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Technology</data>
+      <data key="d9">A dense set of measured points captured by laser scanning, used for as-built verification and dimensioning existing conditions.</data>
+      <data key="d10">Survey and verification</data>
+    </node>
+    <node id="term:Production rate">
+      <data key="d0">Production rate</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Estimating</data>
+      <data key="d9">Units of work installed per unit of time by a defined crew, the basis for durations and labour cost. Your own history beats published tables.</data>
+      <data key="d10">Estimating</data>
+    </node>
+    <node id="term:Punch list">
+      <data key="d0">Punch list</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Quality</data>
+      <data key="d9">The list of incomplete, defective or missing work identified at substantial completion and closed out before final payment.</data>
+      <data key="d10">Closeout</data>
+    </node>
+    <node id="term:Quantity takeoff">
+      <data key="d0">Quantity takeoff</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Estimating</data>
+      <data key="d9">Measuring quantities of work from the drawings and specifications, item by item, before pricing.</data>
+      <data key="d10">Estimating</data>
+    </node>
+    <node id="term:Retainage">
+      <data key="d0">Retainage</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Finance</data>
+      <data key="d9">A percentage withheld from each progress payment, released at milestones such as substantial completion and final completion.</data>
+      <data key="d10">Finance and contracts</data>
+    </node>
+    <node id="term:RFI (Request for Information)">
+      <data key="d0">RFI (Request for Information)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Documents</data>
+      <data key="d9">A formal question about the documents. Late answers are a common cause of delay, so RFI ageing is worth tracking.</data>
+      <data key="d10">Contract administration</data>
+    </node>
+    <node id="term:Schedule of values">
+      <data key="d0">Schedule of values</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Finance</data>
+      <data key="d9">The itemised breakdown of the contract sum used as the basis for progress billing, ideally aligned with the cost estimate.</data>
+      <data key="d10">Billing</data>
+    </node>
+    <node id="term:Shop drawing">
+      <data key="d0">Shop drawing</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Documents</data>
+      <data key="d9">A contractor or subcontractor drawing showing fabrication or installation detail, reviewed by the design team for conformance.</data>
+      <data key="d10">Procurement</data>
+    </node>
+    <node id="term:Soft costs">
+      <data key="d0">Soft costs</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Finance</data>
+      <data key="d9">Non-construction costs such as design fees, permits, legal and financing.</data>
+      <data key="d10">Finance</data>
+    </node>
+    <node id="term:Special inspection">
+      <data key="d0">Special inspection</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Quality</data>
+      <data key="d9">Independent inspection of specified work such as welds, structural masonry or firestopping, required by code on many projects.</data>
+      <data key="d10">Quality and compliance</data>
+    </node>
+    <node id="term:Subcontractor default insurance">
+      <data key="d0">Subcontractor default insurance</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Commercial</data>
+      <data key="d9">Insurance that covers the cost of a subcontractor default, used as an alternative to requiring performance bonds from every trade.</data>
+      <data key="d10">Commercial management</data>
+    </node>
+    <node id="term:Submittal">
+      <data key="d0">Submittal</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Documents</data>
+      <data key="d9">Product data, samples or drawings submitted for review before installation, with a review cycle that belongs in the schedule.</data>
+      <data key="d10">Procurement</data>
+    </node>
+    <node id="term:Substantial completion">
+      <data key="d0">Substantial completion</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">The stage at which the work is sufficiently complete for the owner to use it for its intended purpose. It normally triggers warranties, retainage release and handover.</data>
+      <data key="d10">Contracts and closeout</data>
+    </node>
+    <node id="term:T&amp;M (Time and Materials)">
+      <data key="d0">T&amp;M (Time and Materials)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Contracts</data>
+      <data key="d9">Payment based on actual labour hours and material cost plus an agreed markup, used where scope cannot be defined in advance.</data>
+      <data key="d10">Contracts and change orders</data>
+    </node>
+    <node id="term:TCO (Temporary Certificate of Occupancy)">
+      <data key="d0">TCO (Temporary Certificate of Occupancy)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Permits</data>
+      <data key="d9">Permission to occupy all or part of a building before all conditions of the final certificate are satisfied.</data>
+      <data key="d10">Closeout</data>
+    </node>
+    <node id="term:Three week lookahead">
+      <data key="d0">Three week lookahead</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Schedule</data>
+      <data key="d9">A rolling short-interval plan that the field team owns. The single most useful schedule artefact on most jobs.</data>
+      <data key="d10">Field planning</data>
+    </node>
+    <node id="term:Toolbox talk">
+      <data key="d0">Toolbox talk</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Safety</data>
+      <data key="d9">A short, task-relevant safety briefing delivered before work. Task-specific talks land better than generic ones.</data>
+      <data key="d10">Safety</data>
+    </node>
+    <node id="term:Total float">
+      <data key="d0">Total float</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Schedule</data>
+      <data key="d9">The amount of time an activity can be delayed without delaying project completion. Consumed float is a leading indicator of trouble.</data>
+      <data key="d10">Schedule</data>
+    </node>
+    <node id="term:TRIR / DART">
+      <data key="d0">TRIR / DART</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Safety</data>
+      <data key="d9">Total recordable incident rate and days away, restricted or transferred rate, both normalised per 200,000 hours worked.</data>
+      <data key="d10">Safety</data>
+    </node>
+    <node id="term:Turnover package">
+      <data key="d0">Turnover package</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Closeout</data>
+      <data key="d9">The assembled closeout documentation: as-builts, warranties, O&amp;M manuals, test results and spare parts.</data>
+      <data key="d10">Closeout</data>
+    </node>
+    <node id="term:Unapproved change order">
+      <data key="d0">Unapproved change order</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Cost control</data>
+      <data key="d9">Work performed on direction without an executed change order. One of the most common ways a job looks healthy until its final month.</data>
+      <data key="d10">Cost control</data>
+    </node>
+    <node id="term:Unbalanced bid">
+      <data key="d0">Unbalanced bid</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Commercial</data>
+      <data key="d9">A bid pricing some items above and others below cost to improve cash flow, or to exploit an anticipated quantity change.</data>
+      <data key="d10">Bidding</data>
+    </node>
+    <node id="term:Underbilling">
+      <data key="d0">Underbilling</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Finance</data>
+      <data key="d9">Billing less than the value of work performed: a receivable in the work in progress report, and a cash-flow problem.</data>
+      <data key="d10">Finance</data>
+    </node>
+    <node id="term:WBS (Work Breakdown Structure)">
+      <data key="d0">WBS (Work Breakdown Structure)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Planning</data>
+      <data key="d9">The hierarchical decomposition of scope into manageable pieces, commonly aligned with cost codes and the schedule.</data>
+      <data key="d10">Planning and cost control</data>
+    </node>
+    <node id="term:WIP (Work In Progress)">
+      <data key="d0">WIP (Work In Progress)</data>
+      <data key="d1">Construction Term</data>
+      <data key="d8">Finance</data>
+      <data key="d9">The report comparing cost and earned revenue with billings, showing over- or under-billed positions across jobs.</data>
+      <data key="d10">Finance</data>
+    </node>
+    <node id="material:Gypsum board">
+      <data key="d0">Gypsum board</data>
+      <data key="d1">Material</data>
+      <data key="d11">10</data>
+      <data key="d12">15</data>
+      <data key="d13">boarded area</data>
+      <data key="d14">Cut pattern, layout, damage, level of finish</data>
+      <data key="d7">Higher for small rooms and heavy penetrations</data>
+    </node>
+    <node id="material:Metal studs and track">
+      <data key="d0">Metal studs and track</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">10</data>
+      <data key="d13">framed area</data>
+      <data key="d14">Opening count, layout, cutting losses</data>
+      <data key="d7">Track waste is usually lower than stud waste</data>
+    </node>
+    <node id="material:Wood framing lumber">
+      <data key="d0">Wood framing lumber</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">10</data>
+      <data key="d13">framed area</data>
+      <data key="d14">Cut patterns, species lengths available, reuse</data>
+      <data key="d7">Reusing offcuts lowers the top of the range</data>
+    </node>
+    <node id="material:Concrete">
+      <data key="d0">Concrete</data>
+      <data key="d1">Material</data>
+      <data key="d11">3</data>
+      <data key="d12">8</data>
+      <data key="d13">ordered volume</data>
+      <data key="d14">Over-pour, pump losses, washout, returned loads</data>
+      <data key="d7">An over-order is not the same as waste; track both</data>
+    </node>
+    <node id="material:Reinforcing steel">
+      <data key="d0">Reinforcing steel</data>
+      <data key="d1">Material</data>
+      <data key="d11">3</data>
+      <data key="d12">5</data>
+      <data key="d13">installed weight</data>
+      <data key="d14">Cut lengths, laps, chairs, rolling margin</data>
+      <data key="d7">Laps belong in the takeoff, not in the waste factor</data>
+    </node>
+    <node id="material:Masonry block">
+      <data key="d0">Masonry block</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">10</data>
+      <data key="d13">wall face area</data>
+      <data key="d14">Openings, coursing adjustments, breakage</data>
+      <data key="d7">Breakage rises with handling and site storage</data>
+    </node>
+    <node id="material:Brick">
+      <data key="d0">Brick</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">8</data>
+      <data key="d13">elevation area</data>
+      <data key="d14">Bond pattern, cuts at openings, breakage</data>
+      <data key="d7">Sold by the thousand in many markets</data>
+    </node>
+    <node id="material:Roof membrane">
+      <data key="d0">Roof membrane</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">10</data>
+      <data key="d13">roof area</data>
+      <data key="d14">Perimeter details, penetrations, sheet width</data>
+      <data key="d7">Fleece-backed and single-ply differ in offcut reuse</data>
+    </node>
+    <node id="material:Rigid insulation">
+      <data key="d0">Rigid insulation</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">10</data>
+      <data key="d13">treated area</data>
+      <data key="d14">Board size, penetrations, taping</data>
+      <data key="d7">Cut boards are rarely reusable</data>
+    </node>
+    <node id="material:Spray polyurethane foam">
+      <data key="d0">Spray polyurethane foam</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">10</data>
+      <data key="d13">treated area</data>
+      <data key="d14">Substrate profile, thickness tolerance, overspray</data>
+      <data key="d7">Yield is expressed in board feet; check the manufacturer data</data>
+    </node>
+    <node id="material:Batt insulation">
+      <data key="d0">Batt insulation</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">10</data>
+      <data key="d13">treated area</data>
+      <data key="d14">Cavity irregularity, compression, offcuts</data>
+      <data key="d7">Compression reduces R-value rather than saving material</data>
+    </node>
+    <node id="material:Ceramic and porcelain tile">
+      <data key="d0">Ceramic and porcelain tile</data>
+      <data key="d1">Material</data>
+      <data key="d11">10</data>
+      <data key="d12">15</data>
+      <data key="d13">installed area</data>
+      <data key="d14">Format size, pattern, cuts, level of finish</data>
+      <data key="d7">Diagonal or herringbone layouts sit at the top of the range</data>
+    </node>
+    <node id="material:Resilient flooring">
+      <data key="d0">Resilient flooring</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">10</data>
+      <data key="d13">installed area</data>
+      <data key="d14">Room geometry, seams, adhesive coverage</data>
+      <data key="d7">Sheet goods reuse offcuts better than tile formats</data>
+    </node>
+    <node id="material:Carpet">
+      <data key="d0">Carpet</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">10</data>
+      <data key="d13">installed area</data>
+      <data key="d14">Pattern matching, roll width, seam layout</data>
+      <data key="d7">Patterned carpet can exceed the range materially</data>
+    </node>
+    <node id="material:Paint and coatings">
+      <data key="d0">Paint and coatings</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">10</data>
+      <data key="d13">substrate area</data>
+      <data key="d14">Texture, application method, touch-up</data>
+      <data key="d7">Touch-up often consumes more than the application</data>
+    </node>
+    <node id="material:Sheet metal ductwork">
+      <data key="d0">Sheet metal ductwork</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">15</data>
+      <data key="d13">sheet metal weight</data>
+      <data key="d14">Nesting efficiency, gauge changes, fittings</data>
+      <data key="d7">Fabrication nesting dominates; site waste is small</data>
+    </node>
+    <node id="material:Pipe and fittings">
+      <data key="d0">Pipe and fittings</data>
+      <data key="d1">Material</data>
+      <data key="d11">3</data>
+      <data key="d12">8</data>
+      <data key="d13">pipe length</data>
+      <data key="d14">Cut lengths, spooling, threading losses</data>
+      <data key="d7">Small-diameter work wastes more proportionally</data>
+    </node>
+    <node id="material:Electrical conduit">
+      <data key="d0">Electrical conduit</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">10</data>
+      <data key="d13">conduit length</data>
+      <data key="d14">Bends, offsets, terminations</data>
+      <data key="d7">Bend losses are avoidable with planning</data>
+    </node>
+    <node id="material:Wire and cable">
+      <data key="d0">Wire and cable</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">10</data>
+      <data key="d13">cable length</data>
+      <data key="d14">Pull lengths, terminations, slack at devices</data>
+      <data key="d7">Slack required by specification is not waste</data>
+    </node>
+    <node id="material:Structural steel">
+      <data key="d0">Structural steel</data>
+      <data key="d1">Material</data>
+      <data key="d11">2</data>
+      <data key="d12">5</data>
+      <data key="d13">fabricated weight</data>
+      <data key="d14">Mill lengths, connections, rolling margin</data>
+      <data key="d7">Connection material is often already in the weight</data>
+    </node>
+    <node id="material:Asphalt concrete">
+      <data key="d0">Asphalt concrete</data>
+      <data key="d1">Material</data>
+      <data key="d11">3</data>
+      <data key="d12">8</data>
+      <data key="d13">placed tonnage</data>
+      <data key="d14">Yield, truck spillage, joints</data>
+      <data key="d7">Yield varies with the surface being paved</data>
+    </node>
+    <node id="material:Aggregate base course">
+      <data key="d0">Aggregate base course</data>
+      <data key="d1">Material</data>
+      <data key="d11">5</data>
+      <data key="d12">10</data>
+      <data key="d13">placed tonnage</data>
+      <data key="d14">Compaction, subgrade loss, haulage spillage</data>
+      <data key="d7">Compaction is a volume change, not a loss</data>
+    </node>
+    <node id="material:Precast concrete">
+      <data key="d0">Precast concrete</data>
+      <data key="d1">Material</data>
+      <data key="d11">1</data>
+      <data key="d12">3</data>
+      <data key="d13">erected units</data>
+      <data key="d14">Handling, cracks, dimensional tolerance</data>
+      <data key="d7">Shop-fabricated units have low site waste</data>
+    </node>
+    <node id="material:Glass and glazing">
+      <data key="d0">Glass and glazing</data>
+      <data key="d1">Material</data>
+      <data key="d11">2</data>
+      <data key="d12">5</data>
+      <data key="d13">glazed area</data>
+      <data key="d14">Breakage, size tolerance, remakes</data>
+      <data key="d7">Breakage rises with handling on site</data>
+    </node>
+    <node id="earthwork:Common earth">
+      <data key="d0">Common earth</data>
+      <data key="d1">Earthwork Material</data>
+      <data key="d15">15</data>
+      <data key="d16">25</data>
+      <data key="d17">5</data>
+      <data key="d18">15</data>
+      <data key="d7">Swell depends on moisture and handling method</data>
+    </node>
+    <node id="earthwork:Sand and gravel">
+      <data key="d0">Sand and gravel</data>
+      <data key="d1">Earthwork Material</data>
+      <data key="d15">10</data>
+      <data key="d16">15</data>
+      <data key="d17">5</data>
+      <data key="d18">10</data>
+      <data key="d7">Granular soils swell less than cohesive soils</data>
+    </node>
+    <node id="earthwork:Clay">
+      <data key="d0">Clay</data>
+      <data key="d1">Earthwork Material</data>
+      <data key="d15">20</data>
+      <data key="d16">30</data>
+      <data key="d17">10</data>
+      <data key="d18">20</data>
+      <data key="d7">Swell rises as moisture content increases</data>
+    </node>
+    <node id="earthwork:Silty clay">
+      <data key="d0">Silty clay</data>
+      <data key="d1">Earthwork Material</data>
+      <data key="d15">15</data>
+      <data key="d16">25</data>
+      <data key="d17">8</data>
+      <data key="d18">18</data>
+      <data key="d7">Intermediate between clay and common earth</data>
+    </node>
+    <node id="earthwork:Rock blasted">
+      <data key="d0">Rock blasted</data>
+      <data key="d1">Earthwork Material</data>
+      <data key="d15">40</data>
+      <data key="d16">60</data>
+      <data key="d17">0</data>
+      <data key="d18">0</data>
+      <data key="d7">Rock does not shrink; it bulks permanently when broken</data>
+    </node>
+    <node id="earthwork:Topsoil stripped">
+      <data key="d0">Topsoil stripped</data>
+      <data key="d1">Earthwork Material</data>
+      <data key="d15">10</data>
+      <data key="d16">25</data>
+      <data key="d17">0</data>
+      <data key="d18">0</data>
+      <data key="d7">Stockpile volume includes a moisture and handling allowance</data>
+    </node>
+    <node id="earthwork:Crushed stone base">
+      <data key="d0">Crushed stone base</data>
+      <data key="d1">Earthwork Material</data>
+      <data key="d15">0</data>
+      <data key="d16">0</data>
+      <data key="d17">15</data>
+      <data key="d18">25</data>
+      <data key="d7">Placed under compaction; use placed tons for payment</data>
+    </node>
+    <node id="unit:LF">
+      <data key="d0">LF</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:SF">
+      <data key="d0">SF</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:0">
+      <data key="d0">LF to SF</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Length</data>
+      <data key="d19">0.0</data>
+      <data key="d20">linear to area</data>
+      <data key="d7">Not convertible without width; listed to prevent misuse</data>
+    </node>
+    <node id="unit:FT">
+      <data key="d0">FT</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:M">
+      <data key="d0">M</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:1">
+      <data key="d0">FT to M</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Length</data>
+      <data key="d19">0.3048</data>
+      <data key="d20">general</data>
+      <data key="d7">Exact</data>
+    </node>
+    <node id="conversion:2">
+      <data key="d0">M to FT</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Length</data>
+      <data key="d19">3.28084</data>
+      <data key="d20">general</data>
+      <data key="d7">Reciprocal of above</data>
+    </node>
+    <node id="unit:MI">
+      <data key="d0">MI</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:3">
+      <data key="d0">MI to FT</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Length</data>
+      <data key="d19">5280.0</data>
+      <data key="d20">general</data>
+      <data key="d7">Exact</data>
+    </node>
+    <node id="unit:SY">
+      <data key="d0">SY</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:4">
+      <data key="d0">SF to SY</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Area</data>
+      <data key="d19">0.111111</data>
+      <data key="d20">general</data>
+      <data key="d7">Nine square feet per square yard</data>
+    </node>
+    <node id="conversion:5">
+      <data key="d0">SY to SF</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Area</data>
+      <data key="d19">9.0</data>
+      <data key="d20">general</data>
+      <data key="d7">Exact</data>
+    </node>
+    <node id="unit:M2">
+      <data key="d0">M2</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:6">
+      <data key="d0">SF to M2</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Area</data>
+      <data key="d19">0.092903</data>
+      <data key="d20">general</data>
+      <data key="d7">Exact to six decimals</data>
+    </node>
+    <node id="unit:SQ">
+      <data key="d0">SQ</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:7">
+      <data key="d0">SQ to SF</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Area</data>
+      <data key="d19">100.0</data>
+      <data key="d20">roofing</data>
+      <data key="d7">One roofing square equals 100 square feet</data>
+    </node>
+    <node id="unit:ACRE">
+      <data key="d0">ACRE</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:8">
+      <data key="d0">ACRE to SF</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Area</data>
+      <data key="d19">43560.0</data>
+      <data key="d20">sitwork</data>
+      <data key="d7">Exact</data>
+    </node>
+    <node id="unit:CF">
+      <data key="d0">CF</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:CY">
+      <data key="d0">CY</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:9">
+      <data key="d0">CF to CY</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Volume</data>
+      <data key="d19">0.037037</data>
+      <data key="d20">general</data>
+      <data key="d7">Twenty-seven cubic feet per cubic yard</data>
+    </node>
+    <node id="conversion:10">
+      <data key="d0">CY to CF</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Volume</data>
+      <data key="d19">27.0</data>
+      <data key="d20">general</data>
+      <data key="d7">Exact</data>
+    </node>
+    <node id="unit:M3">
+      <data key="d0">M3</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:11">
+      <data key="d0">CY to M3</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Volume</data>
+      <data key="d19">0.764555</data>
+      <data key="d20">general</data>
+      <data key="d7">Exact to six decimals</data>
+    </node>
+    <node id="unit:GAL">
+      <data key="d0">GAL</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:12">
+      <data key="d0">CF to GAL</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Volume</data>
+      <data key="d19">7.48052</data>
+      <data key="d20">water and liquids</data>
+      <data key="d7">US gallons</data>
+    </node>
+    <node id="conversion:13">
+      <data key="d0">GAL to CF</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Volume</data>
+      <data key="d19">0.133681</data>
+      <data key="d20">liquids</data>
+      <data key="d7">Reciprocal of above</data>
+    </node>
+    <node id="unit:LB">
+      <data key="d0">LB</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:TON">
+      <data key="d0">TON</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:14">
+      <data key="d0">LB to TON</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Weight</data>
+      <data key="d19">0.0005</data>
+      <data key="d20">general</data>
+      <data key="d7">Short ton of 2000 pounds</data>
+    </node>
+    <node id="conversion:15">
+      <data key="d0">TON to LB</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Weight</data>
+      <data key="d19">2000.0</data>
+      <data key="d20">general</data>
+      <data key="d7">Exact</data>
+    </node>
+    <node id="unit:TONNE">
+      <data key="d0">TONNE</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:16">
+      <data key="d0">TON to TONNE</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Weight</data>
+      <data key="d19">0.907185</data>
+      <data key="d20">general</data>
+      <data key="d7">Short ton to metric tonne</data>
+    </node>
+    <node id="conversion:17">
+      <data key="d0">TONNE to TON</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Weight</data>
+      <data key="d19">1.10231</data>
+      <data key="d20">general</data>
+      <data key="d7">Metric tonne to short ton</data>
+    </node>
+    <node id="unit:PSF">
+      <data key="d0">PSF</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:KSF">
+      <data key="d0">KSF</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:18">
+      <data key="d0">PSF to KSF</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Mass per area</data>
+      <data key="d19">0.001</data>
+      <data key="d20">structural loading</data>
+      <data key="d7">Kips per square foot</data>
+    </node>
+    <node id="unit:PSI">
+      <data key="d0">PSI</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:FT_HEAD">
+      <data key="d0">FT_HEAD</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:19">
+      <data key="d0">PSI to FT_HEAD</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Pressure</data>
+      <data key="d19">2.30666</data>
+      <data key="d20">water and fluids</data>
+      <data key="d7">Feet of water column</data>
+    </node>
+    <node id="conversion:20">
+      <data key="d0">FT_HEAD to PSI</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Pressure</data>
+      <data key="d19">0.433528</data>
+      <data key="d20">water and fluids</data>
+      <data key="d7">Reciprocal of above</data>
+    </node>
+    <node id="unit:CF_SF">
+      <data key="d0">CF_SF</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:IN">
+      <data key="d0">IN</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:21">
+      <data key="d0">CF_SF to IN</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Volume per area</data>
+      <data key="d19">12.0</data>
+      <data key="d20">civil and sitework</data>
+      <data key="d7">Cubic feet per square foot expressed in inches</data>
+    </node>
+    <node id="unit:PCF">
+      <data key="d0">PCF</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:KG_M3">
+      <data key="d0">KG_M3</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:22">
+      <data key="d0">PCF to KG_M3</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Density</data>
+      <data key="d19">16.0185</data>
+      <data key="d20">materials</data>
+      <data key="d7">Pounds per cubic foot to kilograms per cubic metre</data>
+    </node>
+    <node id="unit:KWH">
+      <data key="d0">KWH</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:BTU">
+      <data key="d0">BTU</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:23">
+      <data key="d0">KWH to BTU</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Energy</data>
+      <data key="d19">3412.14</data>
+      <data key="d20">mechanical and electrical</data>
+      <data key="d7">Approximate conversion in common use</data>
+    </node>
+    <node id="unit:TON_REFRIG">
+      <data key="d0">TON_REFRIG</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:BTU_HR">
+      <data key="d0">BTU_HR</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:24">
+      <data key="d0">TON_REFRIG to BTU_HR</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Power</data>
+      <data key="d19">12000.0</data>
+      <data key="d20">mechanical</data>
+      <data key="d7">One ton of refrigeration</data>
+    </node>
+    <node id="unit:HP">
+      <data key="d0">HP</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:W">
+      <data key="d0">W</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:25">
+      <data key="d0">HP to W</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Power</data>
+      <data key="d19">745.7</data>
+      <data key="d20">mechanical and electrical</data>
+      <data key="d7">Mechanical horsepower</data>
+    </node>
+    <node id="unit:DEGREE">
+      <data key="d0">DEGREE</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:PERCENT">
+      <data key="d0">PERCENT</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:26">
+      <data key="d0">DEGREE to PERCENT</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Angle</data>
+      <data key="d19">1.74551</data>
+      <data key="d20">civil and sitework</data>
+      <data key="d7">Percent slope is not linear in degrees</data>
+    </node>
+    <node id="unit:EA">
+      <data key="d0">EA</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:LS">
+      <data key="d0">LS</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:27">
+      <data key="d0">EA to LS</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Quantity</data>
+      <data key="d19">0.0</data>
+      <data key="d20">counting to lump sum</data>
+      <data key="d7">Not convertible; lump sum used where measurement is impractical</data>
+    </node>
+    <node id="unit:CONCRETE_CY">
+      <data key="d0">CONCRETE_CY</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:CONCRETE_TON">
+      <data key="d0">CONCRETE_TON</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:28">
+      <data key="d0">CONCRETE_CY to CONCRETE_TON</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">2.0</data>
+      <data key="d20">concrete</data>
+      <data key="d7">Normal-weight concrete at about 145 to 150 pounds per cubic foot; verify for lightweight mixes</data>
+    </node>
+    <node id="unit:AGGREGATE_CY">
+      <data key="d0">AGGREGATE_CY</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:AGGREGATE_TON">
+      <data key="d0">AGGREGATE_TON</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:29">
+      <data key="d0">AGGREGATE_CY to AGGREGATE_TON</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">1.4</data>
+      <data key="d20">aggregate</data>
+      <data key="d7">Range roughly 1.35 to 1.5 short tons per cubic yard by gradation and moisture</data>
+    </node>
+    <node id="unit:ASPHALT_SY_IN">
+      <data key="d0">ASPHALT_SY_IN</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:ASPHALT_TON">
+      <data key="d0">ASPHALT_TON</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:30">
+      <data key="d0">ASPHALT_SY_IN to ASPHALT_TON</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">0.055</data>
+      <data key="d20">asphalt paving</data>
+      <data key="d7">About 110 pounds per square yard per inch of compacted thickness</data>
+    </node>
+    <node id="unit:REBAR_3">
+      <data key="d0">REBAR_3</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:REBAR_LB_FT">
+      <data key="d0">REBAR_LB_FT</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:31">
+      <data key="d0">REBAR_3 to REBAR_LB_FT</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">0.376</data>
+      <data key="d20">reinforcing</data>
+      <data key="d7">Number 3 bar; ASTM standard nominal weights</data>
+    </node>
+    <node id="unit:REBAR_4">
+      <data key="d0">REBAR_4</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:32">
+      <data key="d0">REBAR_4 to REBAR_LB_FT</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">0.668</data>
+      <data key="d20">reinforcing</data>
+      <data key="d7">Number 4 bar</data>
+    </node>
+    <node id="unit:REBAR_5">
+      <data key="d0">REBAR_5</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:33">
+      <data key="d0">REBAR_5 to REBAR_LB_FT</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">1.043</data>
+      <data key="d20">reinforcing</data>
+      <data key="d7">Number 5 bar</data>
+    </node>
+    <node id="unit:REBAR_6">
+      <data key="d0">REBAR_6</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:34">
+      <data key="d0">REBAR_6 to REBAR_LB_FT</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">1.502</data>
+      <data key="d20">reinforcing</data>
+      <data key="d7">Number 6 bar</data>
+    </node>
+    <node id="unit:REBAR_7">
+      <data key="d0">REBAR_7</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:35">
+      <data key="d0">REBAR_7 to REBAR_LB_FT</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">2.044</data>
+      <data key="d20">reinforcing</data>
+      <data key="d7">Number 7 bar</data>
+    </node>
+    <node id="unit:REBAR_8">
+      <data key="d0">REBAR_8</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:36">
+      <data key="d0">REBAR_8 to REBAR_LB_FT</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">2.67</data>
+      <data key="d20">reinforcing</data>
+      <data key="d7">Number 8 bar</data>
+    </node>
+    <node id="unit:REBAR_9">
+      <data key="d0">REBAR_9</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:37">
+      <data key="d0">REBAR_9 to REBAR_LB_FT</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">3.4</data>
+      <data key="d20">reinforcing</data>
+      <data key="d7">Number 9 bar</data>
+    </node>
+    <node id="unit:REBAR_10">
+      <data key="d0">REBAR_10</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:38">
+      <data key="d0">REBAR_10 to REBAR_LB_FT</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">4.303</data>
+      <data key="d20">reinforcing</data>
+      <data key="d7">Number 10 bar</data>
+    </node>
+    <node id="unit:REBAR_11">
+      <data key="d0">REBAR_11</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:39">
+      <data key="d0">REBAR_11 to REBAR_LB_FT</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">5.313</data>
+      <data key="d20">reinforcing</data>
+      <data key="d7">Number 11 bar</data>
+    </node>
+    <node id="unit:STEEL_PLATE_LB">
+      <data key="d0">STEEL_PLATE_LB</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:STEEL_PLATE_SF_IN">
+      <data key="d0">STEEL_PLATE_SF_IN</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:40">
+      <data key="d0">STEEL_PLATE_LB to STEEL_PLATE_SF_IN</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">40.8</data>
+      <data key="d20">steel</data>
+      <data key="d7">Pounds per square foot per inch of thickness at 490 pounds per cubic foot</data>
+    </node>
+    <node id="unit:LUMBER_BF">
+      <data key="d0">LUMBER_BF</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:41">
+      <data key="d0">LUMBER_BF to CF</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">0.083333</data>
+      <data key="d20">wood</data>
+      <data key="d7">Board foot equals 144 cubic inches</data>
+    </node>
+    <node id="unit:DRYWALL_HALF_LB">
+      <data key="d0">DRYWALL_HALF_LB</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:DRYWALL_SF">
+      <data key="d0">DRYWALL_SF</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:42">
+      <data key="d0">DRYWALL_HALF_LB to DRYWALL_SF</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">1.6</data>
+      <data key="d20">gypsum board</data>
+      <data key="d7">Nominal weight of half-inch board per square foot; verify by product data</data>
+    </node>
+    <node id="unit:DRYWALL_FIVE_EIGHTH_LB">
+      <data key="d0">DRYWALL_FIVE_EIGHTH_LB</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:43">
+      <data key="d0">DRYWALL_FIVE_EIGHTH_LB to DRYWALL_SF</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">2.2</data>
+      <data key="d20">gypsum board</data>
+      <data key="d7">Nominal weight of five-eighth inch board per square foot</data>
+    </node>
+    <node id="unit:CMU_8X8X16">
+      <data key="d0">CMU_8X8X16</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="unit:SF_WALL">
+      <data key="d0">SF_WALL</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:44">
+      <data key="d0">CMU_8X8X16 to SF_WALL</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">1.125</data>
+      <data key="d20">masonry</data>
+      <data key="d7">Blocks per square foot of wall including mortar joints</data>
+    </node>
+    <node id="unit:BRICK_MODULAR">
+      <data key="d0">BRICK_MODULAR</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:45">
+      <data key="d0">BRICK_MODULAR to SF_WALL</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">6.75</data>
+      <data key="d20">masonry</data>
+      <data key="d7">Modular brick per square foot of wall with nominal mortar joint</data>
+    </node>
+    <node id="unit:CONCRETE_WASTE">
+      <data key="d0">CONCRETE_WASTE</data>
+      <data key="d1">Measurement Unit</data>
+    </node>
+    <node id="conversion:46">
+      <data key="d0">CONCRETE_WASTE to CY</data>
+      <data key="d1">Unit Conversion</data>
+      <data key="d8">Material</data>
+      <data key="d19">1.05</data>
+      <data key="d20">concrete</data>
+      <data key="d7">Planning allowance only; see waste factors dataset</data>
+    </node>
+    <node id="metric:Cost Performance Index (CPI)">
+      <data key="d0">Cost Performance Index (CPI)</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">EV / AC</data>
+      <data key="d22">Earned value, actual cost</data>
+      <data key="d6">ratio</data>
+      <data key="d23">Above 1.0 means work cost less than the budget for it</data>
+      <data key="d24">Unreliable before about 15 to 20 percent complete</data>
+    </node>
+    <node id="metric:Schedule Performance Index (SPI)">
+      <data key="d0">Schedule Performance Index (SPI)</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">EV / PV</data>
+      <data key="d22">Earned value, planned value</data>
+      <data key="d6">ratio</data>
+      <data key="d23">Above 1.0 means more work is in place than planned</data>
+      <data key="d24">Cost-weighted, so it is not a measure of the critical path</data>
+    </node>
+    <node id="metric:Cost Variance (CV)">
+      <data key="d0">Cost Variance (CV)</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">EV - AC</data>
+      <data key="d22">Earned value, actual cost</data>
+      <data key="d6">currency</data>
+      <data key="d23">Positive is favourable</data>
+      <data key="d24">Same early-project caveat as CPI</data>
+    </node>
+    <node id="metric:Schedule Variance (SV)">
+      <data key="d0">Schedule Variance (SV)</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">EV - PV</data>
+      <data key="d22">Earned value, planned value</data>
+      <data key="d6">currency</data>
+      <data key="d23">Positive is ahead of plan</data>
+      <data key="d24">A positive SV with a late critical path is common and misleading</data>
+    </node>
+    <node id="metric:Estimate At Completion - performance basis">
+      <data key="d0">Estimate At Completion - performance basis</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">BAC / CPI</data>
+      <data key="d22">Budget at completion, CPI</data>
+      <data key="d6">currency</data>
+      <data key="d23">Projects the overrun if the current cost efficiency persists</data>
+      <data key="d24">Assumes the current efficiency continues, which is a judgement</data>
+    </node>
+    <node id="metric:Estimate At Completion - bottom up">
+      <data key="d0">Estimate At Completion - bottom up</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">AC + ETC</data>
+      <data key="d22">Actual cost, estimate to complete</data>
+      <data key="d6">currency</data>
+      <data key="d23">The most defensible forecast where the cost to complete is maintained</data>
+      <data key="d24">Only as good as the cost to complete behind it</data>
+    </node>
+    <node id="metric:Estimate At Completion - atypical variance">
+      <data key="d0">Estimate At Completion - atypical variance</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">AC + (BAC - EV)</data>
+      <data key="d22">Actual cost, budget at completion, earned value</data>
+      <data key="d6">currency</data>
+      <data key="d23">Projects no repeat of past variance</data>
+      <data key="d24">Rarely true in practice; use for one-off disruption only</data>
+    </node>
+    <node id="metric:Estimate To Complete (ETC)">
+      <data key="d0">Estimate To Complete (ETC)</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">EAC - AC</data>
+      <data key="d22">Estimate at completion, actual cost</data>
+      <data key="d6">currency</data>
+      <data key="d23">Remaining cost to finish</data>
+      <data key="d24">Define whether commitments are included to avoid double counting</data>
+    </node>
+    <node id="metric:Variance At Completion (VAC)">
+      <data key="d0">Variance At Completion (VAC)</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">BAC - EAC</data>
+      <data key="d22">Budget at completion, estimate at completion</data>
+      <data key="d6">currency</data>
+      <data key="d23">Negative means forecast overrun</data>
+      <data key="d24">Restate BAC if the budget was revised without a change order</data>
+    </node>
+    <node id="metric:To Complete Performance Index (TCPI)">
+      <data key="d0">To Complete Performance Index (TCPI)</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">(BAC - EV) / (BAC - AC)</data>
+      <data key="d22">BAC, EV, AC</data>
+      <data key="d6">ratio</data>
+      <data key="d23">The efficiency needed to finish on budget; above 1.0 means harder than achieved so far</data>
+      <data key="d24">Above about 1.1 the recovery is usually not credible</data>
+    </node>
+    <node id="metric:Percent complete - cost basis">
+      <data key="d0">Percent complete - cost basis</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">AC / EAC</data>
+      <data key="d22">Actual cost, estimate at completion</data>
+      <data key="d6">percent</data>
+      <data key="d23">Cost consumed against forecast final cost</data>
+      <data key="d24">Can look flattering when recorded cost lags field progress</data>
+    </node>
+    <node id="metric:Percent complete - physical">
+      <data key="d0">Percent complete - physical</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">installed quantity / total quantity</data>
+      <data key="d22">quantity records</data>
+      <data key="d6">percent</data>
+      <data key="d23">Physical progress by measured quantities</data>
+      <data key="d24">Needs a consistent unit and current quantities to mean anything</data>
+    </node>
+    <node id="metric:Work in place">
+      <data key="d0">Work in place</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">EV</data>
+      <data key="d22">Earned value</data>
+      <data key="d6">currency</data>
+      <data key="d23">Value of work performed to date under the contract</data>
+      <data key="d24">Commonly disputed with subcontractors; agree the measurement method</data>
+    </node>
+    <node id="metric:Overbilling / underbilling">
+      <data key="d0">Overbilling / underbilling</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">billings to date - EV</data>
+      <data key="d22">Billings, earned value</data>
+      <data key="d6">currency</data>
+      <data key="d23">Positive is overbilled, negative is underbilled</data>
+      <data key="d24">The core of the work in progress report and a cash-flow signal</data>
+    </node>
+    <node id="metric:Gross margin at completion">
+      <data key="d0">Gross margin at completion</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">(contract value - EAC) / contract value</data>
+      <data key="d22">Contract value, EAC</data>
+      <data key="d6">percent</data>
+      <data key="d23">Forecast margin on the job</data>
+      <data key="d24">Excludes unapproved change orders unless you decide to include them</data>
+    </node>
+    <node id="metric:Labour productivity index">
+      <data key="d0">Labour productivity index</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">earned hours / actual hours</data>
+      <data key="d22">Budgeted hours to date, actual hours</data>
+      <data key="d6">ratio</data>
+      <data key="d23">Above 1.0 means fewer hours than budgeted for the work installed</data>
+      <data key="d24">Only valid if hours are coded to the same cost codes as the estimate</data>
+    </node>
+    <node id="metric:Percent of budget consumed">
+      <data key="d0">Percent of budget consumed</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">AC / BAC</data>
+      <data key="d22">Actual cost, budget at completion</data>
+      <data key="d6">percent</data>
+      <data key="d23">How much of the budget is spent regardless of progress</data>
+      <data key="d24">Read with percent complete; the gap between the two is the warning</data>
+    </node>
+    <node id="metric:Backlog">
+      <data key="d0">Backlog</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">remaining revenue on awarded unperformed work</data>
+      <data key="d22">contract values and progress</data>
+      <data key="d6">currency</data>
+      <data key="d23">Work under contract that has not yet been performed</data>
+      <data key="d24">Depends on a disciplined definition of 'awarded'</data>
+    </node>
+    <node id="metric:Days Sales Outstanding (DSO)">
+      <data key="d0">Days Sales Outstanding (DSO)</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">AR / (revenue / 365)</data>
+      <data key="d22">Accounts receivable, revenue</data>
+      <data key="d6">days</data>
+      <data key="d23">Average collection period</data>
+      <data key="d24">Distorted by retentions and by a few large late payers</data>
+    </node>
+    <node id="metric:Retention receivable">
+      <data key="d0">Retention receivable</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">retention percent x billings to date</data>
+      <data key="d22">Retention rate, billings</data>
+      <data key="d6">currency</data>
+      <data key="d23">Cash held back until release milestones</data>
+      <data key="d24">Check the release conditions in the subcontract, not just the rate</data>
+    </node>
+    <node id="metric:Working capital gap">
+      <data key="d0">Working capital gap</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">peak month outflows - peak month inflows</data>
+      <data key="d22">Cash forecast by month</data>
+      <data key="d6">currency</data>
+      <data key="d23">The shallowest point in the cash forecast</data>
+      <data key="d24">Driven by billing cycle and pay-when-paid chains, not only by job performance</data>
+    </node>
+    <node id="metric:Schedule slip against baseline">
+      <data key="d0">Schedule slip against baseline</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">forecast finish - baseline finish</data>
+      <data key="d22">Schedule data</data>
+      <data key="d6">days</data>
+      <data key="d23">Negative is ahead, positive is late</data>
+      <data key="d24">Only meaningful against an unedited baseline</data>
+    </node>
+    <node id="metric:Float consumed">
+      <data key="d0">Float consumed</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">baseline total float - current total float</data>
+      <data key="d22">Schedule data</data>
+      <data key="d6">days</data>
+      <data key="d23">How much contingency the plan has already used up</data>
+      <data key="d24">A leading indicator, and easy to obscure with logic changes</data>
+    </node>
+    <node id="metric:Cost to complete (remaining uncommitted)">
+      <data key="d0">Cost to complete (remaining uncommitted)</data>
+      <data key="d1">Construction Metric</data>
+      <data key="d21">EAC - AC - commitments outstanding</data>
+      <data key="d22">EAC, AC, commitments</data>
+      <data key="d6">currency</data>
+      <data key="d23">The portion of the forecast not yet committed or spent</data>
+      <data key="d24">Define consistently with accounting to avoid double counting commitments</data>
+    </node>
+    <node id="activity:1">
+      <data key="d0">Mobilisation and temporary facilities</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">1</data>
+      <data key="d26">General</data>
+      <data key="d27">Contract award and notice to proceed</data>
+      <data key="d28">Size and duration of the project</data>
+      <data key="d29">Site access and utility connection dates</data>
+    </node>
+    <node id="activity:2">
+      <data key="d0">Control and benchmark establishment</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">2</data>
+      <data key="d26">Survey</data>
+      <data key="d27">Mobilisation</data>
+      <data key="d28">Site size and complexity</data>
+      <data key="d29">Approval of the control plan</data>
+    </node>
+    <node id="activity:3">
+      <data key="d0">Selective demolition and disposal</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">3</data>
+      <data key="d26">Demolition</data>
+      <data key="d27">Survey control</data>
+      <data key="d28">Floor area and structure type</data>
+      <data key="d29">Hazardous material survey and abatement clearance</data>
+    </node>
+    <node id="activity:4">
+      <data key="d0">Clearing and grubbing</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">4</data>
+      <data key="d26">Sitework</data>
+      <data key="d27">Survey control</data>
+      <data key="d28">Plan area and vegetation</data>
+      <data key="d29">Erosion control permit conditions</data>
+    </node>
+    <node id="activity:5">
+      <data key="d0">Bulk excavation</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">5</data>
+      <data key="d26">Sitework</data>
+      <data key="d27">Clearing and grubbing</data>
+      <data key="d28">Bank volume and haul distance</data>
+      <data key="d29">Spoil disposal location and haul permits</data>
+    </node>
+    <node id="activity:6">
+      <data key="d0">Support of excavation</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">6</data>
+      <data key="d26">Shoring</data>
+      <data key="d27">Partial bulk excavation</data>
+      <data key="d28">Depth and soil conditions</data>
+      <data key="d29">Engineered design and adjacent property monitoring</data>
+    </node>
+    <node id="activity:7">
+      <data key="d0">Footings and pile caps</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">7</data>
+      <data key="d26">Concrete</data>
+      <data key="d27">Bulk excavation and dewatering</data>
+      <data key="d28">Volume and number of pours</data>
+      <data key="d29">Inspection of subgrade and reinforcement</data>
+    </node>
+    <node id="activity:8">
+      <data key="d0">Foundation walls</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">8</data>
+      <data key="d26">Concrete</data>
+      <data key="d27">Footings</data>
+      <data key="d28">Wall area and forming system</data>
+      <data key="d29">Cure time before backfill</data>
+    </node>
+    <node id="activity:9">
+      <data key="d0">Below-grade waterproofing</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">9</data>
+      <data key="d26">Waterproofing</data>
+      <data key="d27">Foundation walls</data>
+      <data key="d28">Treatment area</data>
+      <data key="d29">Surface preparation and weather window</data>
+    </node>
+    <node id="activity:10">
+      <data key="d0">Backfill and compaction</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">10</data>
+      <data key="d26">Sitework</data>
+      <data key="d27">Waterproofing</data>
+      <data key="d28">Volume and lift thickness</data>
+      <data key="d29">Compaction testing frequency</data>
+    </node>
+    <node id="activity:11">
+      <data key="d0">Slab on grade</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">11</data>
+      <data key="d26">Concrete</data>
+      <data key="d27">Backfill and underslab services</data>
+      <data key="d28">Area and thickness</data>
+      <data key="d29">Cure time and moisture testing before finishes</data>
+    </node>
+    <node id="activity:12">
+      <data key="d0">Structural steel erection</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">12</data>
+      <data key="d26">Steel</data>
+      <data key="d27">Footings and embed plates</data>
+      <data key="d28">Erected tonnage</data>
+      <data key="d29">Mill release and fabrication lead time</data>
+    </node>
+    <node id="activity:13">
+      <data key="d0">Metal decking</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">13</data>
+      <data key="d26">Steel</data>
+      <data key="d27">Structural steel framing</data>
+      <data key="d28">Deck area</data>
+      <data key="d29">Sequencing with concrete pours</data>
+    </node>
+    <node id="activity:14">
+      <data key="d0">Elevated slab pours</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">14</data>
+      <data key="d26">Concrete</data>
+      <data key="d27">Metal decking and reinforcement</data>
+      <data key="d28">Pour size and cure cycle</data>
+      <data key="d29">Formwork and reshoring cycles</data>
+    </node>
+    <node id="activity:15">
+      <data key="d0">Exterior framing and sheathing</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">15</data>
+      <data key="d26">Envelope</data>
+      <data key="d27">Structural frame complete</data>
+      <data key="d28">Framed area</data>
+      <data key="d29">Weather tightness before interior works</data>
+    </node>
+    <node id="activity:16">
+      <data key="d0">Roof membrane and flashing</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">16</data>
+      <data key="d26">Roofing</data>
+      <data key="d27">Framing and curbs</data>
+      <data key="d28">Roof area and penetrations</data>
+      <data key="d29">Crane access and roofing weather window</data>
+    </node>
+    <node id="activity:17">
+      <data key="d0">Windows storefront and curtain wall</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">17</data>
+      <data key="d26">Envelope</data>
+      <data key="d27">Structural openings complete</data>
+      <data key="d28">Elevation area</data>
+      <data key="d29">Fabrication lead time and glazing delivery</data>
+    </node>
+    <node id="activity:18">
+      <data key="d0">Underground and in-slab rough-in</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">18</data>
+      <data key="d26">Mechanical</data>
+      <data key="d27">Structural frame or slab pour sequence</data>
+      <data key="d28">Pipe length and fixture count</data>
+      <data key="d29">Coordination with concrete pour schedule</data>
+    </node>
+    <node id="activity:19">
+      <data key="d0">Underground and in-slab rough-in</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">19</data>
+      <data key="d26">Electrical</data>
+      <data key="d27">Structural frame sequence</data>
+      <data key="d28">Conduit length and panel count</data>
+      <data key="d29">Coordination with concrete pour schedule</data>
+    </node>
+    <node id="activity:20">
+      <data key="d0">Overhead rough-in</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">20</data>
+      <data key="d26">Mechanical</data>
+      <data key="d27">Envelope weather tight</data>
+      <data key="d28">Duct weight and pipe length</data>
+      <data key="d29">Ceiling space coordination and clash resolution</data>
+    </node>
+    <node id="activity:21">
+      <data key="d0">Overhead rough-in and cabling</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">21</data>
+      <data key="d26">Electrical</data>
+      <data key="d27">Envelope weather tight</data>
+      <data key="d28">Cable length and device count</data>
+      <data key="d29">Coordination with mechanical above ceilings</data>
+    </node>
+    <node id="activity:22">
+      <data key="d0">Sprinkler rough-in</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">22</data>
+      <data key="d26">Fire Protection</data>
+      <data key="d27">Overhead coordination complete</data>
+      <data key="d28">Head count and pipe length</data>
+      <data key="d29">Inspection before ceiling closure</data>
+    </node>
+    <node id="activity:23">
+      <data key="d0">Thermal and acoustic insulation</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">23</data>
+      <data key="d26">Insulation</data>
+      <data key="d27">Rough-in inspections passed</data>
+      <data key="d28">Treated area</data>
+      <data key="d29">Coordination with drywall board schedule</data>
+    </node>
+    <node id="activity:24">
+      <data key="d0">Gypsum board and finishing</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">24</data>
+      <data key="d26">Drywall</data>
+      <data key="d27">Insulation and rough-in</data>
+      <data key="d28">Board area and level of finish</data>
+      <data key="d29">Drying time between coats</data>
+    </node>
+    <node id="activity:25">
+      <data key="d0">Suspended ceilings</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">25</data>
+      <data key="d26">Ceilings</data>
+      <data key="d27">Finishing complete in the zone</data>
+      <data key="d28">Ceiling area</data>
+      <data key="d29">Above-ceiling inspection before grid install</data>
+    </node>
+    <node id="activity:26">
+      <data key="d0">Flooring and wall finishes</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">26</data>
+      <data key="d26">Finishes</data>
+      <data key="d27">Ceilings and painting complete in the zone</data>
+      <data key="d28">Installed area</data>
+      <data key="d29">Moisture and temperature conditions on site</data>
+    </node>
+    <node id="activity:27">
+      <data key="d0">Elevator installation and commissioning</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">27</data>
+      <data key="d26">Conveying</data>
+      <data key="d27">Shaft complete and power available</data>
+      <data key="d28">Number of cars</data>
+      <data key="d29">Commissioning lead time and inspection</data>
+    </node>
+    <node id="activity:28">
+      <data key="d0">Toilet accessories signage and lockers</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">28</data>
+      <data key="d26">Specialties</data>
+      <data key="d27">Finishes complete</data>
+      <data key="d28">Door count and sign type</data>
+      <data key="d29">Delivery lead time and fire rating approvals</data>
+    </node>
+    <node id="activity:29">
+      <data key="d0">Commissioning and integrated systems testing</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">29</data>
+      <data key="d26">Testing</data>
+      <data key="d27">Mechanical and electrical complete</data>
+      <data key="d28">System count and complexity</data>
+      <data key="d29">Witnessing by the design team and AHJ</data>
+    </node>
+    <node id="activity:30">
+      <data key="d0">Punch list and closeout documentation</data>
+      <data key="d1">Construction Activity</data>
+      <data key="d25">30</data>
+      <data key="d26">Closeout</data>
+      <data key="d27">Substantial completion</data>
+      <data key="d28">Punch item count</data>
+      <data key="d29">Owner acceptance and final inspection sign-off</data>
+    </node>
+    <node id="pay_unit:0">
+      <data key="d0">Clearing and grubbing</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">31</data>
+      <data key="d26">Sitework</data>
+      <data key="d31">ACRE</data>
+      <data key="d32">plan area</data>
+      <data key="d7">Measured in place; strip depth excluded</data>
+    </node>
+    <node id="pay_unit:1">
+      <data key="d0">Bulk excavation</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">31</data>
+      <data key="d26">Sitework</data>
+      <data key="d31">CY</data>
+      <data key="d32">bank volume</data>
+      <data key="d7">Bank measure, not loose; swell allowance applied separately</data>
+    </node>
+    <node id="pay_unit:2">
+      <data key="d0">Structural fill</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">31</data>
+      <data key="d26">Sitework</data>
+      <data key="d31">CY</data>
+      <data key="d32">compacted volume</data>
+      <data key="d7">Compacted in place, tested lifts</data>
+    </node>
+    <node id="pay_unit:3">
+      <data key="d0">Topsoil strip and stockpile</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">31</data>
+      <data key="d26">Sitework</data>
+      <data key="d31">CY</data>
+      <data key="d32">loose volume</data>
+      <data key="d7">Stockpile volume with swell</data>
+    </node>
+    <node id="pay_unit:4">
+      <data key="d0">Sewer and water mains</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">33</data>
+      <data key="d26">Utilities</data>
+      <data key="d31">LF</data>
+      <data key="d32">centerline length</data>
+      <data key="d7">Depth and bedding class priced separately</data>
+    </node>
+    <node id="pay_unit:5">
+      <data key="d0">Reinforced concrete footings</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">3</data>
+      <data key="d26">Concrete</data>
+      <data key="d31">CY</data>
+      <data key="d32">net concrete volume</data>
+      <data key="d7">Formwork and rebar measured separately</data>
+    </node>
+    <node id="pay_unit:6">
+      <data key="d0">Concrete slab on grade</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">3</data>
+      <data key="d26">Concrete</data>
+      <data key="d31">SF</data>
+      <data key="d32">plan area</data>
+      <data key="d7">Thickness and reinforcement stated in the scope description</data>
+    </node>
+    <node id="pay_unit:7">
+      <data key="d0">Concrete slab on deck</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">3</data>
+      <data key="d26">Concrete</data>
+      <data key="d31">SF</data>
+      <data key="d32">plan area</data>
+      <data key="d7">Deck and shear studs excluded unless stated</data>
+    </node>
+    <node id="pay_unit:8">
+      <data key="d0">Concrete formwork</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">3</data>
+      <data key="d26">Concrete</data>
+      <data key="d31">SF</data>
+      <data key="d32">contact area</data>
+      <data key="d7">Contact area of forms, not slab area</data>
+    </node>
+    <node id="pay_unit:9">
+      <data key="d0">Reinforcing steel</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">3</data>
+      <data key="d26">Concrete</data>
+      <data key="d31">TON</data>
+      <data key="d32">installed weight</data>
+      <data key="d7">Includes laps and waste; exclude chairs unless stated</data>
+    </node>
+    <node id="pay_unit:10">
+      <data key="d0">Masonry walls</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">4</data>
+      <data key="d26">Masonry</data>
+      <data key="d31">SF</data>
+      <data key="d32">wall face area</data>
+      <data key="d7">Openings deducted above a stated threshold</data>
+    </node>
+    <node id="pay_unit:11">
+      <data key="d0">Masonry veneer</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">4</data>
+      <data key="d26">Masonry</data>
+      <data key="d31">SF</data>
+      <data key="d32">elevation area</data>
+      <data key="d7">Anchors and flashing listed separately</data>
+    </node>
+    <node id="pay_unit:12">
+      <data key="d0">Structural steel</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">5</data>
+      <data key="d26">Steel</data>
+      <data key="d31">TON</data>
+      <data key="d32">erected weight</data>
+      <data key="d7">Connection design and painting excluded unless stated</data>
+    </node>
+    <node id="pay_unit:13">
+      <data key="d0">Steel decking</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">5</data>
+      <data key="d26">Steel</data>
+      <data key="d31">SF</data>
+      <data key="d32">deck area</data>
+      <data key="d7">Measured after openings and penetrations</data>
+    </node>
+    <node id="pay_unit:14">
+      <data key="d0">Metal stud framing</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">9</data>
+      <data key="d26">Drywall</data>
+      <data key="d31">SF</data>
+      <data key="d32">wall face area</data>
+      <data key="d7">One side for a single-sided measure, both faces for partitions</data>
+    </node>
+    <node id="pay_unit:15">
+      <data key="d0">Gypsum board</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">9</data>
+      <data key="d26">Drywall</data>
+      <data key="d31">SF</data>
+      <data key="d32">boarded area</data>
+      <data key="d7">Board area including joints, excludes finish</data>
+    </node>
+    <node id="pay_unit:16">
+      <data key="d0">Acoustic ceiling</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">9</data>
+      <data key="d26">Ceilings</data>
+      <data key="d31">SF</data>
+      <data key="d32">ceiling area</data>
+      <data key="d7">Grid and tile measured together unless listed separately</data>
+    </node>
+    <node id="pay_unit:17">
+      <data key="d0">Suspended acoustic grid</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">9</data>
+      <data key="d26">Ceilings</data>
+      <data key="d31">SF</data>
+      <data key="d32">ceiling area</data>
+      <data key="d7">Perimeter trim and hangers included</data>
+    </node>
+    <node id="pay_unit:18">
+      <data key="d0">Flooring</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">9</data>
+      <data key="d26">Flooring</data>
+      <data key="d31">SF</data>
+      <data key="d32">installed area</data>
+      <data key="d7">Allowance for waste stated in the scope</data>
+    </node>
+    <node id="pay_unit:19">
+      <data key="d0">Paint and coatings</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">9</data>
+      <data key="d26">Paint</data>
+      <data key="d31">SF</data>
+      <data key="d32">substrate area</data>
+      <data key="d7">Number of coats stated; primer listed separately</data>
+    </node>
+    <node id="pay_unit:20">
+      <data key="d0">Roofing membrane</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">7</data>
+      <data key="d26">Roofing</data>
+      <data key="d31">SQ</data>
+      <data key="d32">roof area</data>
+      <data key="d7">Square equals 100 square feet; upstands and flashings excluded</data>
+    </node>
+    <node id="pay_unit:21">
+      <data key="d0">Waterproofing</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">7</data>
+      <data key="d26">Waterproofing</data>
+      <data key="d31">SF</data>
+      <data key="d32">treatment area</data>
+      <data key="d7">Surface preparation stated separately</data>
+    </node>
+    <node id="pay_unit:22">
+      <data key="d0">Spray foam insulation</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">7</data>
+      <data key="d26">Insulation</data>
+      <data key="d31">SF</data>
+      <data key="d32">treated area</data>
+      <data key="d7">Thickness and board feet stated where priced by volume</data>
+    </node>
+    <node id="pay_unit:23">
+      <data key="d0">Insulation</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">7</data>
+      <data key="d26">Insulation</data>
+      <data key="d31">SF</data>
+      <data key="d32">treated area</data>
+      <data key="d7">R-value stated in the scope description</data>
+    </node>
+    <node id="pay_unit:24">
+      <data key="d0">Aluminium windows</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">8</data>
+      <data key="d26">Glazing</data>
+      <data key="d31">EA</data>
+      <data key="d32">count</data>
+      <data key="d7">Sizes and glazing type specified per type rather than per unit</data>
+    </node>
+    <node id="pay_unit:25">
+      <data key="d0">Glazed curtain wall</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">8</data>
+      <data key="d26">Glazing</data>
+      <data key="d31">SF</data>
+      <data key="d32">elevation area</data>
+      <data key="d7">Frames, glass and sealants measured together</data>
+    </node>
+    <node id="pay_unit:26">
+      <data key="d0">Doors frames and hardware</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">8</data>
+      <data key="d26">Doors</data>
+      <data key="d31">EA</data>
+      <data key="d32">count</data>
+      <data key="d7">Sets priced as a whole with hardware schedule reference</data>
+    </node>
+    <node id="pay_unit:27">
+      <data key="d0">Fire sprinkler piping</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">21</data>
+      <data key="d26">Fire Protection</data>
+      <data key="d31">LF</data>
+      <data key="d32">pipe length</data>
+      <data key="d7">Heads and valves counted separately</data>
+    </node>
+    <node id="pay_unit:28">
+      <data key="d0">Fire sprinkler heads</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">21</data>
+      <data key="d26">Fire Protection</data>
+      <data key="d31">EA</data>
+      <data key="d32">count</data>
+      <data key="d7">Coverage density stated in the scope</data>
+    </node>
+    <node id="pay_unit:29">
+      <data key="d0">Plumbing fixture rough-in</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">22</data>
+      <data key="d26">Plumbing</data>
+      <data key="d31">EA</data>
+      <data key="d32">count</data>
+      <data key="d7">Fixture carrier and venting included per fixture type</data>
+    </node>
+    <node id="pay_unit:30">
+      <data key="d0">Sanitary drainage</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">22</data>
+      <data key="d26">Plumbing</data>
+      <data key="d31">LF</data>
+      <data key="d32">pipe length</data>
+      <data key="d7">Fittings and hangers included; excavation excluded</data>
+    </node>
+    <node id="pay_unit:31">
+      <data key="d0">Water distribution</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">22</data>
+      <data key="d26">Plumbing</data>
+      <data key="d31">LF</data>
+      <data key="d32">pipe length</data>
+      <data key="d7">Insulation and valving listed separately</data>
+    </node>
+    <node id="pay_unit:32">
+      <data key="d0">Ductwork</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">23</data>
+      <data key="d26">HVAC</data>
+      <data key="d31">LB</data>
+      <data key="d32">sheet metal weight</data>
+      <data key="d7">Duct weight basis; insulation listed separately</data>
+    </node>
+    <node id="pay_unit:33">
+      <data key="d0">HVAC equipment</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">23</data>
+      <data key="d26">HVAC</data>
+      <data key="d31">EA</data>
+      <data key="d32">count</data>
+      <data key="d7">Curb, rigging and commissioning connections excluded unless stated</data>
+    </node>
+    <node id="pay_unit:34">
+      <data key="d0">Refrigerant piping</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">23</data>
+      <data key="d26">HVAC</data>
+      <data key="d31">LF</data>
+      <data key="d32">pipe length</data>
+      <data key="d7">Insulation and hangers included</data>
+    </node>
+    <node id="pay_unit:35">
+      <data key="d0">Electrical feeders</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">26</data>
+      <data key="d26">Electrical</data>
+      <data key="d31">LF</data>
+      <data key="d32">conduit or cable length</data>
+      <data key="d7">Terminations priced separately</data>
+    </node>
+    <node id="pay_unit:36">
+      <data key="d0">Branch wiring devices</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">26</data>
+      <data key="d26">Electrical</data>
+      <data key="d31">EA</data>
+      <data key="d32">count</data>
+      <data key="d7">Per device with plate; circuiting excluded</data>
+    </node>
+    <node id="pay_unit:37">
+      <data key="d0">Lighting fixtures</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">26</data>
+      <data key="d26">Electrical</data>
+      <data key="d31">EA</data>
+      <data key="d32">count</data>
+      <data key="d7">Rough-in per fixture excluded unless stated</data>
+    </node>
+    <node id="pay_unit:38">
+      <data key="d0">Switchgear and panels</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">26</data>
+      <data key="d26">Electrical</data>
+      <data key="d31">EA</data>
+      <data key="d32">count</data>
+      <data key="d7">Concrete housekeeping pads and grounding listed separately</data>
+    </node>
+    <node id="pay_unit:39">
+      <data key="d0">Grounding and bonding</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">26</data>
+      <data key="d26">Electrical</data>
+      <data key="d31">LS</data>
+      <data key="d32">lump sum</data>
+      <data key="d7">Used where measurement is impractical</data>
+    </node>
+    <node id="pay_unit:40">
+      <data key="d0">Site lighting</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">26</data>
+      <data key="d26">Electrical</data>
+      <data key="d31">EA</data>
+      <data key="d32">count</data>
+      <data key="d7">Foundations and pole assemblies listed separately</data>
+    </node>
+    <node id="pay_unit:41">
+      <data key="d0">Elevator equipment</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">14</data>
+      <data key="d26">Conveying</data>
+      <data key="d31">EA</data>
+      <data key="d32">count</data>
+      <data key="d7">Hoistway construction and power supply excluded</data>
+    </node>
+    <node id="pay_unit:42">
+      <data key="d0">Demolition selective</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">2</data>
+      <data key="d26">Demolition</data>
+      <data key="d31">SF</data>
+      <data key="d32">floor area</data>
+      <data key="d7">Hazardous material abatement excluded</data>
+    </node>
+    <node id="pay_unit:43">
+      <data key="d0">Concrete saw cutting</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">2</data>
+      <data key="d26">Demolition</data>
+      <data key="d31">LF</data>
+      <data key="d32">cut length</data>
+      <data key="d7">Thickness stated; disposal listed separately</data>
+    </node>
+    <node id="pay_unit:44">
+      <data key="d0">Testing and inspection</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">1</data>
+      <data key="d26">General Requirements</data>
+      <data key="d31">LS</data>
+      <data key="d32">lump sum</data>
+      <data key="d7">Scope by discipline and frequency stated</data>
+    </node>
+    <node id="pay_unit:45">
+      <data key="d0">Temporary facilities</data>
+      <data key="d1">Pay Unit</data>
+      <data key="d30">1</data>
+      <data key="d26">General Requirements</data>
+      <data key="d31">LS</data>
+      <data key="d32">lump sum</data>
+      <data key="d7">Duration stated in the scope description</data>
+    </node>
+    <edge source="cost_code:01-010" target="division:1" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:01-020" target="division:1" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:01-030" target="division:1" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:01-040" target="division:1" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:01-050" target="division:1" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:01-060" target="division:1" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:01-070" target="division:1" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:01-080" target="division:1" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:01-090" target="division:1" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:01-100" target="division:1" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:01-110" target="division:1" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:01-120" target="division:1" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:01-130" target="division:1" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:02-010" target="division:2" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:02-020" target="division:2" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:02-030" target="division:2" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:02-040" target="division:2" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:02-050" target="division:2" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:02-060" target="division:2" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-010" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-020" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-030" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-040" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-050" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-060" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-070" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-080" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-090" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-100" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-110" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-120" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-130" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-140" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-150" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:03-160" target="division:3" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:04-010" target="division:4" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:04-020" target="division:4" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:04-030" target="division:4" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:04-040" target="division:4" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:04-050" target="division:4" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:04-060" target="division:4" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:05-010" target="division:5" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:05-020" target="division:5" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:05-030" target="division:5" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:05-040" target="division:5" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:05-050" target="division:5" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:05-060" target="division:5" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:06-010" target="division:6" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:06-020" target="division:6" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:06-030" target="division:6" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:06-040" target="division:6" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:06-050" target="division:6" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:06-060" target="division:6" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:07-010" target="division:7" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:07-020" target="division:7" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:07-030" target="division:7" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:07-040" target="division:7" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:07-050" target="division:7" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:07-060" target="division:7" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:07-070" target="division:7" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:07-080" target="division:7" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:07-090" target="division:7" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:08-010" target="division:8" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:08-020" target="division:8" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:08-030" target="division:8" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:08-040" target="division:8" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:08-050" target="division:8" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:08-060" target="division:8" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:08-070" target="division:8" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:08-080" target="division:8" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:09-010" target="division:9" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:09-020" target="division:9" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:09-030" target="division:9" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:09-040" target="division:9" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:09-050" target="division:9" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:09-060" target="division:9" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:09-070" target="division:9" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:09-080" target="division:9" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:09-090" target="division:9" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:09-100" target="division:9" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:09-110" target="division:9" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:10-010" target="division:10" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:10-020" target="division:10" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:10-030" target="division:10" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:10-040" target="division:10" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:10-050" target="division:10" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:10-060" target="division:10" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:12-010" target="division:12" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:12-020" target="division:12" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:14-010" target="division:14" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:14-020" target="division:14" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:14-030" target="division:14" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:21-010" target="division:21" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:21-020" target="division:21" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:21-030" target="division:21" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:21-040" target="division:21" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:22-010" target="division:22" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:22-020" target="division:22" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:22-030" target="division:22" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:22-040" target="division:22" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:22-050" target="division:22" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:22-060" target="division:22" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:23-010" target="division:23" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:23-020" target="division:23" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:23-030" target="division:23" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:23-040" target="division:23" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:23-050" target="division:23" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:23-060" target="division:23" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:23-070" target="division:23" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:26-010" target="division:26" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:26-020" target="division:26" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:26-030" target="division:26" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:26-040" target="division:26" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:26-050" target="division:26" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:26-060" target="division:26" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:26-070" target="division:26" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:26-080" target="division:26" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:26-090" target="division:26" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:27-010" target="division:27" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:27-020" target="division:27" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:28-010" target="division:28" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:28-020" target="division:28" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:28-030" target="division:28" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:31-010" target="division:31" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:31-020" target="division:31" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:31-030" target="division:31" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:31-040" target="division:31" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:31-050" target="division:31" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:31-060" target="division:31" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:31-070" target="division:31" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:32-010" target="division:32" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:32-020" target="division:32" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:32-030" target="division:32" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:32-040" target="division:32" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:32-050" target="division:32" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:32-060" target="division:32" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:32-070" target="division:32" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:33-010" target="division:33" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:33-020" target="division:33" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:33-030" target="division:33" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:33-040" target="division:33" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="cost_code:33-050" target="division:33" id="0">
+      <data key="d33">BELONGS_TO</data>
+    </edge>
+    <edge source="conversion:0" target="unit:LF" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:0" target="unit:SF" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:1" target="unit:FT" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:1" target="unit:M" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:2" target="unit:M" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:2" target="unit:FT" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:3" target="unit:MI" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:3" target="unit:FT" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:4" target="unit:SF" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:4" target="unit:SY" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:5" target="unit:SY" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:5" target="unit:SF" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:6" target="unit:SF" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:6" target="unit:M2" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:7" target="unit:SQ" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:7" target="unit:SF" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:8" target="unit:ACRE" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:8" target="unit:SF" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:9" target="unit:CF" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:9" target="unit:CY" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:10" target="unit:CY" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:10" target="unit:CF" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:11" target="unit:CY" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:11" target="unit:M3" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:12" target="unit:CF" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:12" target="unit:GAL" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:13" target="unit:GAL" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:13" target="unit:CF" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:14" target="unit:LB" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:14" target="unit:TON" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:15" target="unit:TON" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:15" target="unit:LB" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:16" target="unit:TON" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:16" target="unit:TONNE" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:17" target="unit:TONNE" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:17" target="unit:TON" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:18" target="unit:PSF" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:18" target="unit:KSF" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:19" target="unit:PSI" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:19" target="unit:FT_HEAD" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:20" target="unit:FT_HEAD" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:20" target="unit:PSI" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:21" target="unit:CF_SF" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:21" target="unit:IN" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:22" target="unit:PCF" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:22" target="unit:KG_M3" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:23" target="unit:KWH" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:23" target="unit:BTU" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:24" target="unit:TON_REFRIG" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:24" target="unit:BTU_HR" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:25" target="unit:HP" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:25" target="unit:W" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:26" target="unit:DEGREE" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:26" target="unit:PERCENT" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:27" target="unit:EA" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:27" target="unit:LS" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:28" target="unit:CONCRETE_CY" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:28" target="unit:CONCRETE_TON" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:29" target="unit:AGGREGATE_CY" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:29" target="unit:AGGREGATE_TON" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:30" target="unit:ASPHALT_SY_IN" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:30" target="unit:ASPHALT_TON" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:31" target="unit:REBAR_3" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:31" target="unit:REBAR_LB_FT" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:32" target="unit:REBAR_4" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:32" target="unit:REBAR_LB_FT" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:33" target="unit:REBAR_5" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:33" target="unit:REBAR_LB_FT" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:34" target="unit:REBAR_6" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:34" target="unit:REBAR_LB_FT" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:35" target="unit:REBAR_7" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:35" target="unit:REBAR_LB_FT" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:36" target="unit:REBAR_8" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:36" target="unit:REBAR_LB_FT" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:37" target="unit:REBAR_9" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:37" target="unit:REBAR_LB_FT" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:38" target="unit:REBAR_10" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:38" target="unit:REBAR_LB_FT" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:39" target="unit:REBAR_11" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:39" target="unit:REBAR_LB_FT" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:40" target="unit:STEEL_PLATE_LB" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:40" target="unit:STEEL_PLATE_SF_IN" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:41" target="unit:LUMBER_BF" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:41" target="unit:CF" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:42" target="unit:DRYWALL_HALF_LB" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:42" target="unit:DRYWALL_SF" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:43" target="unit:DRYWALL_FIVE_EIGHTH_LB" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:43" target="unit:DRYWALL_SF" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:44" target="unit:CMU_8X8X16" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:44" target="unit:SF_WALL" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:45" target="unit:BRICK_MODULAR" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:45" target="unit:SF_WALL" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="conversion:46" target="unit:CONCRETE_WASTE" id="0">
+      <data key="d33">FROM_UNIT</data>
+    </edge>
+    <edge source="conversion:46" target="unit:CY" id="0">
+      <data key="d33">TO_UNIT</data>
+    </edge>
+    <edge source="activity:5" target="activity:4" id="0">
+      <data key="d33">HAS_PREDECESSOR</data>
+    </edge>
+    <edge source="activity:9" target="activity:8" id="0">
+      <data key="d33">HAS_PREDECESSOR</data>
+    </edge>
+    <edge source="pay_unit:0" target="division:31" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:1" target="division:31" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:2" target="division:31" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:3" target="division:31" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:4" target="division:33" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:5" target="division:3" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:6" target="division:3" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:7" target="division:3" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:8" target="division:3" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:9" target="division:3" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:10" target="division:4" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:11" target="division:4" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:12" target="division:5" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:13" target="division:5" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:14" target="division:9" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:15" target="division:9" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:16" target="division:9" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:17" target="division:9" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:18" target="division:9" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:19" target="division:9" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:20" target="division:7" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:21" target="division:7" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:22" target="division:7" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:23" target="division:7" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:24" target="division:8" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:25" target="division:8" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:26" target="division:8" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:27" target="division:21" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:28" target="division:21" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:29" target="division:22" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:30" target="division:22" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:31" target="division:22" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:32" target="division:23" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:33" target="division:23" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:34" target="division:23" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:35" target="division:26" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:36" target="division:26" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:37" target="division:26" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:38" target="division:26" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:39" target="division:26" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:40" target="division:26" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:41" target="division:14" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:42" target="division:2" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:43" target="division:2" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:44" target="division:1" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+    <edge source="pay_unit:45" target="division:1" id="0">
+      <data key="d33">CLASSIFIED_UNDER</data>
+    </edge>
+  </graph>
+</graphml>
